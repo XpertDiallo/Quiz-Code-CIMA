@@ -1,0 +1,336 @@
+{
+  "livre": "Livre VI - Organismes Particuliers d'Assurances",
+  "nombre_qcm": 22,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 600",
+      "titre_article": "Objet du Fonds de Garantie Automobile",
+      "question": "Selon l'article 600, dans quel(s) cas le Fonds de Garantie Automobile intervient-il ?",
+      "options": {
+        "A": "Dans tous les cas d'accident, sans condition",
+        "B": "Uniquement pour les accidents avec dommages matériels",
+        "C": "Uniquement pour les accidents impliquant un piéton",
+        "D": "Lorsque le responsable des dommages demeure inconnu ou n'est pas assuré (sauf dérogation légale)"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 600 institue dans chaque Etat membre un Fonds de Garantie Automobile chargé d'indemniser les victimes lorsque le responsable des dommages demeure inconnu ou n'est pas assuré, sauf dérogation légale à l'obligation d'assurance."
+    },
+    {
+      "id": 2,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 601",
+      "titre_article": "Conditions d'indemnisation du Fonds de Garantie Automobile",
+      "question": "Selon l'article 601, les indemnités versées par le Fonds de Garantie doivent-elles résulter d'une décision judiciaire exécutoire ou d'une transaction ayant reçu l'assentiment du Fonds ?",
+      "options": {
+        "A": "Non, un simple accord amiable entre les parties suffit",
+        "B": "Non, le Fonds peut décider unilatéralement du montant",
+        "C": "Oui, mais uniquement la décision judiciaire, jamais la transaction",
+        "D": "Oui, l'une de ces deux conditions doit être remplie"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 601 impose que les indemnités dues aux victimes résultent soit d'une décision judiciaire exécutoire, soit d'une transaction ayant reçu l'assentiment du Fonds de Garantie."
+    },
+    {
+      "id": 3,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 602",
+      "titre_article": "Personnes exclues",
+      "question": "Selon l'article 602, le conducteur du véhicule est-il exclu du bénéfice du Fonds de Garantie pour les dommages qu'il a subis ?",
+      "options": {
+        "A": "Oui, mais uniquement si le véhicule était volé",
+        "B": "Oui, il est explicitement exclu",
+        "C": "Non, sauf s'il est en tort",
+        "D": "Non, il bénéficie des mêmes droits que les autres victimes"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 602 exclut explicitement le conducteur du véhicule, pour les dommages qu'il a subis, ainsi que les victimes se trouvant dans un véhicule volé (sous certaines conditions) et les complices du vol."
+    },
+    {
+      "id": 4,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 603",
+      "titre_article": "Préjudices indemnisables",
+      "question": "Selon l'article 603, parmi les préjudices suivants, lequel est explicitement EXCLU de l'indemnisation par le Fonds de Garantie ?",
+      "options": {
+        "A": "L'incapacité permanente (art. 260)",
+        "B": "L'assistance d'une tierce personne (art. 261)",
+        "C": "Les frais (art. 258)",
+        "D": "L'incapacité temporaire (art. 259)"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 603 renvoie aux préjudices des articles 258 à 266 du Code, à l'exception explicite des articles 261 (assistance d'une tierce personne), 263 (perte de gains professionnels futurs) et 266 (préjudice moral des ayants droit du décédé)."
+    },
+    {
+      "id": 5,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 604",
+      "titre_article": "Non assurance : mesures conservatoires",
+      "question": "Selon l'article 604, lorsque l'auteur d'un accident ne peut justifier de son assurance, la victime et le Fonds peuvent-ils se prévaloir de mesures conservatoires ?",
+      "options": {
+        "A": "Oui, mais uniquement la victime, pas le Fonds",
+        "B": "Non, seul un jugement définitif permet d'agir",
+        "C": "Non, cette possibilité n'existe pas",
+        "D": "Oui, prévues par le Code de procédure civile ou toute autre réglementation en vigueur"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 604 permet à la victime et au Fonds de Garantie de se prévaloir des mesures conservatoires prévues par le Code de procédure civile ou toute autre réglementation en vigueur, lorsque l'auteur de l'accident ne peut justifier de son assurance."
+    },
+    {
+      "id": 6,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 605",
+      "titre_article": "Transaction : notification au Fonds",
+      "question": "Selon l'article 605, dans quel délai une transaction fixant les indemnités dues par un responsable non assuré doit-elle être notifiée au Fonds de Garantie ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Un (1) mois",
+        "C": "Six (6) mois",
+        "D": "Quinze (15) jours"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 605 impose la notification au Fonds de Garantie, par lettre recommandée, de toute transaction fixant les indemnités dues par un responsable non assuré, dans un délai d'un mois, sous peine d'amende."
+    },
+    {
+      "id": 7,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 606",
+      "titre_article": "Mentions du procès-verbal",
+      "question": "Selon l'article 606, dans quel délai un exemplaire du procès-verbal relatif à un accident causé par un auteur inconnu ou non assuré doit-il être transmis au Fonds de Garantie ?",
+      "options": {
+        "A": "Quatre-vingt-dix (90) jours",
+        "B": "Trente (30) jours",
+        "C": "Soixante (60) jours",
+        "D": "Cent vingt (120) jours"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 606 impose la transmission au Fonds de Garantie, dans les soixante jours de l'accident, d'un exemplaire du procès-verbal relatif à un accident corporel causé par un auteur inconnu ou non assuré."
+    },
+    {
+      "id": 8,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 607",
+      "titre_article": "Cas d'intervention du Fonds en présence d'un contrat d'assurance",
+      "question": "Selon l'article 607, si un contrat d'assurance a été souscrit, dans quel cas le Fonds de Garantie peut-il être appelé à payer l'indemnité ?",
+      "options": {
+        "A": "Uniquement en cas de nullité, suspension du contrat/garantie, ou non-assurance opposables à la victime",
+        "B": "Jamais, si un contrat existe",
+        "C": "Uniquement sur demande expresse de l'assuré",
+        "D": "Dans tous les cas, en complément de l'assureur"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 607 limite l'intervention du Fonds de Garantie, en présence d'un contrat d'assurance, aux seuls cas de nullité du contrat, de suspension du contrat ou de la garantie, ou de non-assurance, opposables à la victime ou à ses ayants droit."
+    },
+    {
+      "id": 9,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 608",
+      "titre_article": "Exceptions d'assurance : informations du Fonds par l'assureur",
+      "question": "Selon l'article 608, dans quel délai l'assureur doit-il déclarer au Fonds de Garantie qu'il invoque la nullité ou la suspension du contrat ?",
+      "options": {
+        "A": "Deux (2) mois",
+        "B": "Six (6) mois",
+        "C": "Un (1) mois",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 608 impose à l'assureur, s'il entend invoquer une exception (nullité, suspension, non-assurance) opposable à la victime, de le déclarer au Fonds de Garantie dans un délai de trois mois à compter de la réclamation, pièces justificatives à l'appui."
+    },
+    {
+      "id": 10,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 609",
+      "titre_article": "Exceptions d'assurance - Contestation par le Fonds",
+      "question": "Selon l'article 609, dans quel délai le Fonds de Garantie doit-il aviser l'assureur et la victime s'il conteste le bien-fondé d'une exception invoquée ?",
+      "options": {
+        "A": "Deux (2) mois",
+        "B": "Trois (3) mois",
+        "C": "Six (6) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 609 impose au Fonds de Garantie, s'il conteste une exception invoquée par l'assureur ou s'il n'est pas en mesure de statuer, d'en aviser l'assureur et la victime dans un délai de trois mois à compter de la réception de la déclaration."
+    },
+    {
+      "id": 11,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 610",
+      "titre_article": "Mise en cause du responsable ou de l'assureur",
+      "question": "Selon l'article 610, lorsque la demande d'indemnité est portée devant une juridiction civile dans le cas de l'article 609, la victime doit-elle mettre en cause le responsable ou l'assureur ?",
+      "options": {
+        "A": "Non, aucune mise en cause n'est nécessaire",
+        "B": "Oui, selon le cas, l'un ou l'autre doit être mis en cause",
+        "C": "Oui, mais uniquement l'assureur, jamais le responsable",
+        "D": "Non, seul le Fonds doit être assigné"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 610 impose à la victime ou ses ayants droit, en cas d'action civile dans l'hypothèse de l'article 609, de mettre en cause, selon le cas, le responsable ou l'assureur."
+    },
+    {
+      "id": 12,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 611",
+      "titre_article": "Paiement pour compte par l'assureur (juridiction répressive ou transaction)",
+      "question": "Selon l'article 611, si l'assureur n'exécute pas son obligation de paiement pour compte, comment peut-il y être contraint ?",
+      "options": {
+        "A": "Il ne peut en aucun cas y être contraint",
+        "B": "Par une simple lettre de mise en demeure",
+        "C": "Par une ordonnance rendue par le juge des référés à la requête de la victime",
+        "D": "Par une décision administrative du Ministre"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 611 permet à la victime, sous certaines conditions, de demander à l'assureur le paiement pour compte des sommes dues, l'assureur pouvant y être contraint par une ordonnance du juge des référés en cas d'inexécution."
+    },
+    {
+      "id": 13,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 612",
+      "titre_article": "Paiement pour compte - Juridiction civile",
+      "question": "Selon l'article 612, dans le cadre d'une demande portée devant une juridiction civile, l'assureur peut-il être tenu de payer pour le compte de qui il appartiendra, sous conditions similaires à celles de l'article 611 ?",
+      "options": {
+        "A": "Non, seul le Fonds peut payer devant une juridiction civile",
+        "B": "Non, ce mécanisme ne s'applique qu'aux juridictions répressives",
+        "C": "Oui, mais sans possibilité de contrainte judiciaire",
+        "D": "Oui, ce mécanisme s'applique également devant la juridiction civile"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 612 étend le mécanisme du paiement pour compte par l'assureur aux demandes portées devant une juridiction civile, dans les conditions prévues au 1°) de l'article 611, avec la même possibilité de contrainte par ordonnance de référé."
+    },
+    {
+      "id": 14,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 613",
+      "titre_article": "Demande d'indemnité - Délais de forclusion",
+      "question": "Selon l'article 613, lorsque le responsable des dommages est inconnu, dans quel délai la demande doit-elle être adressée au Fonds de Garantie à compter de l'accident ?",
+      "options": {
+        "A": "Un (1) an",
+        "B": "Deux (2) ans",
+        "C": "Trois (3) ans",
+        "D": "Cinq (5) ans"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 613 impose, lorsque le responsable est inconnu, que la demande soit adressée au Fonds de Garantie dans un délai de trois ans à compter de l'accident, sous peine de forclusion (sauf impossibilité d'agir prouvée)."
+    },
+    {
+      "id": 15,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 614",
+      "titre_article": "Demande d'indemnité : conditions",
+      "question": "Selon l'article 614, dans quel délai les tiers payeurs doivent-ils faire connaître au Fonds de Garantie le montant de leurs versements, à compter de la demande du Fonds ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Deux (2) mois",
+        "C": "Quatre (4) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 614 impose aux tiers payeurs de faire connaître au Fonds de Garantie le montant de leurs versements au profit de la victime, au plus tard dans un délai de quatre mois à compter de la demande émanant du Fonds, afin de déterminer le préjudice complémentaire."
+    },
+    {
+      "id": 16,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 615",
+      "titre_article": "Demande d'indemnité : contestations",
+      "question": "Selon l'article 615, en cas de désaccord entre le Fonds et la victime, celle-ci peut-elle saisir le tribunal du lieu où l'accident s'est produit ?",
+      "options": {
+        "A": "Non, seul le tribunal du siège du Fonds est compétent",
+        "B": "Non, aucune saisine judiciaire n'est possible contre le Fonds",
+        "C": "Oui, mais uniquement devant une juridiction répressive",
+        "D": "Oui, le litige peut être porté devant la juridiction du lieu de l'accident"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 615 permet à la victime, en cas de désaccord avec le Fonds de Garantie, de saisir le Tribunal d'Instance ou de Grande Instance, le litige pouvant être porté devant la juridiction du lieu où l'accident s'est produit."
+    },
+    {
+      "id": 17,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 616",
+      "titre_article": "Intervention du Fonds devant les juridictions",
+      "question": "Selon l'article 616, l'intervention du Fonds de Garantie peut-elle motiver une condamnation conjointe ou solidaire du Fonds et du responsable ?",
+      "options": {
+        "A": "Non, sauf accord exprès du Fonds",
+        "B": "Oui, systématiquement",
+        "C": "Non, en aucun cas",
+        "D": "Oui, mais uniquement si le Fonds le demande"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 616 permet au Fonds de Garantie d'intervenir devant les juridictions répressives, même en appel, mais précise qu'en aucun cas cette intervention ne peut motiver une condamnation conjointe ou solidaire du Fonds et du responsable."
+    },
+    {
+      "id": 18,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 617",
+      "titre_article": "Transaction - Subrogation",
+      "question": "Selon l'article 617, le Fonds de Garantie est-il subrogé dans les droits du créancier de l'indemnité contre le responsable de l'accident ou son assureur ?",
+      "options": {
+        "A": "Non, la subrogation est exclue pour le Fonds",
+        "B": "Oui, il est subrogé dans ces droits",
+        "C": "Non, il doit engager une action séparée",
+        "D": "Oui, mais uniquement contre l'assureur, jamais contre le responsable"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 617 organise la subrogation légale du Fonds de Garantie, après transaction, dans les droits du créancier de l'indemnité contre le responsable de l'accident ou son assureur, avec droit à intérêts et frais de recouvrement."
+    },
+    {
+      "id": 19,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 618",
+      "titre_article": "Faculté de dénonciation de la transaction",
+      "question": "Selon l'article 618, dans quel délai la victime peut-elle dénoncer une transaction conclue avec le Fonds de Garantie ?",
+      "options": {
+        "A": "Un (1) mois à compter de sa conclusion",
+        "B": "Six (6) mois",
+        "C": "Trois (3) mois",
+        "D": "Quinze (15) jours"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 618 accorde à la victime un délai d'un mois à compter de la conclusion de la transaction pour la dénoncer, toute clause d'abandon de ce droit de dénonciation étant nulle."
+    },
+    {
+      "id": 20,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 619",
+      "titre_article": "Délai de paiement - Intérêts moratoires",
+      "question": "Selon l'article 619, dans quel délai le paiement des indemnités par le Fonds doit-il intervenir à compter de la notification de la décision judiciaire ou de l'expiration du délai de dénonciation ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Deux (2) mois",
+        "C": "Quinze (15) jours",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 619 impose que le paiement des indemnités par le Fonds de Garantie intervienne dans un délai d'un mois à compter de la notification de la décision judiciaire ou de l'expiration du délai de dénonciation de la transaction, sous peine d'intérêts au taux légal."
+    },
+    {
+      "id": 21,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 620",
+      "titre_article": "Action récursoire du Fonds",
+      "question": "Selon l'article 620, si l'auteur de l'accident conteste le remboursement réclamé par le Fonds, dans quel délai doit-il porter son action devant le tribunal compétent ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Deux (2) mois",
+        "C": "Six (6) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 620 organise l'action récursoire du Fonds de Garantie (intérêts, allocation forfaitaire de frais de recouvrement, contribution), et impose à l'auteur de l'accident contestant le remboursement de porter son action devant le tribunal dans un délai de trois mois à compter de la mise en demeure."
+    },
+    {
+      "id": 22,
+      "livre": "Livre VI - Organismes Particuliers d'Assurances",
+      "article": "Article 621",
+      "titre_article": "Dispositions transitoires : délai de mise en place du Fonds",
+      "question": "Selon l'article 621, à compter de quelle date les Etats membres de la CIMA devaient-ils prendre les dispositions nécessaires pour mettre en place le Fonds de Garantie Automobile ?",
+      "options": {
+        "A": "Le 25 septembre 2001",
+        "B": "Le 1er janvier 2005",
+        "C": "Le 25 septembre 2010",
+        "D": "Le 1er janvier 2000"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 621 imposait aux Etats membres de la CIMA de prendre, à compter du 25 septembre 2001, toutes les dispositions nécessaires pour mettre en place le Fonds de Garantie Automobile prévu à l'article 600."
+    }
+  ]
+}

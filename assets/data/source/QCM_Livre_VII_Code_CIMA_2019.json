@@ -1,0 +1,546 @@
+{
+  "livre": "Livre VII - La Microassurance",
+  "nombre_qcm": 36,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 700",
+      "titre_article": "Définition",
+      "question": "Selon l'article 700, la microassurance vise-t-elle à protéger les personnes à faible revenu contre des risques spécifiques ?",
+      "options": {
+        "A": "Oui, c'est son objectif principal",
+        "B": "Oui, mais uniquement les personnes physiques, jamais les groupes",
+        "C": "Non, elle concerne uniquement les risques agricoles",
+        "D": "Non, elle cible exclusivement les grandes entreprises"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 700 définit la microassurance comme un mécanisme caractérisé par la faiblesse des primes et capitaux assurés, la simplicité des formalités, et destiné à protéger les personnes à faible revenu contre des risques spécifiques, la souscription pouvant se faire à titre individuel ou collectif."
+    },
+    {
+      "id": 2,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 701",
+      "titre_article": "Dispositions générales relatives aux règles applicables au contrat de microassurance",
+      "question": "Selon l'article 701, le contrat de microassurance peut-il être traduit et commercialisé dans la langue locale de la population cible, par dérogation à l'article 7 ?",
+      "options": {
+        "A": "Non, seule la langue officielle est autorisée",
+        "B": "Non, uniquement pour les contrats collectifs",
+        "C": "Oui, cette dérogation est expressément prévue",
+        "D": "Oui, mais uniquement avec autorisation écrite de chaque assuré"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 701 permet, par dérogation à l'article 7 du Livre I, que le contrat de microassurance soit traduit et commercialisé dans la langue locale de la population cible, la version en langue officielle faisant foi en cas de litige sauf si la traduction est plus favorable à l'assuré."
+    },
+    {
+      "id": 3,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 702",
+      "titre_article": "Valeurs de réduction et de rachat des contrats sur la vie et de capitalisation - Avances",
+      "question": "Selon l'article 702, dans quel délai maximum l'assureur doit-il verser la valeur de rachat du contrat à la demande du contractant ?",
+      "options": {
+        "A": "Dix (10) jours",
+        "B": "Quinze (15) jours",
+        "C": "Un (1) mois",
+        "D": "Cinq (5) jours"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 702 impose à l'assureur de verser la valeur de rachat au contractant dans un délai qui ne peut excéder dix jours, le même délai s'appliquant au versement du capital échu ou du capital garanti en cas de décès."
+    },
+    {
+      "id": 4,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 703",
+      "titre_article": "Valeur de rachat",
+      "question": "Selon l'article 703, la valeur de rachat d'un contrat de microassurance peut-elle être inférieure à la somme des cotisations versées par l'assuré ?",
+      "options": {
+        "A": "Non, elle ne peut être inférieure à cette somme",
+        "B": "Oui, sans restriction",
+        "C": "Non, sauf accord contraire de l'assuré",
+        "D": "Oui, dans la limite de 10% de réduction"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 703, très concis, dispose que la valeur de rachat ne peut être inférieure à la somme des cotisations versées par l'assuré, les contrats mixtes ne prenant en compte à cet effet que les cotisations relatives à la garantie en cas de vie."
+    },
+    {
+      "id": 5,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 704",
+      "titre_article": "Assurance de groupe - Microassurance",
+      "question": "Selon l'article 704, un contrat de microassurance groupe peut-il être souscrit par une communauté de personnes non constituée sous forme de personne morale ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les risques vie",
+        "B": "Non, cette possibilité n'existe pas en microassurance",
+        "C": "Non, seule une personne morale peut souscrire un contrat de groupe",
+        "D": "Oui, par dérogation à l'article 95 du Code, à condition que la communauté présente des caractéristiques identiques et soit clairement identifiée"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 704 déroge à l'article 95 du Livre I en permettant à une communauté de personnes non constituée en personne morale de souscrire un contrat de microassurance groupe, à condition qu'elle présente des caractéristiques identiques et soit clairement identifiée dans le contrat."
+    },
+    {
+      "id": 6,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 705",
+      "titre_article": "Assurances des risques agricoles - Microassurance",
+      "question": "Selon l'article 705, les assurances agricoles en microassurance peuvent-elles être souscrites sur une base indicielle ?",
+      "options": {
+        "A": "Oui, cette possibilité est expressément prévue",
+        "B": "Non, seule l'indemnisation classique dossier par dossier est autorisée",
+        "C": "Non, cette pratique est interdite par le Code",
+        "D": "Oui, mais uniquement pour les pertes de bétail"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 705 autorise les risques agricoles de l'article 55 (hors responsabilité civile) à être couverts par des contrats de microassurance souscrits sur une base indicielle, tenant compte de périls régionaux mesurables par un organisme habilité."
+    },
+    {
+      "id": 7,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 706",
+      "titre_article": "Assurances indicielles pour les autres assurances de dommages non agricoles",
+      "question": "Selon l'article 706, les assurances de dommages non agricoles peuvent-elles également être assurées sur une base indicielle ?",
+      "options": {
+        "A": "Oui, en tenant compte de périls ou événements spécifiques mesurables à l'échelle régionale",
+        "B": "Non, cette pratique n'existe pas en microassurance",
+        "C": "Non, cette possibilité est réservée aux seuls risques agricoles",
+        "D": "Oui, mais uniquement pour les risques incendie"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 706 étend le principe de l'assurance indicielle aux assurances de dommages non agricoles, en tenant compte de périls ou évènements spécifiques, à une échelle régionale, facilement mesurables par un organisme habilité."
+    },
+    {
+      "id": 8,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 707",
+      "titre_article": "Assurances indicielles - Commission Régionale de Contrôle des Assurances et Direction Nationale des Assurances",
+      "question": "Selon l'article 707, une entreprise proposant un contrat tarifé sur une base indicielle doit-elle fournir un historique des mesures effectuées au cours des trois dernières années ?",
+      "options": {
+        "A": "Non, cette information n'est pas requise",
+        "B": "Oui, mais uniquement sur demande judiciaire",
+        "C": "Non, seul un historique d'un an suffit",
+        "D": "Oui, cet historique doit être fourni à la Direction Nationale des Assurances et/ou à la Commission"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 707 impose à l'entreprise proposant un contrat tarifé sur base indicielle de fournir un dossier comportant notamment un historique des mesures effectuées au cours des trois dernières années à la Direction Nationale des Assurances et/ou à la Commission."
+    },
+    {
+      "id": 9,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 708",
+      "titre_article": "Montant de la prime ou des capitaux du contrat de microassurance",
+      "question": "Selon l'article 708, si le montant des capitaux assurés dépasse le plafond fixé par la Commission, que doit faire la société de microassurance ?",
+      "options": {
+        "A": "Doubler la prime pour compenser",
+        "B": "Refuser purement et simplement le risque",
+        "C": "Placer le risque en totalité auprès d'un assureur habilité du marché",
+        "D": "Réduire unilatéralement la garantie sans en informer l'assuré"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 708 impose à la société de microassurance, lorsque le montant des capitaux assurés ou de la prime dépasse le plafond fixé par la Commission par voie de circulaire, de placer le risque en totalité auprès d'un assureur habilité du marché."
+    },
+    {
+      "id": 10,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 709",
+      "titre_article": "Exclusions dans le contrat de microassurance",
+      "question": "Selon l'article 709, la nature des risques garantis et les montants garantis doivent-ils être clairement précisés dans un contrat de microassurance ?",
+      "options": {
+        "A": "Non, ces éléments sont laissés à l'appréciation de l'assureur",
+        "B": "Non, une formulation générale suffit",
+        "C": "Oui, afin de limiter la liste des exclusions",
+        "D": "Oui, mais uniquement pour les contrats collectifs"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 709, très concis, impose que la nature des risques garantis et les montants garantis soient clairement précisés dans le contrat de microassurance afin de limiter la liste des exclusions."
+    },
+    {
+      "id": 11,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 710",
+      "titre_article": "Règlement d'un contrat de microassurance",
+      "question": "Selon l'article 710, dans quel délai une société de microassurance doit-elle accepter ou rejeter une demande de règlement ?",
+      "options": {
+        "A": "Trois (3) jours",
+        "B": "Sept (7) jours",
+        "C": "Quinze (15) jours",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 710 impose à la société de microassurance d'accepter ou de rejeter une demande de règlement dans les sept jours suivant sa réception, le paiement devant intervenir dans les dix jours si elle est acceptée."
+    },
+    {
+      "id": 12,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 711",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 711, les dispositions du Livre III, Titre I (contrôle) sont-elles applicables aux opérations de microassurance, à l'exclusion de certains articles ?",
+      "options": {
+        "A": "Non, seul le Livre VII régit intégralement le contrôle",
+        "B": "Oui, sans aucune exclusion",
+        "C": "Oui, à l'exclusion des articles 300 et 301",
+        "D": "Non, un régime de contrôle totalement distinct s'applique"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 711 rend applicables aux opérations de microassurance les dispositions du Livre III, Titre I relatives au contrôle, à l'exclusion des articles 300 et 301 propres aux entreprises d'assurance classiques."
+    },
+    {
+      "id": 13,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 712",
+      "titre_article": "Objet et étendue du Contrôle des opérations de Microassurance",
+      "question": "Selon l'article 712, dans l'intérêt de qui le contrôle des opérations de microassurance s'exerce-t-il ?",
+      "options": {
+        "A": "Dans l'intérêt des intermédiaires",
+        "B": "Dans l'intérêt exclusif des actionnaires",
+        "C": "Dans l'intérêt des assurés, souscripteurs et bénéficiaires de contrats",
+        "D": "Dans l'intérêt exclusif de l'Etat"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 712 précise que le contrôle des opérations de microassurance s'exerce dans l'intérêt des assurés, souscripteurs et bénéficiaires de contrats, les entreprises de microassurance agréées et les entreprises d'assurance pratiquant la microassurance y étant soumises."
+    },
+    {
+      "id": 14,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 713",
+      "titre_article": "Forme des sociétés de microassurance",
+      "question": "Selon l'article 713, une société de microassurance peut-elle se constituer sous forme de société unipersonnelle ?",
+      "options": {
+        "A": "Oui, uniquement pour les petites structures",
+        "B": "Non, cette forme est exclue",
+        "C": "Non, seule la forme mutuelle est autorisée",
+        "D": "Oui, sans restriction"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 713 impose que toute entreprise de microassurance soit constituée sous forme de société anonyme ou de société d'assurance mutuelle, à l'exclusion de la forme de société unipersonnelle."
+    },
+    {
+      "id": 15,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 714",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 714, les dispositions du Livre III, Titre II relatives aux agréments sont-elles applicables aux opérations de microassurance, sous réserve de certaines exclusions ?",
+      "options": {
+        "A": "Oui, sans aucune exclusion",
+        "B": "Oui, à l'exclusion de plusieurs articles listés (dont 326 à 330-2)",
+        "C": "Non, aucune règle d'agrément ne s'applique",
+        "D": "Non, un régime d'agrément totalement autonome est créé"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 714 rend applicables les dispositions du Livre III, Titre II relatives aux agréments, à l'exclusion des articles 326, 327, 328, 328-1, 328-2, 329-3 et 330-2, propres au régime général des entreprises d'assurance."
+    },
+    {
+      "id": 16,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 715",
+      "titre_article": "Agrément pour pratiquer des opérations de microassurance",
+      "question": "Selon l'article 715, les entreprises de microassurance peuvent-elles pratiquer des acceptations en réassurance ?",
+      "options": {
+        "A": "Non, sauf autorisation exceptionnelle de la Commission",
+        "B": "Oui, sans restriction",
+        "C": "Oui, mais uniquement pour les branches non-vie",
+        "D": "Non, cela leur est interdit"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 715 interdit expressément aux entreprises de microassurance de pratiquer des acceptations en réassurance, et pose le principe de spécialisation pour les entreprises souhaitant pratiquer l'épargne et la capitalisation."
+    },
+    {
+      "id": 17,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 716",
+      "titre_article": "Contrats souscrits en infraction à l'article 715",
+      "question": "Selon l'article 716, la nullité des contrats souscrits en infraction à l'article 715 est-elle opposable aux assurés de bonne foi ?",
+      "options": {
+        "A": "Non, cette nullité ne leur est pas opposable",
+        "B": "Oui, systématiquement",
+        "C": "Oui, sauf accord contraire",
+        "D": "Non, dans aucun cas ces contrats ne sont nuls"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 716 déclare nuls les contrats souscrits en infraction à l'article 715 (défaut d'agrément), mais précise que cette nullité n'est pas opposable aux assurés, souscripteurs et bénéficiaires de bonne foi."
+    },
+    {
+      "id": 18,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 717",
+      "titre_article": "Branches",
+      "question": "Selon l'article 717, parmi les branches suivantes, laquelle fait partie des branches « Vie » de la microassurance ?",
+      "options": {
+        "A": "Dommages aux biens",
+        "B": "Pertes de récoltes",
+        "C": "Epargne",
+        "D": "Pêche"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 717 classe les opérations de microassurance en 7 branches non vie (accidents corporels, maladie, pertes de récoltes, pertes de bétail, pêche, autres assurances agricoles, dommages aux biens) et 4 branches vie (décès, vie, épargne, capitalisation)."
+    },
+    {
+      "id": 19,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 718",
+      "titre_article": "Capital social",
+      "question": "Selon l'article 718, quel est le capital social minimal exigé pour une société anonyme de microassurance ?",
+      "options": {
+        "A": "300 millions de francs CFA",
+        "B": "100 millions de francs CFA",
+        "C": "1 milliard de francs CFA",
+        "D": "500 millions de francs CFA"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 718 fixe à 500 millions de francs CFA le capital social minimal des sociétés anonymes de microassurance, avec libération d'au moins les trois quarts avant constitution définitive."
+    },
+    {
+      "id": 20,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 719",
+      "titre_article": "Fonds d'établissement",
+      "question": "Selon l'article 719, quel est le fonds d'établissement minimal exigé pour une société mutuelle de microassurance ?",
+      "options": {
+        "A": "300 millions de francs CFA",
+        "B": "150 millions de francs CFA",
+        "C": "1 milliard de francs CFA",
+        "D": "500 millions de francs CFA"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 719 fixe à 300 millions de francs CFA le fonds d'établissement minimal des sociétés mutuelles de microassurance dont le siège social se trouve dans un Etat membre."
+    },
+    {
+      "id": 21,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 720",
+      "titre_article": "Contribution des entreprises de microassurance",
+      "question": "Selon l'article 720, sur quelle base les contributions des entreprises de microassurance destinées à couvrir les frais de contrôle sont-elles calculées ?",
+      "options": {
+        "A": "Sur le nombre de salariés",
+        "B": "Sur les primes ou cotisations émises, nettes d'impôts et d'annulations",
+        "C": "Sur le montant du capital social",
+        "D": "Sur le nombre de contrats souscrits"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 720 précise que l'assiette de contribution des entreprises de microassurance se calcule, comme pour les entreprises classiques (art. 307), à partir des primes ou cotisations émises, nettes d'impôts et d'annulations."
+    },
+    {
+      "id": 22,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 721",
+      "titre_article": "Sanctions des règles relatives à la souscription de contrats de microassurance",
+      "question": "Selon l'article 721, quelle amende (en pourcentage des primes émises) encourt une personne ayant sciemment commercialisé des produits de microassurance en infraction aux règles de distribution ?",
+      "options": {
+        "A": "Un montant fixe de 1 000 000 FCFA",
+        "B": "Entre 1% et 5%",
+        "C": "Entre 25% et 50%",
+        "D": "Entre 5% et 25%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 721 punit d'un emprisonnement de un à cinq ans et/ou d'une amende de 5% à 25% des primes émises la commercialisation illicite de produits de microassurance, la même peine s'appliquant à l'exercice sans agrément."
+    },
+    {
+      "id": 23,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 722",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 722, les dispositions du Livre III, Titre III (régime financier) sont-elles applicables aux opérations de microassurance ?",
+      "options": {
+        "A": "Non, un régime financier totalement autonome est créé",
+        "B": "Oui, mais uniquement pour les sociétés anonymes",
+        "C": "Non, seules certaines dispositions comptables s'appliquent",
+        "D": "Oui, sans exclusion mentionnée"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 722, très concis, dispose que les dispositions du Livre III, Titre III relatives au régime financier sont applicables aux opérations de microassurance."
+    },
+    {
+      "id": 24,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 723",
+      "titre_article": "Exigence de marge de solvabilité des sociétés mixtes",
+      "question": "Selon l'article 723, pour une société mixte pratiquant à la fois les branches 1 à 7 et la branche 11 (Décès), comment la branche 11 est-elle assimilée pour le calcul de la marge de solvabilité ?",
+      "options": {
+        "A": "Elle est assimilée à l'IARD",
+        "B": "Elle est assimilée à la branche Vie classique",
+        "C": "Elle est exclue du calcul",
+        "D": "Elle fait l'objet d'un calcul totalement distinct sans référence à l'IARD"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 723 précise que pour les sociétés mixtes pratiquant à la fois les branches 1 à 7 et la branche 11 de l'article 717, la marge de solvabilité est calculée selon l'article 337-2, le mode de gestion de la branche 11 étant assimilé à celui de l'IARD."
+    },
+    {
+      "id": 25,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 724",
+      "titre_article": "Excédent minimum de marge de solvabilité",
+      "question": "Selon l'article 724, à combien de pourcents de l'exigence de marge de solvabilité les éléments constitutifs de la marge d'une entreprise de microassurance doivent-ils s'élever au minimum ?",
+      "options": {
+        "A": "120%",
+        "B": "200%",
+        "C": "150%",
+        "D": "100%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 724 impose que les éléments constitutifs de la marge de solvabilité d'une entreprise de microassurance représentent au moins 150% de l'exigence de marge de solvabilité déterminée conformément aux articles 337-2, 337-3, 337-4 et 723."
+    },
+    {
+      "id": 26,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 725",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 725, les entreprises de microassurance ont-elles la faculté de ne pas produire les états modèles de l'article 422, à l'exception de ceux de l'article 729 ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les sociétés mutuelles",
+        "B": "Oui, cette faculté leur est accordée, sous réserve de l'article 729",
+        "C": "Non, tous les états de l'article 422 sont obligatoires sans exception",
+        "D": "Non, aucun état comptable n'est requis pour la microassurance"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 725 rend applicables les dispositions du Livre IV (sauf art. 405, 411, 411-1) et accorde aux entreprises de microassurance la faculté de ne pas produire les états de l'article 422, à l'exception de ceux énumérés à l'article 729."
+    },
+    {
+      "id": 27,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 726",
+      "titre_article": "Etats annuels",
+      "question": "Selon l'article 726, à quelles dates les entreprises de microassurance doivent-elles présenter un rapport semestriel d'activité ?",
+      "options": {
+        "A": "Le 30 avril et le 31 octobre",
+        "B": "Le 31 juillet et le 31 janvier",
+        "C": "Le 30 juin et le 31 décembre",
+        "D": "Le 28 février et le 31 août"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 726 impose aux entreprises de microassurance de présenter, en plus du compte rendu annuel (au plus tard le 1er juin), un rapport semestriel d'activité au plus tard le 31 juillet et le 31 janvier de chaque année."
+    },
+    {
+      "id": 28,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 727",
+      "titre_article": "Etats comptables",
+      "question": "Selon l'article 727, le dossier transmis à la Commission doit-il comporter un tableau de flux de trésorerie ?",
+      "options": {
+        "A": "Non, seul le bilan suffit",
+        "B": "Oui, il fait partie des documents obligatoires du dossier",
+        "C": "Oui, mais uniquement pour les sociétés anonymes",
+        "D": "Non, ce document n'est pas requis"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 727 énumère les documents du dossier comptable des entreprises de microassurance, dont un tableau de flux de trésorerie, en plus du bilan, des comptes 80 et 87, et des états C1, C4, C11."
+    },
+    {
+      "id": 29,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 728",
+      "titre_article": "Risques - Ventilation par catégorie",
+      "question": "Selon l'article 728, parmi les catégories suivantes, laquelle fait partie de la ventilation des risques en microassurance ?",
+      "options": {
+        "A": "Les assurances décès en couverture de prêts",
+        "B": "Les assurances de crédit à l'exportation",
+        "C": "Les assurances de responsabilité civile automobile",
+        "D": "Les assurances de transport maritime"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 728 ventile les risques de microassurance entre plusieurs catégories, dont les assurances décès en couverture de prêts, les autres assurances décès et invalidité, les assurances agricoles, l'épargne et la capitalisation."
+    },
+    {
+      "id": 30,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 729",
+      "titre_article": "Ratios de performance",
+      "question": "Selon l'article 729, à quelle date au plus tard les sociétés de microassurance doivent-elles produire leurs ratios de performance à la Commission ?",
+      "options": {
+        "A": "Le 1er septembre",
+        "B": "Le 1er août",
+        "C": "Le 1er juillet",
+        "D": "Le 1er juin"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 729 impose la production des ratios de performance (revenu net, charges de gestion, charges de sinistres, fidélisation, solvabilité, liquidité, etc.) dans un délai de trente jours après l'assemblée générale et au plus tard le 1er août."
+    },
+    {
+      "id": 31,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 730",
+      "titre_article": "États modèles",
+      "question": "Selon l'article 730, les états comptables et statistiques des entreprises de microassurance doivent-ils être établis conformément aux modèles présentés à l'article 433 ?",
+      "options": {
+        "A": "Oui, mais uniquement pour le bilan",
+        "B": "Non, chaque entreprise choisit librement sa présentation",
+        "C": "Oui, conformément à ces modèles",
+        "D": "Non, des modèles totalement distincts sont créés pour la microassurance"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 730 impose que les états comptables et statistiques des entreprises de microassurance soient établis conformément aux modèles de l'article 433, la Commission fixant par circulaire le modèle du tableau de flux de trésorerie."
+    },
+    {
+      "id": 32,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 731",
+      "titre_article": "Personnes habilitées pour la présentation des opérations de microassurance",
+      "question": "Selon l'article 731, les institutions de microfinance peuvent-elles présenter des opérations de microassurance, sous condition d'obtenir une carte professionnelle ?",
+      "options": {
+        "A": "Non, cette possibilité n'existe pas pour la microassurance",
+        "B": "Oui, mais uniquement en tant que sous-traitant d'un courtier",
+        "C": "Non, seuls les courtiers et agents généraux classiques sont habilités",
+        "D": "Oui, elles figurent explicitement parmi les personnes habilitées"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 731 dresse une liste très large de 16 catégories de personnes habilitées à présenter des opérations de microassurance, sous condition de carte professionnelle, incluant les institutions de microfinance, les mutuelles de santé, les ONG et les opérateurs de téléphonie mobile."
+    },
+    {
+      "id": 33,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 732",
+      "titre_article": "Carte professionnelle pour les personnes habilitées à administrer et à présenter des opérations de microassurance",
+      "question": "Selon l'article 732, quelle est la durée minimale de formation en assurance requise pour obtenir la carte professionnelle en microassurance, à défaut d'expérience ?",
+      "options": {
+        "A": "Vingt-quatre (24) heures",
+        "B": "Quarante-huit (48) heures",
+        "C": "Deux cents (200) heures",
+        "D": "Cent (100) heures"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 732 exige, pour obtenir la carte professionnelle, une formation en assurance d'au moins quarante-huit heures ou une expérience dans le domaine des assurances, l'entreprise répondant des fautes commises par ces personnes dans l'exécution de leur mandat."
+    },
+    {
+      "id": 34,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 733",
+      "titre_article": "Rémunération des distributeurs, intermédiaires et agents",
+      "question": "Selon l'article 733, qui fixe les taux de commission et les conditions de rémunération des distributeurs et intermédiaires de microassurance dans chaque Etat ?",
+      "options": {
+        "A": "Chaque entreprise de microassurance librement",
+        "B": "La Commission Régionale de Contrôle des Assurances",
+        "C": "Le Secrétariat Général de la CIMA",
+        "D": "Le Ministre en charge des assurances"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 733, très concis, confie au Ministre en charge des assurances de chaque Etat la fixation des taux de commission et des conditions de rémunération des distributeurs, intermédiaires et agents de microassurance."
+    },
+    {
+      "id": 35,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 734",
+      "titre_article": "Fiscalité de la microassurance",
+      "question": "Selon l'article 734, chaque Etat membre peut-il fixer un régime fiscal incitatif et dérogatoire pour les opérations de microassurance ?",
+      "options": {
+        "A": "Non, un régime fiscal unique s'applique dans toute la zone CIMA",
+        "B": "Non, la fiscalité de la microassurance suit le droit commun sans exception",
+        "C": "Oui, mais uniquement pour les cinq premières années",
+        "D": "Oui, cette possibilité est expressément prévue"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 734, très concis, permet à chaque Etat membre de fixer un régime fiscal incitatif et dérogatoire pour les opérations de microassurance."
+    },
+    {
+      "id": 36,
+      "livre": "Livre VII - La Microassurance",
+      "article": "Article 735",
+      "titre_article": "Dispositions transitoires",
+      "question": "Selon l'article 735, quel délai était accordé aux entreprises proposant déjà des opérations de microassurance pour se conformer au Code, avant l'entrée en vigueur des présentes dispositions ?",
+      "options": {
+        "A": "Deux (2) ans",
+        "B": "Six (6) mois",
+        "C": "Un (1) an",
+        "D": "Trois (3) ans"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 735 accordait aux entreprises proposant déjà des opérations de microassurance au public un délai d'un an pour se conformer au Code, sous peine des sanctions prévues à l'article 721."
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "titre": "Complément - Méthodes de calcul des provisions techniques, des placements et actifs admis, de la marge de solvabilité et des états statistiques et comptables de fin de période",
+  "description": "Ensemble complémentaire de QCM transversaux, couvrant les articles du Code CIMA relatifs aux méthodes de calcul des provisions techniques (Livre III), aux placements, actifs admis et limites de représentation des engagements réglementés (Livre III), à la marge de solvabilité (Livre III, et par renvoi Livres VII et VIII), et aux états statistiques et comptables de fin de période (Livre IV, et par renvoi Livre VII).",
+  "nombre_qcm": 30,
+  "qcm": [
+    {
+      "id": 1,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-10 (Livre III)",
+      "titre_reference": "Provision pour risques en cours - Taux",
+      "question": "Selon l'article 334-10, le montant minimal de la provision pour risques en cours s'obtient en multipliant les primes ou cotisations non annulées de l'exercice inventorié par quel pourcentage ?",
+      "options": {
+        "A": "50%",
+        "B": "40%",
+        "C": "36%",
+        "D": "25%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 334-10 fixe à 36% des primes ou cotisations de l'exercice inventorié, non annulées à la date de l'inventaire, le taux de calcul du montant minimal de la provision pour risques en cours."
+    },
+    {
+      "id": 2,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-10 (Livre III)",
+      "titre_reference": "Provision pour risques en cours - Application numérique",
+      "question": "Une entreprise IARD a émis 500 000 000 FCFA de primes non annulées à la date de l'inventaire, entièrement à échéance annuelle. Selon la méthode de l'article 334-10, quel est le montant minimal de la provision pour risques en cours ?",
+      "options": {
+        "A": "180 000 000 FCFA",
+        "B": "150 000 000 FCFA",
+        "C": "200 000 000 FCFA",
+        "D": "125 000 000 FCFA"
+      },
+      "reponse_correcte": "A",
+      "justification": "En appliquant le taux de 36% prévu à l'article 334-10 à l'assiette de 500 000 000 FCFA de primes non annulées, on obtient 500 000 000 × 36% = 180 000 000 FCFA de provision minimale pour risques en cours."
+    },
+    {
+      "id": 3,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-13 (Livre III)",
+      "titre_reference": "Chargement de gestion de la provision pour sinistres à payer",
+      "question": "Selon l'article 334-13, à quel taux minimal est fixé le chargement de gestion venant compléter la provision pour sinistres à payer calculée conformément à l'article 334-12 ?",
+      "options": {
+        "A": "5%",
+        "B": "2%",
+        "C": "10%",
+        "D": "15%"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 334-13 impose que la provision pour sinistres à payer soit complétée par un chargement de gestion suffisant pour liquider tous les sinistres, ce chargement ne pouvant être inférieur à 5%."
+    },
+    {
+      "id": 4,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-14 (Livre III)",
+      "titre_reference": "Provision pour risque d'exigibilité",
+      "question": "Selon l'article 334-14, la provision pour risque d'exigibilité des engagements techniques doit-elle être constituée lorsque la valeur des placements inscrite au bilan (évaluée au coût, 1° de l'art. 335-12) est supérieure à leur valeur de réalisation (2° de l'art. 335-12) ?",
+      "options": {
+        "A": "Oui, la provision est alors égale à la différence entre les deux évaluations",
+        "B": "Non, dans ce cas aucune provision n'est requise",
+        "C": "Oui, mais seulement si l'écart dépasse 20%",
+        "D": "Non, cette provision ne concerne que les placements immobiliers"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 334-14 dispose que la provision pour risque d'exigibilité est constituée, à hauteur de la différence constatée, lorsque la valeur au bilan des placements excède leur valeur de réalisation évaluée selon le 2° de l'article 335-12."
+    },
+    {
+      "id": 5,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-6 (Livre III)",
+      "titre_reference": "Provision mathématique des contrats à taux majorés",
+      "question": "Selon l'article 334-6, si le taux du tarif d'un contrat à taux majoré est de 6% et le taux de rendement réel de l'actif représentatif, diminué d'un cinquième, est de 4,5%, quel taux doit être retenu pour le calcul de la provision mathématique ?",
+      "options": {
+        "A": "5% par défaut",
+        "B": "La moyenne des deux, soit 5,25%",
+        "C": "4,5% (le plus faible des deux taux)",
+        "D": "6% (le taux du tarif)"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 334-6 impose que la provision mathématique des contrats à taux majorés soit calculée d'après le plus faible des deux taux : celui du tarif, ou le taux de rendement réel de l'actif représentatif diminué d'un cinquième. Ici, 4,5% est inférieur à 6% et doit donc être retenu."
+    },
+    {
+      "id": 6,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-2 (Livre III)",
+      "titre_reference": "Définition de la provision mathématique",
+      "question": "Selon l'article 334-2, comment la provision mathématique est-elle définie pour les opérations d'assurance sur la vie et de capitalisation ?",
+      "options": {
+        "A": "La différence entre les valeurs actuelles probables des engagements respectivement pris par l'assureur et par les assurés",
+        "B": "Le montant total des primes encaissées dans l'année",
+        "C": "Le capital social minimal réglementaire",
+        "D": "La somme des sinistres payés au cours de l'exercice"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 334-2 définit la provision mathématique comme la différence entre les valeurs actuelles probables des engagements respectivement pris par l'assureur et par les assurés."
+    },
+    {
+      "id": 7,
+      "theme": "Provisions techniques",
+      "reference": "Article 334-7 (Livre III)",
+      "titre_reference": "Primes payées d'avance",
+      "question": "Selon l'article 334-7, une prime d'assurance vie payée d'avance à la date de l'inventaire doit-elle être portée en provision mathématique pour son montant brut, diminué de la commission d'encaissement, escompté au taux du tarif ?",
+      "options": {
+        "A": "Oui, c'est exactement la méthode de calcul prescrite",
+        "B": "Oui, mais escomptée au taux légal, non au taux du tarif",
+        "C": "Non, elle n'entre pas dans le calcul de la provision mathématique",
+        "D": "Non, elle est portée pour son montant brut sans aucun ajustement"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 334-7 impose que les primes vie payées d'avance à la date de l'inventaire, en sus des fractions échues, soient portées en provision mathématique pour leur montant brut, diminué de la commission d'encaissement, escompté au taux du tarif."
+    },
+    {
+      "id": 8,
+      "theme": "Provisions techniques",
+      "reference": "Article 918 (Livre IX - Takaful)",
+      "titre_reference": "Provision de stabilité Takaful",
+      "question": "Selon l'article 918, quel pourcentage minimal du surplus d'assurance annuel une entreprise Takaful doit-elle prélever pour la provision de stabilité, et jusqu'à quel plafond (en pourcentage des cotisations nettes d'annulations) ce prélèvement reste-t-il obligatoire ?",
+      "options": {
+        "A": "Au moins 20%, jusqu'à un plafond de 40%",
+        "B": "Au moins 30%, jusqu'à un plafond de 50% des cotisations nettes d'annulations",
+        "C": "Au moins 10%, jusqu'à un plafond de 20% des cotisations",
+        "D": "Au moins 50%, sans plafond"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 918 impose le prélèvement d'au moins 30% du surplus d'assurance annuel pour constituer la provision de stabilité, ce prélèvement cessant d'être obligatoire lorsque la provision atteint 50% des cotisations nettes d'annulations de l'année comptable en cours."
+    },
+    {
+      "id": 9,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335 (Livre III)",
+      "titre_reference": "Règle de congruence - Localisation",
+      "question": "Selon l'article 335, quelle est la quotité maximale des actifs représentatifs des engagements réglementés pouvant être placés et localisés dans un autre Etat membre de la CIMA que celui où les risques ont été souscrits ?",
+      "options": {
+        "A": "50%",
+        "B": "75%",
+        "C": "30%",
+        "D": "20%"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 335 impose que les engagements réglementés soient en principe représentés par des actifs localisés dans l'Etat membre de souscription des risques, mais admet, dans la limite de 50% des actifs représentatifs, une localisation dans d'autres Etats membres de la CIMA."
+    },
+    {
+      "id": 10,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335-4 (Livre III)",
+      "titre_reference": "Règle de dispersion - Limite par émetteur",
+      "question": "Selon l'article 335-4, le ratio de dispersion de droit commun de 5% pour l'ensemble des valeurs émises par un même organisme peut, sous conditions, atteindre quel taux maximal pour les titres d'un même émetteur ?",
+      "options": {
+        "A": "8%",
+        "B": "10%",
+        "C": "15%",
+        "D": "20%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 335-4 permet que le ratio de dispersion de droit commun de 5% atteigne 10% pour les titres d'un même émetteur, à condition que la valeur des titres de l'ensemble des émetteurs admis au-delà de 5% n'excède pas 40% du montant total des engagements réglementés."
+    },
+    {
+      "id": 11,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335-7 (Livre III)",
+      "titre_reference": "Limite d'acquisition d'immeubles grevés de droits réels",
+      "question": "Selon l'article 335-7, une entreprise d'assurance ne peut acquérir un immeuble grevé de droits réels représentant plus de quel pourcentage de sa valeur, sauf autorisation exceptionnelle de la Commission ?",
+      "options": {
+        "A": "50%",
+        "B": "100%",
+        "C": "65%",
+        "D": "80%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 335-7 limite à 65% de leur valeur l'acquisition d'immeubles grevés de droits réels par les entreprises d'assurance, sauf autorisation exceptionnelle de la Commission de Contrôle."
+    },
+    {
+      "id": 12,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335-8 (Livre III)",
+      "titre_reference": "Prêts hypothécaires de premier rang",
+      "question": "Selon l'article 335-8, l'ensemble des privilèges et hypothèques de premier rang garantissant un prêt admis en représentation des engagements réglementés ne doit pas excéder quel pourcentage de la valeur vénale du bien constituant la garantie ?",
+      "options": {
+        "A": "100%",
+        "B": "50%",
+        "C": "65%",
+        "D": "80%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 335-8 impose que l'ensemble des privilèges et hypothèques de premier rang garantissant un prêt hypothécaire admis en représentation n'excède pas 65% de la valeur vénale de l'immeuble, du navire ou de l'aéronef constituant la garantie, estimée au jour de la conclusion du prêt."
+    },
+    {
+      "id": 13,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335-1 (Livre III)",
+      "titre_reference": "Catégorie des titres d'Etat - Limites globales",
+      "question": "Selon l'article 335-1 (1°), les obligations et bons du Trésor émis ou garantis par un Etat membre de la CIMA sont admis en représentation des engagements réglementés dans quelle fourchette (minimum et maximum) du montant total de ces engagements ?",
+      "options": {
+        "A": "Maximum 60% et minimum 20%",
+        "B": "Maximum 30% et minimum 5%",
+        "C": "Maximum 40% et minimum 10%",
+        "D": "Maximum 50% et minimum 15%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 335-1 (1°) admet les obligations, bons du Trésor et autres valeurs émises ou garanties par un Etat membre de la CIMA dans la limite globale de 50% et avec un minimum de 15% du montant total des engagements réglementés."
+    },
+    {
+      "id": 14,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335-1 (Livre III)",
+      "titre_reference": "Catégorie des actions et titres de créance négociables",
+      "question": "Selon l'article 335-1 (2°), les titres de créance négociables et les actions cotées ou faisant l'objet d'un appel public à l'épargne sont admis en représentation des engagements réglementés dans quelle limite globale maximale ?",
+      "options": {
+        "A": "20%",
+        "B": "40%",
+        "C": "50%",
+        "D": "30%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 335-1 (2°) admet les titres de créance négociables et actions cotées (ou faisant l'objet d'un appel public à l'épargne) dans une limite globale de 40% du montant total des engagements réglementés."
+    },
+    {
+      "id": 15,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 335-3 (Livre III)",
+      "titre_reference": "Primes arriérées de moins d'un an",
+      "question": "Selon l'article 335-3, jusqu'à quel pourcentage de son montant la provision pour risques en cours peut-elle être représentée par des primes ou cotisations arriérées de moins d'un an, nettes d'impôts, de taxes et de commissions ?",
+      "options": {
+        "A": "15%",
+        "B": "50%",
+        "C": "20%",
+        "D": "30%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 335-3 permet que la provision pour risques en cours soit représentée, jusqu'à concurrence de 30% de son montant, par des primes ou cotisations nettes d'impôts, de taxes et de commissions, de moins d'un an de date."
+    },
+    {
+      "id": 16,
+      "theme": "Placements et actifs admis",
+      "reference": "Article 919 (Livre IX - Takaful)",
+      "titre_reference": "Placement minimal en Sukuk d'Etat",
+      "question": "Selon l'article 919 (régime Takaful), quel est le pourcentage minimal des engagements réglementés que doit représenter le placement en Sukuk émis ou garantis par un Etat membre de la CIMA ?",
+      "options": {
+        "A": "2%",
+        "B": "10%",
+        "C": "5%",
+        "D": "15%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 919 impose un placement minimal de 5% des engagements réglementés en Sukuk émis ou garantis par un Etat membre de la CIMA, parmi une liste détaillée d'actifs compatibles avec la charia admissibles en représentation des provisions techniques."
+    },
+    {
+      "id": 17,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 337-2 (Livre III)",
+      "titre_reference": "Méthode 1 IARD - Calcul par rapport aux primes",
+      "question": "Selon l'article 337-2, dans la première méthode de calcul de la marge de solvabilité minimale des sociétés IARD (méthode par rapport aux primes), quel pourcentage est appliqué au total des primes nettes d'annulations, ce résultat étant ensuite ajusté par le rapport sinistres nets/bruts de réassurance (jamais inférieur à 50%) ?",
+      "options": {
+        "A": "15%",
+        "B": "25%",
+        "C": "30%",
+        "D": "20%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 337-2 applique, dans sa première méthode, un taux de 20% au total des primes directes ou acceptées en réassurance, nettes d'annulations, ce montant étant ensuite pondéré par le rapport entre les sinistres nets et bruts de réassurance, ce rapport ne pouvant être inférieur à 50%."
+    },
+    {
+      "id": 18,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 337-2 (Livre III)",
+      "titre_reference": "Méthode 2 IARD - Calcul par rapport à la charge de sinistres",
+      "question": "Selon l'article 337-2, dans la seconde méthode de calcul (par rapport à la charge moyenne annuelle des sinistres), quel pourcentage est appliqué au tiers du montant des sinistres calculé sur les trois derniers exercices ?",
+      "options": {
+        "A": "30%",
+        "B": "20%",
+        "C": "25%",
+        "D": "33%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 337-2 applique, dans sa seconde méthode, un pourcentage de 25% au tiers du montant obtenu à partir des sinistres payés et des provisions pour sinistres à payer sur les trois derniers exercices, ce résultat étant ensuite pondéré par le même rapport sinistres nets/bruts."
+    },
+    {
+      "id": 19,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 337-3 (Livre III)",
+      "titre_reference": "Marge des sociétés vie",
+      "question": "Selon l'article 337-3, le montant minimal de la marge de solvabilité des sociétés vie est égal à 5% de la somme des provisions mathématiques concernées, ce résultat étant pondéré par un rapport de réassurance qui ne peut être inférieur à quel seuil ?",
+      "options": {
+        "A": "100%",
+        "B": "70%",
+        "C": "50%",
+        "D": "85%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 337-3 fixe à 5% des provisions mathématiques (1° et 3° de l'article 334-2) le montant minimal de la marge de solvabilité des sociétés vie, ce résultat étant multiplié par le rapport entre provisions mathématiques nettes et brutes de réassurance, ce rapport ne pouvant être inférieur à 85%."
+    },
+    {
+      "id": 20,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 337-1 (Livre III)",
+      "titre_reference": "Eléments constitutifs - Titres et emprunts subordonnés",
+      "question": "Selon l'article 337-1, les fonds provenant de titres ou emprunts subordonnés sont admis dans la marge de solvabilité jusqu'à concurrence de quel pourcentage maximal de cette marge, ce taux étant réduit à 25% pour les emprunts à durée déterminée ?",
+      "options": {
+        "A": "75%",
+        "B": "25%",
+        "C": "50%",
+        "D": "33%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 337-1 admet les fonds provenant de titres ou emprunts subordonnés dans la marge de solvabilité jusqu'à concurrence de 50% de cette marge, cette proportion étant réduite à 25% pour les fonds provenant de titres ou emprunts à durée déterminée."
+    },
+    {
+      "id": 21,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 337-4 (Livre III)",
+      "titre_reference": "Sociétés mixtes IARD/Vie",
+      "question": "Selon l'article 337-4, comment est calculée la marge de solvabilité minimale d'une société pratiquant à la fois des opérations dans les branches IARD (1 à 18) et vie (20 à 23) de l'article 328 ?",
+      "options": {
+        "A": "Seule la méthode vie s'applique à l'ensemble de l'activité",
+        "B": "Elle est égale à la somme des marges minimales calculées séparément selon les méthodes des articles 337-2 et 337-3",
+        "C": "On retient la moyenne arithmétique des deux méthodes",
+        "D": "On applique uniquement la méthode la plus favorable à l'entreprise"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 337-4 dispose que pour les sociétés mixtes pratiquant à la fois des branches IARD et vie, la marge de solvabilité minimale est égale à la somme des marges obtenues en appliquant séparément les méthodes des articles 337-2 et 337-3 à chaque catégorie d'opérations."
+    },
+    {
+      "id": 22,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 724 (Livre VII - Microassurance)",
+      "titre_reference": "Excédent minimum de marge en microassurance",
+      "question": "Selon l'article 724, les éléments constitutifs de la marge de solvabilité d'une entreprise de microassurance doivent représenter au moins quel pourcentage de l'exigence de marge de solvabilité, calculée selon les mêmes méthodes que pour les sociétés classiques ?",
+      "options": {
+        "A": "200%",
+        "B": "100%",
+        "C": "150%",
+        "D": "120%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 724 impose que les éléments constitutifs de la marge de solvabilité d'une entreprise de microassurance représentent au moins 150% de l'exigence de marge de solvabilité déterminée conformément aux articles 337-2, 337-3, 337-4 et 723."
+    },
+    {
+      "id": 23,
+      "theme": "Marge de solvabilité",
+      "reference": "Article 816 (Livre VIII - Réassurance)",
+      "titre_reference": "Marge de solvabilité des entreprises de réassurance",
+      "question": "Selon l'article 816, le montant de l'exigence de marge de solvabilité d'une entreprise de réassurance est-il calculé selon les mêmes bases que pour les sociétés anonymes d'assurance classiques (articles 337-2 et suivants) ?",
+      "options": {
+        "A": "Non, aucune exigence de marge n'est prévue pour la réassurance",
+        "B": "Oui, les mêmes bases de calcul s'appliquent",
+        "C": "Non, un référentiel Solvabilité II spécifique s'applique",
+        "D": "Oui, mais avec un coefficient multiplicateur de 2"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 816 impose à toute entreprise de réassurance de justifier d'une marge de solvabilité suffisante, calculée selon les mêmes bases que pour les sociétés anonymes d'assurance, fixées aux articles 337-2 et suivants du Code."
+    },
+    {
+      "id": 24,
+      "theme": "États statistiques et comptables",
+      "reference": "Article 422 (Livre IV)",
+      "titre_reference": "État C1",
+      "question": "Selon l'article 422, l'état C1 que les entreprises doivent établir chaque année correspond à quel document ?",
+      "options": {
+        "A": "Le mouvement des polices, capitaux ou rentes assurés",
+        "B": "La liste détaillée des placements",
+        "C": "La marge de solvabilité",
+        "D": "Le compte d'exploitation générale par catégories"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 422 énumère les états annuels obligatoires, dont l'état C1 « Compte d'exploitation générale par catégories », permettant l'analyse des résultats techniques ventilés par catégorie de risques."
+    },
+    {
+      "id": 25,
+      "theme": "États statistiques et comptables",
+      "reference": "Article 422 (Livre IV)",
+      "titre_reference": "État C4",
+      "question": "Selon l'article 422, l'état C4 a pour objet de présenter :",
+      "options": {
+        "A": "Les soldes de réassurance par réassureur",
+        "B": "Les engagements réglementés et les actifs représentant ces engagements",
+        "C": "Les chargements et frais de l'entreprise",
+        "D": "La participation aux résultats techniques et financiers"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 422 identifie l'état C4 comme portant sur les « Engagements réglementés et actifs représentant ces engagements », document central du contrôle prudentiel de la couverture des provisions."
+    },
+    {
+      "id": 26,
+      "theme": "États statistiques et comptables",
+      "reference": "Article 422 (Livre IV)",
+      "titre_reference": "État C11",
+      "question": "Selon l'article 422, à quel élément l'état C11 que les entreprises doivent produire chaque année correspond-il ?",
+      "options": {
+        "A": "À la marge de solvabilité",
+        "B": "Aux mouvements de polices de l'exercice",
+        "C": "Au compte de résultat par catégorie",
+        "D": "À la liste détaillée des placements"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 422 identifie l'état C11 comme l'état relatif à la « Marge de solvabilité », document annuel obligatoire permettant à la Commission de vérifier le respect de l'exigence réglementaire."
+    },
+    {
+      "id": 27,
+      "theme": "États statistiques et comptables",
+      "reference": "Article 422-2 (Livre IV)",
+      "titre_reference": "États trimestriels T1 et T2",
+      "question": "Selon l'article 422-2, quels états trimestriels les entreprises d'assurance doivent-elles produire pour chaque trimestre civil ?",
+      "options": {
+        "A": "Les états T1 (flux trimestriels relatifs aux opérations réalisées) et T2 (recours inter-compagnies et recours pour compte automobile)",
+        "B": "Uniquement le bilan complet",
+        "C": "Uniquement la marge de solvabilité",
+        "D": "Aucun état trimestriel n'est requis, seuls les états semestriels le sont"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 422-2 impose la production, pour chaque trimestre civil, des états T1 (flux trimestriels relatifs aux opérations réalisées) et T2 (recours inter-compagnies et recours pour compte automobile), arrêtés au dernier jour du dernier mois du trimestre."
+    },
+    {
+      "id": 28,
+      "theme": "États statistiques et comptables",
+      "reference": "Articles 405 et 424 (Livre IV)",
+      "titre_reference": "Date limite de production du compte rendu annuel",
+      "question": "Selon les articles 405 et 424, à quelle date au plus tard le compte rendu détaillé annuel des opérations doit-il être produit à la Commission de Contrôle des Assurances ?",
+      "options": {
+        "A": "Le 31 mars",
+        "B": "Le 1er juin",
+        "C": "Le 31 juillet",
+        "D": "Le 1er septembre"
+      },
+      "reponse_correcte": "B",
+      "justification": "Les articles 405 et 424 imposent la production du compte rendu détaillé annuel des opérations à la Commission de Contrôle des Assurances et au Ministre en charge des assurances au plus tard le 1er juin de chaque année."
+    },
+    {
+      "id": 29,
+      "theme": "États statistiques et comptables",
+      "reference": "Article 422-1 (Livre IV)",
+      "titre_reference": "États G1 à G16 de surveillance complémentaire",
+      "question": "Selon l'article 422-1, les états G1 à G16 concernent quelles entreprises spécifiquement ?",
+      "options": {
+        "A": "Uniquement les sociétés de microassurance",
+        "B": "Uniquement les entreprises de réassurance",
+        "C": "Toutes les entreprises d'assurance sans distinction",
+        "D": "Les entreprises tenues d'établir des comptes consolidés ou combinés, dans le cadre de la surveillance complémentaire des groupes"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 422-1 impose aux entreprises tenues d'établir des comptes consolidés ou combinés en application de l'article 434 d'établir chaque année une série d'états spécifiques (G1 à G16) relatifs à la surveillance complémentaire des groupes d'assurance."
+    },
+    {
+      "id": 30,
+      "theme": "États statistiques et comptables",
+      "reference": "Article 729 (Livre VII - Microassurance)",
+      "titre_reference": "Ratio de solvabilité en microassurance",
+      "question": "Selon l'article 729, le ratio de solvabilité d'une société de microassurance est-il obtenu en divisant les éléments d'actif admis par les engagements réglementés ?",
+      "options": {
+        "A": "Non, ce ratio ne figure pas parmi les ratios de performance de microassurance",
+        "B": "Non, c'est l'inverse : engagements réglementés divisés par éléments d'actif admis",
+        "C": "Oui, mais le résultat est ensuite multiplié par le nombre d'assurés",
+        "D": "Oui, c'est exactement cette formule"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 729 définit le ratio de solvabilité des sociétés de microassurance comme le rapport entre les éléments d'actif admis et les engagements réglementés (Ratio de solvabilité = Eléments d'actif admis / Engagements réglementés)."
+    }
+  ]
+}

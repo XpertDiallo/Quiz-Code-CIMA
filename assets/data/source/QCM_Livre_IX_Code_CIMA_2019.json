@@ -1,0 +1,651 @@
+{
+  "livre": "Livre IX - Assurance Takaful",
+  "nombre_qcm": 43,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 900",
+      "titre_article": "Régime d'assurance Takaful",
+      "question": "Selon l'article 900, la « cotisation » versée dans le cadre de l'assurance Takaful est-elle qualifiée de donation ?",
+      "options": {
+        "A": "Non, elle est qualifiée de prime d'assurance classique",
+        "B": "Oui, mais uniquement pour l'assurance Takaful famille",
+        "C": "Oui, elle est versée en guise de donation",
+        "D": "Non, elle est qualifiée de prêt remboursable"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 900 définit l'assurance Takaful comme un régime contractuel par lequel des adhérents s'engagent à s'entraider en versant une somme en guise de donation appelée « cotisation », dont la somme constitue le fonds des adhérents, totalement séparé des comptes de l'entreprise."
+    },
+    {
+      "id": 2,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 901",
+      "titre_article": "Compatibilité des activités d'assurance Takaful avec les préceptes de la Sharia",
+      "question": "Selon l'article 901, les placements et investissements des entreprises d'assurance Takaful doivent-ils être conformes aux normes charaïques ?",
+      "options": {
+        "A": "Non, cette exigence ne s'applique qu'à l'assurance Takaful famille",
+        "B": "Non, seule l'activité d'assurance proprement dite y est soumise",
+        "C": "Oui, y compris les placements et investissements",
+        "D": "Oui, mais uniquement pour les entreprises exclusivement Takaful"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 901, très concis, impose que toutes les activités des entreprises d'assurance Takaful, y compris les placements et investissements, soient conformes aux normes charaïques."
+    },
+    {
+      "id": 3,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 902",
+      "titre_article": "Dispositions générales relatives aux règles applicables au contrat d'assurance Takaful",
+      "question": "Selon l'article 902, à défaut de dispositions spécifiques au Takaful, les autres dispositions du Code des assurances s'appliquent-elles automatiquement sans condition ?",
+      "options": {
+        "A": "Oui, mais uniquement après un délai de six mois",
+        "B": "Non, seulement dans la mesure où elles ne sont pas contraires aux principes du Takaful, après avis conforme du Comité charaïque",
+        "C": "Oui, sans aucune condition",
+        "D": "Non, aucune disposition du Code général ne s'applique jamais au Takaful"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 902 prévoit qu'à défaut de dispositions spécifiques au Takaful, les autres dispositions du Code s'appliquent seulement dans la mesure où elles ne sont pas contraires aux règles et principes du Takaful, après avis conforme du Comité charaïque de l'entreprise."
+    },
+    {
+      "id": 4,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 903",
+      "titre_article": "Exercice des opérations d'assurance Takaful",
+      "question": "Selon l'article 903, une entreprise d'assurance conventionnelle peut-elle pratiquer le Takaful sous forme d'une « fenêtre Takaful » ?",
+      "options": {
+        "A": "Oui, sous réserve d'une extension d'agrément et de séparation des opérations Takaful et conventionnelles",
+        "B": "Non, seules les entreprises exclusivement Takaful peuvent exercer cette activité",
+        "C": "Non, cette possibilité n'est pas prévue par le Code",
+        "D": "Oui, sans aucune condition particulière"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 903 permet à une entreprise d'assurance conventionnelle de pratiquer le Takaful sous forme d'une « fenêtre Takaful », sous réserve d'une extension d'agrément et de la séparation totale des opérations Takaful et conventionnelles."
+    },
+    {
+      "id": 5,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 903-1",
+      "titre_article": "Séparation des fonds des actionnaires et des participants",
+      "question": "Selon l'article 903-1, l'entreprise d'assurance Takaful doit-elle tenir deux comptes distincts, l'un pour les actionnaires et l'autre pour les participants ?",
+      "options": {
+        "A": "Oui, cette séparation est obligatoire et doit être constatée dans les états de synthèse",
+        "B": "Non, cette séparation n'est requise que pour les grandes entreprises",
+        "C": "Non, un compte unique suffit",
+        "D": "Oui, mais uniquement pour l'assurance Takaful famille"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 903-1 impose la tenue de deux comptes distincts (capital des actionnaires et fonds des participants), cette séparation devant être constatée dans les états de synthèse de l'entreprise."
+    },
+    {
+      "id": 6,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 903-2",
+      "titre_article": "Propriété du fonds de souscription",
+      "question": "Selon l'article 903-2, le rendement des investissements découlant des souscriptions appartient-il aux actionnaires de l'entreprise ?",
+      "options": {
+        "A": "Oui, il leur revient intégralement",
+        "B": "Oui, mais uniquement à hauteur de 50%",
+        "C": "Non, il revient à l'Etat membre",
+        "D": "Non, il demeure la propriété collective des souscripteurs détenteurs du fonds des participants"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 903-2 dispose que le montant des souscriptions ainsi que le rendement des investissements en découlant demeurent la propriété collective des souscripteurs détenteurs du fonds des participants."
+    },
+    {
+      "id": 7,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 903-3",
+      "titre_article": "Droits et obligations des participants",
+      "question": "Selon l'article 903-3, si des pertes financières sont dues à un manquement de l'entreprise d'assurance Takaful, à qui incombent-elles ?",
+      "options": {
+        "A": "Aux participants, sans exception",
+        "B": "Au Comité charaïque",
+        "C": "A l'Etat membre concerné",
+        "D": "A l'entreprise d'assurance Takaful elle-même"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 903-3 dispose que les participants supportent les pertes financières résultant des opérations d'assurance ou d'investissement de leur fonds, sauf si ces pertes sont dues à un manquement de l'entreprise, auquel cas elles incombent à cette dernière."
+    },
+    {
+      "id": 8,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 903-4",
+      "titre_article": "Propriété des excédents de souscription",
+      "question": "Selon l'article 903-4, les actionnaires de l'entreprise d'assurance Takaful ont-ils un droit sur l'excédent du fonds des participants ?",
+      "options": {
+        "A": "Non, sauf décision contraire de l'assemblée générale",
+        "B": "Non, ils n'ont aucun droit sur cet excédent",
+        "C": "Oui, dans la limite de leur participation au capital",
+        "D": "Oui, à hauteur de 50%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 903-4 dispose que l'excédent (solde après déduction des sinistres, réassurance et provisions) est la propriété absolue des participants et sera réparti entre eux, les actionnaires n'ayant aucun droit sur cet excédent."
+    },
+    {
+      "id": 9,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 904",
+      "titre_article": "Gestion du fonds des participants - Responsabilité",
+      "question": "Selon l'article 904, le contrat d'assurance Takaful doit-il comporter une clause engageant l'entreprise à supporter les pertes résultant d'un manquement à ses obligations ?",
+      "options": {
+        "A": "Non, cette responsabilité n'existe pas en Takaful",
+        "B": "Oui, cette clause est obligatoire",
+        "C": "Oui, mais uniquement pour l'assurance Takaful général",
+        "D": "Non, cette clause est facultative"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 904 impose que le contrat d'assurance Takaful comporte une clause par laquelle l'entreprise s'engage à gérer les fonds au mieux des intérêts des participants et à supporter toute perte résultant d'un manquement à ses obligations contractuelles."
+    },
+    {
+      "id": 10,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 905",
+      "titre_article": "Gestion des opérations d'assurances Takaful",
+      "question": "Selon l'article 905, quels sont les deux modèles de gestion possibles pour l'entreprise d'assurance Takaful agissant en qualité d'opérateur ?",
+      "options": {
+        "A": "Uniquement un contrat de vente classique",
+        "B": "Le mandat (Wakala) seul, ou le cumul du mandat et de la Moudharaba",
+        "C": "Uniquement un contrat d'assurance vie classique",
+        "D": "Uniquement un contrat de prêt à intérêt"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 905 organise la gestion des opérations Takaful sur la base du mandat (Wakala) seul, ou sur la base du cumul entre le mandat pour la gestion technique et la Moudharaba pour la gestion des placements, chacun avec un mode de rémunération distinct."
+    },
+    {
+      "id": 11,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 906",
+      "titre_article": "Mentions du contrat d'assurance Takaful",
+      "question": "Selon l'article 906, le contrat d'assurance Takaful doit-il indiquer l'engagement de l'entreprise à donner un prêt sans intérêt au fonds des adhérents en cas d'incapacité de ce fonds à honorer ses engagements ?",
+      "options": {
+        "A": "Oui, cette mention fait partie des mentions complémentaires obligatoires",
+        "B": "Oui, mais uniquement pour l'assurance Takaful famille",
+        "C": "Non, cette mention n'est pas requise",
+        "D": "Non, cet engagement n'existe pas dans le régime Takaful"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 906 énumère les mentions complémentaires obligatoires du contrat Takaful, dont l'engagement de l'entreprise à consentir un prêt sans intérêt au fonds des adhérents en cas d'incapacité de celui-ci à honorer ses engagements."
+    },
+    {
+      "id": 12,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 907",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 907, les dispositions du Livre III, Titre I sont-elles applicables aux opérations d'assurance Takaful, à l'exclusion d'un article ?",
+      "options": {
+        "A": "Non, aucune règle de contrôle ne s'applique",
+        "B": "Oui, à l'exclusion de l'article 301",
+        "C": "Non, un régime de contrôle totalement distinct est créé",
+        "D": "Oui, sans aucune exclusion"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 907 rend applicables aux opérations d'assurance Takaful les dispositions du Livre III, Titre I relatives au contrôle, à l'exclusion de l'article 301 propre aux entreprises d'assurance classiques."
+    },
+    {
+      "id": 13,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 908",
+      "titre_article": "Objet et étendue du Contrôle des opérations d'assurance Takaful",
+      "question": "Selon l'article 908, dans l'intérêt de qui le contrôle des opérations d'assurance Takaful s'exerce-t-il ?",
+      "options": {
+        "A": "Dans l'intérêt exclusif des actionnaires",
+        "B": "Dans l'intérêt du Comité charaïque",
+        "C": "Dans l'intérêt exclusif de l'Etat",
+        "D": "Dans l'intérêt des participants et bénéficiaires de contrats d'assurance et d'investissement"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 908 précise que le contrôle des opérations d'assurance Takaful s'exerce dans l'intérêt des participants et bénéficiaires de contrats d'assurance et d'investissement, les entreprises agréées pour pratiquer le Takaful y étant soumises."
+    },
+    {
+      "id": 14,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 909",
+      "titre_article": "Forme des sociétés d'assurance Takaful",
+      "question": "Selon l'article 909, une société d'assurance Takaful peut-elle se constituer sous forme de société unipersonnelle ?",
+      "options": {
+        "A": "Non, cette forme est exclue",
+        "B": "Non, seule la forme mutuelle est autorisée",
+        "C": "Oui, sans restriction",
+        "D": "Oui, uniquement pour les petites structures"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 909 impose que toute entreprise d'assurance Takaful soit constituée sous forme de société anonyme, à l'exclusion de la forme unipersonnelle."
+    },
+    {
+      "id": 15,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 910",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 910, les dispositions du Livre III, Titre II relatives aux agréments sont-elles applicables aux opérations d'assurance Takaful, sous réserve de certaines exclusions ?",
+      "options": {
+        "A": "Non, un régime d'agrément totalement autonome est créé",
+        "B": "Oui, sans aucune exclusion",
+        "C": "Non, aucune règle d'agrément ne s'applique",
+        "D": "Oui, à l'exclusion de plusieurs articles listés (dont 326 à 329-3)"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 910 rend applicables les dispositions du Livre III, Titre II relatives aux agréments, à l'exclusion des articles 326, 327, 328, 328-1, 328-2 et 329-3, propres au régime général des entreprises d'assurance."
+    },
+    {
+      "id": 16,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 911",
+      "titre_article": "Agrément pour pratiquer des opérations d'assurance Takaful",
+      "question": "Selon l'article 911, une entreprise agréée pour pratiquer les opérations d'assurance vie peut-elle demander un agrément pour pratiquer les opérations d'assurance Takaful famille ?",
+      "options": {
+        "A": "Non, cette possibilité n'existe pas",
+        "B": "Non, seules les nouvelles entreprises peuvent le faire",
+        "C": "Oui, cette possibilité est explicitement prévue",
+        "D": "Oui, mais uniquement pour le Takaful général"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 911 permet aux entreprises agréées pour pratiquer l'assurance vie (art. 300) de demander également un agrément pour pratiquer les opérations d'assurance Takaful famille, et à celles agréées non-vie de demander un agrément pour le Takaful général."
+    },
+    {
+      "id": 17,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 912",
+      "titre_article": "Contrats souscrits en infraction à l'article 911",
+      "question": "Selon l'article 912, la nullité des contrats souscrits en infraction à l'article 911 est-elle opposable aux participants de bonne foi ?",
+      "options": {
+        "A": "Non, cette nullité ne leur est pas opposable",
+        "B": "Non, dans aucun cas ces contrats ne sont nuls",
+        "C": "Oui, systématiquement",
+        "D": "Oui, sauf accord contraire"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 912 déclare nuls les contrats souscrits en infraction à l'article 911 (défaut d'agrément), mais précise que cette nullité n'est pas opposable aux participants et bénéficiaires de bonne foi."
+    },
+    {
+      "id": 18,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 913",
+      "titre_article": "Branches",
+      "question": "Selon l'article 913, parmi les branches suivantes, laquelle fait partie des branches « Takaful famille » ?",
+      "options": {
+        "A": "Protection juridique",
+        "B": "Incendie et éléments naturels",
+        "C": "Corps de véhicules terrestres",
+        "D": "Nuptialité-natalité"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 913 classe les opérations d'assurance Takaful en branches « Takaful général » (accidents, incendie, véhicules, etc.) et branches « Takaful famille », dont la nuptialité-natalité, couvrant le versement d'un capital en cas de mariage ou de naissance."
+    },
+    {
+      "id": 19,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 914",
+      "titre_article": "Capital social",
+      "question": "Selon l'article 914, quel est le capital social minimal exigé pour une société anonyme d'assurance Takaful ?",
+      "options": {
+        "A": "1 milliard de francs CFA",
+        "B": "5 milliards de francs CFA",
+        "C": "3 milliards de francs CFA",
+        "D": "10 milliards de francs CFA"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 914 fixe à 3 milliards de francs CFA le capital social minimal des sociétés anonymes d'assurance Takaful, avec libération d'au moins les trois quarts avant constitution définitive."
+    },
+    {
+      "id": 20,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 915",
+      "titre_article": "Contribution des entreprises d'assurances Takaful",
+      "question": "Selon l'article 915, sur quelle base les contributions des entreprises d'assurance Takaful destinées à couvrir les frais de contrôle sont-elles calculées ?",
+      "options": {
+        "A": "Sur le montant du capital social",
+        "B": "Sur les primes ou cotisations émises, nettes d'impôts et d'annulations",
+        "C": "Sur le nombre de salariés",
+        "D": "Sur le nombre de contrats souscrits"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 915 précise que l'assiette de contribution des entreprises Takaful se calcule, comme pour les entreprises classiques, à partir des primes ou cotisations émises, nettes d'impôts et d'annulations."
+    },
+    {
+      "id": 21,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 916",
+      "titre_article": "Sanctions des règles relatives à la souscription de contrats d'assurances Takaful",
+      "question": "Selon l'article 916, quelle amende (en pourcentage des contributions émises) encourt une personne ayant sciemment commercialisé des produits d'assurance Takaful en infraction aux règles de distribution ?",
+      "options": {
+        "A": "Entre 25% et 50%",
+        "B": "Entre 1% et 5%",
+        "C": "Un montant fixe de 1 000 000 FCFA",
+        "D": "Entre 5% et 25%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 916 punit d'un emprisonnement de un à cinq ans et/ou d'une amende de 5% à 25% des contributions émises la commercialisation illicite de produits Takaful, la même peine s'appliquant à l'exercice sans agrément."
+    },
+    {
+      "id": 22,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 917",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 917, les dispositions du Livre III, Titre III sont-elles applicables aux opérations d'assurance Takaful, sous réserve de certaines exclusions relatives aux placements ?",
+      "options": {
+        "A": "Non, un régime financier totalement autonome est créé sans référence au Livre III",
+        "B": "Oui, sans aucune exclusion",
+        "C": "Oui, à l'exception de plusieurs articles de l'article 335 (335-1, 335-2, 335-4, 335-5, 335-8, 335-9, 335-10, 335-11)",
+        "D": "Non, aucune règle financière ne s'applique au Takaful"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 917 rend applicables les dispositions du Livre III, Titre III (régime financier), à l'exception de plusieurs articles relatifs aux placements classiques (335-1, 335-2, 335-4, 335-5, 335-8, 335-9, 335-10, 335-11), remplacés par les règles spécifiques du Takaful."
+    },
+    {
+      "id": 23,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 918",
+      "titre_article": "Provision de stabilité",
+      "question": "Selon l'article 918, quel pourcentage minimal du surplus d'assurance annuel l'entreprise Takaful doit-elle prélever pour constituer la provision de stabilité ?",
+      "options": {
+        "A": "30%",
+        "B": "50%",
+        "C": "10%",
+        "D": "20%"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 918 impose le prélèvement d'au moins 30% du surplus d'assurance annuel pour constituer la provision de stabilité, ce prélèvement cessant d'être obligatoire lorsque la provision atteint 50% des cotisations nettes d'annulations."
+    },
+    {
+      "id": 24,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 919",
+      "titre_article": "Placements",
+      "question": "Selon l'article 919, quel est le pourcentage minimal des engagements réglementés que doit représenter le placement en Sukuk émis ou garantis par un Etat membre de la CIMA ?",
+      "options": {
+        "A": "15%",
+        "B": "2%",
+        "C": "5%",
+        "D": "10%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 919 impose un placement minimal de 5% des engagements réglementés en Sukuk émis ou garantis par un Etat membre de la CIMA, parmi une liste détaillée d'actifs compatibles avec la charia admissibles en représentation des provisions techniques."
+    },
+    {
+      "id": 25,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 919-1",
+      "titre_article": "Evaluation des placements",
+      "question": "Selon l'article 919-1, en cas de contradiction entre les règles d'évaluation de l'article 335-12 et les normes charaïques, lesquelles s'appliquent ?",
+      "options": {
+        "A": "Ce sont les normes charaïques qui s'appliquent",
+        "B": "Un arbitrage de la Commission tranche au cas par cas",
+        "C": "Les règles de l'article 335-12 priment toujours",
+        "D": "Aucune règle ne s'applique, l'évaluation est laissée à l'appréciation de l'entreprise"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 919-1 dispose que les actifs des comptes Takaful sont évalués conformément à l'article 335-12, sauf en cas de contradiction avec les normes charaïques, auquel cas ce sont ces dernières qui s'appliquent."
+    },
+    {
+      "id": 26,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 920",
+      "titre_article": "Insuffisance des actifs du fonds des participants et des réserves cumulées",
+      "question": "Selon l'article 920, en cas d'insuffisance des actifs du fonds des participants, si l'entreprise ne fournit pas le prêt sans intérêt requis, dans quel délai la Commission lui adresse-t-elle une sommation de combler le déficit ?",
+      "options": {
+        "A": "Deux (2) mois",
+        "B": "Un (1) mois",
+        "C": "Trois (3) mois",
+        "D": "Six (6) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 920 impose à l'entreprise d'accorder un prêt sans intérêt en cas d'insuffisance du fonds des participants, et prévoit qu'à défaut, la Commission adresse une sommation à l'entreprise de combler le déficit dans un délai de deux mois, sous peine de sanctions."
+    },
+    {
+      "id": 27,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 921",
+      "titre_article": "Réassurance - Dérogation",
+      "question": "Selon l'article 921, en l'absence d'offres de réassurance Takaful suffisantes, les risques peuvent-ils être réassurés auprès d'autres réassureurs classiques ?",
+      "options": {
+        "A": "Oui, après approbation du comité de supervision charaïque",
+        "B": "Non, cette possibilité n'est jamais autorisée",
+        "C": "Non, l'entreprise doit alors cesser son activité",
+        "D": "Oui, sans aucune condition particulière"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 921 impose en principe la réassurance auprès d'entreprises agréées pour la réassurance Takaful, mais permet, en l'absence ou l'insuffisance d'offres, de recourir à d'autres réassureurs après approbation du comité de supervision charaïque."
+    },
+    {
+      "id": 28,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 922",
+      "titre_article": "Transfert de portefeuille",
+      "question": "Selon l'article 922, une entreprise d'assurance Takaful peut-elle transférer son portefeuille à une entreprise d'assurance conventionnelle ?",
+      "options": {
+        "A": "Non, le transfert ne peut se faire qu'à une autre entreprise d'assurance Takaful",
+        "B": "Non, aucun transfert de portefeuille n'est autorisé",
+        "C": "Oui, sans restriction",
+        "D": "Oui, avec l'accord des participants uniquement"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 922 dispose que les entreprises Takaful ne peuvent transférer leur portefeuille qu'à d'autres entreprises Takaful, la fusion ou l'absorption devant également se faire par une entreprise Takaful, sous approbation du Ministre après avis conforme de la Commission."
+    },
+    {
+      "id": 29,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 923",
+      "titre_article": "Transfert d'office, dissolution, excédent d'actif",
+      "question": "Selon l'article 923, la Commission peut-elle décider du transfert d'office d'un portefeuille d'assurance Takaful vers une entreprise d'assurance conventionnelle ?",
+      "options": {
+        "A": "Oui, mais uniquement sur demande des participants",
+        "B": "Non, seul un transfert vers une autre entreprise Takaful est possible",
+        "C": "Non, cette possibilité n'est jamais envisagée",
+        "D": "Oui, cette possibilité est expressément prévue"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 923, tout en prévoyant qu'en cas de dissolution l'excédent d'actif est dévolu à d'autres sociétés Takaful ou associations islamiques, permet exceptionnellement à la Commission de décider du transfert d'office d'un portefeuille Takaful vers une entreprise d'assurance conventionnelle."
+    },
+    {
+      "id": 30,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 924",
+      "titre_article": "Audit éthique et comité de supervision de la Charia",
+      "question": "Selon l'article 924, pour quelle durée les membres du comité de supervision charaïque sont-ils désignés, et ce mandat est-il renouvelable ?",
+      "options": {
+        "A": "Cinq ans, non renouvelable",
+        "B": "Dix ans, renouvelable une fois",
+        "C": "Trois ans, renouvelable deux fois",
+        "D": "Un an, renouvelable indéfiniment"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 924 impose la constitution d'un comité de supervision charaïque de trois membres, désignés par l'assemblée générale pour un mandat de trois ans renouvelable deux fois, chargé de contrôler la conformité des transactions aux normes charaïques."
+    },
+    {
+      "id": 31,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 925",
+      "titre_article": "Comité national de supervision de la Charia",
+      "question": "Selon l'article 925, les décisions basées sur les avis du Comité national de supervision de la Charia s'imposent-elles aux entreprises d'assurance Takaful ?",
+      "options": {
+        "A": "Oui, elles s'imposent à ces entreprises",
+        "B": "Oui, mais uniquement pour les grandes entreprises",
+        "C": "Non, seul le Comité charaïque interne à l'entreprise a autorité",
+        "D": "Non, elles ont un caractère purement consultatif"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 925 permet au Ministère en charge des assurances de recourir à un Comité consultatif national spécialisé en doctrine islamique, dont les décisions s'imposent aux entreprises d'assurance Takaful."
+    },
+    {
+      "id": 32,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 926",
+      "titre_article": "Représentation des participants dans la gouvernance de l'entreprise Takaful",
+      "question": "Selon l'article 926, les participants doivent-ils être représentés au Conseil d'administration de l'entreprise Takaful ?",
+      "options": {
+        "A": "Non, cette représentation n'est pas prévue",
+        "B": "Oui, mais uniquement pour l'assurance Takaful famille",
+        "C": "Oui, cette représentation est obligatoire",
+        "D": "Non, seuls les actionnaires siègent au Conseil d'Administration"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 926, très concis, impose que les participants soient représentés au Conseil d'administration de l'entreprise Takaful."
+    },
+    {
+      "id": 33,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 927",
+      "titre_article": "Contrôle interne",
+      "question": "Selon l'article 927, le système de contrôle interne des entreprises Takaful doit-il prévoir des procédures de suivi de la conformité aux avis du comité de supervision charaïque ?",
+      "options": {
+        "A": "Non, cette exigence n'existe pas",
+        "B": "Non, seule la conformité légale est vérifiée",
+        "C": "Oui, mais uniquement une fois par an",
+        "D": "Oui, c'est une exigence explicite"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 927 impose que le système de contrôle interne des entreprises Takaful prévoie des procédures permettant le suivi permanent de la conformité des opérations aux avis conformes du comité de supervision charaïque."
+    },
+    {
+      "id": 34,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 928",
+      "titre_article": "Rapport sur le contrôle interne",
+      "question": "Selon l'article 928, à quelle fréquence minimale le conseil d'administration doit-il approuver le rapport sur les activités du contrôle interne ?",
+      "options": {
+        "A": "Tous les six mois",
+        "B": "Au moins annuellement",
+        "C": "Tous les trois ans",
+        "D": "Tous les deux ans"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 928 impose que le conseil d'administration ou de surveillance approuve, au moins annuellement, le rapport sur les activités du contrôle interne, portant notamment sur la conformité aux avis du comité de supervision charaïque."
+    },
+    {
+      "id": 35,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 929",
+      "titre_article": "Champ d'application",
+      "question": "Selon l'article 929, les dispositions du Livre IV (règles comptables) sont-elles applicables aux opérations d'assurance Takaful, à l'exclusion de certains articles ?",
+      "options": {
+        "A": "Non, aucune règle comptable ne s'applique au Takaful",
+        "B": "Oui, sans aucune exclusion",
+        "C": "Oui, à l'exclusion des articles 411 et 411-1",
+        "D": "Non, un régime comptable totalement autonome est créé"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 929 rend applicables les dispositions du Livre IV aux opérations Takaful, à l'exclusion des articles 411 et 411-1, et impose l'enregistrement dans des comptes distincts des opérations Takaful réalisées par une entreprise mixte."
+    },
+    {
+      "id": 36,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 930",
+      "titre_article": "Etats annuels",
+      "question": "Selon l'article 930, à quelles dates les entreprises d'assurance Takaful doivent-elles présenter un rapport semestriel d'activité ?",
+      "options": {
+        "A": "Le 30 avril et le 31 octobre",
+        "B": "Le 30 juin et le 31 décembre",
+        "C": "Le 31 juillet et le 31 janvier",
+        "D": "Le 28 février et le 31 août"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 930 impose aux entreprises Takaful de présenter, en plus du compte rendu annuel (au plus tard le 1er juin), un rapport semestriel d'activité au plus tard le 31 juillet et le 31 janvier de chaque année."
+    },
+    {
+      "id": 37,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 931",
+      "titre_article": "Etats modèles",
+      "question": "Selon l'article 931, les états financiers et statistiques des entreprises d'assurance Takaful sont-ils établis selon des modèles définis par la Commission ?",
+      "options": {
+        "A": "Non, chaque entreprise choisit librement sa présentation",
+        "B": "Non, aucun modèle standardisé n'existe pour le Takaful",
+        "C": "Oui, mais uniquement pour les grandes entreprises",
+        "D": "Oui, ces modèles sont définis par la Commission"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 931, très concis, dispose que les états financiers et statistiques des entreprises Takaful sont établis selon les états modèles définis par la Commission."
+    },
+    {
+      "id": 38,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 932",
+      "titre_article": "Personnes habilitées pour la présentation des opérations de Takaful",
+      "question": "Selon l'article 932, les dispositions réglementaires relatives à la présentation des opérations d'assurances classiques sont-elles applicables à la présentation des opérations Takaful ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les courtiers, pas les agents",
+        "B": "Oui, ces dispositions sont applicables",
+        "C": "Non, aucune règle ne s'applique à la présentation du Takaful",
+        "D": "Non, un régime totalement distinct est créé"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 932, très concis, dispose que les dispositions réglementaires en vigueur relatives à la présentation des opérations d'assurances sont applicables à la présentation des opérations de Takaful."
+    },
+    {
+      "id": 39,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 933",
+      "titre_article": "Agrément des intermédiaires d'assurances Takaful",
+      "question": "Selon l'article 933, la demande d'agrément d'un intermédiaire pour présenter des opérations Takaful doit-elle être accompagnée d'un document décrivant ses compétences en matière d'assurance Takaful ?",
+      "options": {
+        "A": "Non, seule une simple déclaration sur l'honneur suffit",
+        "B": "Non, les conditions générales des intermédiaires classiques suffisent",
+        "C": "Oui, mais uniquement pour les personnes morales",
+        "D": "Oui, ce document descriptif est explicitement exigé"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 933 impose que la demande d'agrément d'un intermédiaire Takaful soit accompagnée d'un document descriptif et détaillé de ses compétences et connaissances en matière d'assurance Takaful, appuyé par des attestations de stages ou formations."
+    },
+    {
+      "id": 40,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 934",
+      "titre_article": "Carte professionnelle pour les personnes habilitées à administrer et à présenter des opérations de Takaful",
+      "question": "Selon l'article 934, quelle est la durée minimale de formation en assurance requise pour obtenir la carte professionnelle Takaful, à défaut d'expérience ?",
+      "options": {
+        "A": "Une (1) semaine",
+        "B": "Un (1) mois",
+        "C": "Six (6) mois",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 934 exige, pour obtenir la carte professionnelle Takaful, une formation en assurance d'au moins un mois ou une expérience dans le domaine des assurances Takaful, l'entreprise répondant des fautes commises par ces personnes."
+    },
+    {
+      "id": 41,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 935",
+      "titre_article": "Rémunération des distributeurs, intermédiaires et agents",
+      "question": "Selon l'article 935, qui fixe les taux de commission et les conditions de rémunération des distributeurs et intermédiaires d'assurance Takaful dans chaque Etat ?",
+      "options": {
+        "A": "Chaque entreprise Takaful librement",
+        "B": "Le Ministre en charge des assurances",
+        "C": "La Commission Régionale de Contrôle des Assurances",
+        "D": "Le Comité de supervision charaïque"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 935, très concis, confie au Ministre en charge des assurances de chaque Etat la fixation des taux de commission et des conditions de rémunération des distributeurs, intermédiaires et agents Takaful."
+    },
+    {
+      "id": 42,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 936",
+      "titre_article": "Régime fiscal",
+      "question": "Selon l'article 936, chaque Etat membre peut-il fixer un régime fiscal incitatif et dérogatoire pour les opérations d'assurance Takaful ?",
+      "options": {
+        "A": "Non, la fiscalité du Takaful suit le droit commun sans exception",
+        "B": "Oui, mais uniquement pour les cinq premières années",
+        "C": "Oui, cette possibilité est expressément prévue",
+        "D": "Non, un régime fiscal unique s'applique dans toute la zone CIMA"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 936, très concis, permet à chaque Etat membre de fixer un régime fiscal incitatif et dérogatoire pour les opérations d'assurance Takaful."
+    },
+    {
+      "id": 43,
+      "livre": "Livre IX - Assurance Takaful",
+      "article": "Article 937",
+      "titre_article": "Dispositions transitoires",
+      "question": "Selon l'article 937, quel délai était accordé aux entreprises proposant déjà des opérations d'assurance Takaful pour se conformer au Code, avant l'entrée en vigueur des présentes dispositions ?",
+      "options": {
+        "A": "Trois (3) ans",
+        "B": "Un (1) an",
+        "C": "Cinq (5) ans",
+        "D": "Deux (2) ans"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 937 accordait aux entreprises proposant déjà des opérations d'assurance Takaful au public un délai de deux ans pour se conformer au Code, sous peine des sanctions prévues à l'article 912."
+    }
+  ]
+}

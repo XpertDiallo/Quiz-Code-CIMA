@@ -1,0 +1,726 @@
+{
+  "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+  "nombre_qcm": 48,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 401",
+      "titre_article": "Plan comptable",
+      "question": "Selon l'article 401, la comptabilité des entreprises d'assurance doit-elle faire apparaître, par exercice et par catégorie, les primes, sinistres, commissions et provisions techniques de leurs affaires brutes et cédées ?",
+      "options": {
+        "A": "Oui, ces éléments doivent apparaître par exercice et par catégorie",
+        "B": "Non, seule une comptabilité globale est exigée",
+        "C": "Non, seules les primes doivent être détaillées",
+        "D": "Oui, mais uniquement pour les affaires brutes, sans les cessions"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 401 impose que la comptabilité des entreprises fasse apparaître, par exercice et pour chacune des catégories de l'article 411, les primes, sinistres, commissions et provisions techniques, tant pour les affaires brutes de cessions que pour les affaires cédées."
+    },
+    {
+      "id": 2,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 402",
+      "titre_article": "Inventaire",
+      "question": "Selon l'article 402, l'inventaire annuel doit-il comprendre l'estimation détaillée de tous les éléments de l'actif et du passif ?",
+      "options": {
+        "A": "Non, seul l'actif doit être détaillé",
+        "B": "Non, seule une estimation globale suffit",
+        "C": "Oui, une estimation détaillée de tous ces éléments est requise",
+        "D": "Oui, mais uniquement tous les cinq ans"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 402, très concis, impose que l'inventaire établi chaque année comprenne l'estimation détaillée de tous les éléments entrant dans la composition des postes de l'actif et du passif."
+    },
+    {
+      "id": 3,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 403",
+      "titre_article": "Exercice comptable",
+      "question": "Selon l'article 403, quand commence et finit, en principe, l'exercice comptable d'une entreprise d'assurance ?",
+      "options": {
+        "A": "Du 1er octobre au 30 septembre",
+        "B": "Du 1er juillet au 30 juin",
+        "C": "Du 1er avril au 31 mars",
+        "D": "Du 1er janvier au 31 décembre"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 403 fixe l'exercice comptable du 1er janvier au 31 décembre de chaque année, sauf impossibilité reconnue par la Commission, avec une dérogation possible pour le premier exercice des entreprises nouvellement créées."
+    },
+    {
+      "id": 4,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 404",
+      "titre_article": "Conservation des pièces comptables",
+      "question": "Selon l'article 404, pendant combien d'années au moins les entreprises doivent-elles conserver leurs livres de comptabilité et pièces justificatives ?",
+      "options": {
+        "A": "Cinq (5) ans",
+        "B": "Dix (10) ans",
+        "C": "Quinze (15) ans",
+        "D": "Vingt (20) ans"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 404 impose la conservation pendant dix ans au moins des livres de comptabilité, de la correspondance reçue et envoyée, ainsi que de toutes les pièces justificatives des opérations."
+    },
+    {
+      "id": 5,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 405",
+      "titre_article": "Etats annuels",
+      "question": "Selon l'article 405, à quelle date au plus tard les entreprises doivent-elles produire à la Commission le compte rendu détaillé annuel de leurs opérations ?",
+      "options": {
+        "A": "Le 31 décembre",
+        "B": "Le 31 mars",
+        "C": "Le 30 juin",
+        "D": "Le 1er juin"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 405 impose la production, au plus tard le 1er juin de chaque année, du compte rendu détaillé annuel des opérations à la Commission de Contrôle des Assurances et au Ministre en charge des assurances."
+    },
+    {
+      "id": 6,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 406",
+      "titre_article": "Livres et documents comptables - Comptabilité : tenue",
+      "question": "Selon l'article 406, comment la comptabilité des entreprises d'assurance doit-elle être tenue ?",
+      "options": {
+        "A": "En partie simple",
+        "B": "Aucune méthode particulière n'est imposée",
+        "C": "Selon la méthode de caisse uniquement",
+        "D": "En partie double"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 406 impose que la comptabilité soit tenue en partie double, les livres pouvant être établis par tout moyen conférant un caractère d'authenticité et permettant le contrôle."
+    },
+    {
+      "id": 7,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 407",
+      "titre_article": "Comptabilité : tenue",
+      "question": "Selon l'article 407, les entreprises dont le système comptable fait appel à l'informatique doivent-elles garantir la possibilité d'un contrôle à tout moment ?",
+      "options": {
+        "A": "Non, l'informatique dispense de toute obligation de contrôle",
+        "B": "Non, seule la conservation papier est exigée",
+        "C": "Oui, mais uniquement pour les grandes entreprises",
+        "D": "Oui, l'organisation du système doit garantir toutes les possibilités d'un contrôle éventuel"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 407 détaille les règles applicables aux systèmes comptables informatisés, exigeant notamment que l'organisation du traitement garantisse toutes les possibilités d'un contrôle éventuel, avec traçabilité complète des données."
+    },
+    {
+      "id": 8,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 408",
+      "titre_article": "Écritures comptables - Justifications",
+      "question": "Selon l'article 408, les entreprises doivent-elles être en mesure de justifier leurs écritures comptables relatives à des opérations effectuées à l'étranger ?",
+      "options": {
+        "A": "Oui, mais uniquement sur demande judiciaire",
+        "B": "Oui, y compris celles-ci",
+        "C": "Non, seules les opérations locales doivent être justifiées",
+        "D": "Non, ces opérations sont exemptées de justification"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 408 impose aux entreprises d'être à même de justifier toutes leurs écritures comptables, y compris celles relatives aux opérations à l'étranger, avec établissement de balances à l'appui de l'inventaire annuel."
+    },
+    {
+      "id": 9,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 409",
+      "titre_article": "Engagements en monnaie étrangère",
+      "question": "Selon l'article 409, dans quelle monnaie l'inventaire annuel, le bilan et le compte de pertes et profits doivent-ils être établis, même si l'entreprise possède des engagements en devises étrangères ?",
+      "options": {
+        "A": "En francs CFA",
+        "B": "En devises internationales (dollar ou euro)",
+        "C": "Dans la monnaie de chaque engagement",
+        "D": "Dans la monnaie du pays du siège social du réassureur"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 409 impose que l'inventaire annuel, le bilan et les autres documents publiés soient établis en francs CFA, les monnaies étrangères étant converties d'après les cours de change notifiés par la Commission."
+    },
+    {
+      "id": 10,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 410",
+      "titre_article": "Comptabilité des valeurs",
+      "question": "Selon l'article 410, pour les valeurs cotées, à partir de quel pourcentage de moins-value par rapport à la valeur d'achat une provision doit-elle être constituée dans les écritures d'inventaire ?",
+      "options": {
+        "A": "2%",
+        "B": "10%",
+        "C": "15%",
+        "D": "5%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 410 impose une provision pour les valeurs cotées dont la moins-value est supérieure à 5% de leur valeur d'achat à la date d'arrêté, cette provision étant égale à la différence entre la valeur d'achat et le cours moyen du mois précédent."
+    },
+    {
+      "id": 11,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 411",
+      "titre_article": "Risques - Ventilation par catégorie",
+      "question": "Selon l'article 411, les risques doivent-ils être ventilés entre différentes catégories dans la comptabilité des entreprises d'assurance ?",
+      "options": {
+        "A": "Non, seule la distinction vie/non-vie est requise",
+        "B": "Oui, mais uniquement pour les grandes entreprises",
+        "C": "Oui, selon une liste détaillée de catégories (accidents corporels, véhicules terrestres, incendie, vie, etc.)",
+        "D": "Non, une comptabilité globale suffit"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 411 impose la ventilation des risques entre une liste détaillée de catégories comptables (accidents corporels et maladie, véhicules terrestres à moteur, incendie, transports, vie individuelle et collective, capitalisation, etc.)."
+    },
+    {
+      "id": 12,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 411-1",
+      "titre_article": "Risques des véhicules terrestres à moteur : ventilation",
+      "question": "Selon l'article 411-1, parmi les catégories suivantes, laquelle fait partie de la ventilation des risques des véhicules terrestres à moteur ?",
+      "options": {
+        "A": "Les véhicules de tourisme",
+        "B": "Les véhicules diplomatiques",
+        "C": "Les véhicules militaires",
+        "D": "Les véhicules agricoles uniquement"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 411-1 ventile les risques des véhicules terrestres à moteur entre plusieurs catégories, dont les véhicules de tourisme, de transport privé, de transport public de marchandises ou de voyageurs, les deux-roues et les autres véhicules."
+    },
+    {
+      "id": 13,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 412",
+      "titre_article": "Livres",
+      "question": "Selon l'article 412, parmi les registres suivants, lequel les entreprises doivent-elles tenir selon cet article ?",
+      "options": {
+        "A": "Un registre des véhicules de fonction",
+        "B": "Un registre des congés du personnel",
+        "C": "Un registre des plaintes clients uniquement",
+        "D": "Un livre-journal général relié, tenu par ordre de dates, sans blanc ni lacune"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 412 énumère les registres comptables obligatoires : livre-journal général, grand-livre général, livre des balances trimestrielles, livre des inventaires annuels, dossier des opérations d'inventaire, livres de caisse et de banque."
+    },
+    {
+      "id": 14,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 413",
+      "titre_article": "Titres, immeubles, prêts",
+      "question": "Selon l'article 413, les titres mobiliers, immeubles et prêts font-ils l'objet d'un inventaire permanent reposant sur des relevés individuels ?",
+      "options": {
+        "A": "Oui, un inventaire permanent est requis",
+        "B": "Non, un inventaire annuel global suffit",
+        "C": "Non, cette règle ne concerne que les immeubles",
+        "D": "Oui, mais uniquement pour les valeurs supérieures à un certain seuil"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 413 impose un inventaire permanent des titres mobiliers, immeubles et prêts, reposant sur la tenue de relevés individuels (fiches par intitulé de valeur) et de registres des mouvements."
+    },
+    {
+      "id": 15,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 414",
+      "titre_article": "Enregistrement des contrats",
+      "question": "Selon l'article 414, les entreprises doivent-elles délivrer leurs polices sous un numérotage continu, sans omission ni double emploi ?",
+      "options": {
+        "A": "Non, seul le nom de l'assuré suffit à l'identification",
+        "B": "Non, cette exigence n'existe pas",
+        "C": "Oui, c'est une exigence explicite de l'article",
+        "D": "Oui, mais uniquement pour les contrats collectifs"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 414 impose la délivrance des polices sous un numérotage continu (ou l'attribution de numéros continus aux assurés), avec accès facile aux informations essentielles du contrat (souscripteur, date, garanties, etc.)."
+    },
+    {
+      "id": 16,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 415",
+      "titre_article": "Enregistrement des sinistres",
+      "question": "Selon l'article 415, à quelle fréquence minimale une liste à lecture directe des sinistres enregistrés doit-elle être établie ?",
+      "options": {
+        "A": "Une fois par trimestre",
+        "B": "Une fois par semaine",
+        "C": "Une fois par an",
+        "D": "Au moins une fois par mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 415 impose l'enregistrement des sinistres dès qu'ils sont connus, sous numérotage continu, et l'établissement d'une liste à lecture directe au moins une fois par mois."
+    },
+    {
+      "id": 17,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 416",
+      "titre_article": "Enregistrement des sinistres (suite)",
+      "question": "Selon l'article 416, les sinistres survenus au cours des exercices antérieurs et non réglés à la fin de l'exercice précédent font-ils l'objet de listes spécifiques ?",
+      "options": {
+        "A": "Non, ils sont regroupés avec les sinistres de l'exercice en cours sans distinction",
+        "B": "Oui, mais seulement tous les cinq ans",
+        "C": "Oui, des listes analogues comportant les évaluations à la fin de l'exercice précédent",
+        "D": "Non, seuls les sinistres réglés sont listés"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 416 impose que les sinistres antérieurs non réglés fassent l'objet de listes analogues à celles de l'exercice inventorié, comportant en outre les évaluations à la fin de l'exercice précédent."
+    },
+    {
+      "id": 18,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 417",
+      "titre_article": "Enregistrement des opérations de réassurance",
+      "question": "Selon l'article 417, les traités de réassurance doivent-ils être enregistrés par ordre chronologique avec des indications telles que la date de signature et la date d'effet ?",
+      "options": {
+        "A": "Non, seule la prime cédée doit être mentionnée",
+        "B": "Oui, avec plusieurs indications précises dont numéro d'ordre, dates, nom du cédant/cessionnaire",
+        "C": "Non, aucun enregistrement systématique n'est requis",
+        "D": "Oui, mais uniquement pour les traités de plus de 5 ans"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 417 impose l'enregistrement chronologique des traités de réassurance (acceptations, cessions, rétrocessions) avec de nombreuses indications : numéro d'ordre, dates de signature et d'effet, durée, parties, nature des risques."
+    },
+    {
+      "id": 19,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 418",
+      "titre_article": "Coassurance, comptabilisation",
+      "question": "Selon l'article 418, comment la quote-part souscrite dans une opération de coassurance doit-elle être comptabilisée ?",
+      "options": {
+        "A": "Comme une opération de réassurance",
+        "B": "Comme une opération d'assurance directe, soumise aux mêmes règles",
+        "C": "Comme un placement financier",
+        "D": "Elle n'est pas comptabilisée séparément"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 418 impose que la quote-part souscrite par une entreprise dans une opération de coassurance soit comptabilisée comme une opération d'assurance directe, soumise à toutes les règles applicables à ces dernières."
+    },
+    {
+      "id": 20,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 419",
+      "titre_article": "Coréassurance, comptabilisation",
+      "question": "Selon l'article 419, une entreprise participant à des opérations de coréassurance dans un organisme commun doit-elle comptabiliser en assurances directes l'intégralité des affaires qu'elle a souscrites elle-même ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les affaires de plus d'un an",
+        "B": "Non, seule sa part conservée est comptabilisée en direct",
+        "C": "Non, tout est comptabilisé comme acceptation",
+        "D": "Oui, l'intégralité de ses souscriptions directes est comptabilisée en assurances directes"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 419 impose de comptabiliser en assurances directes l'intégralité des affaires souscrites directement, puis la part non conservée comme cession et la part revenant des autres adhérents comme acceptation, sauf accord de la Commission pour une autre méthode."
+    },
+    {
+      "id": 21,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 420",
+      "titre_article": "Groupements de coassurance et de coréassurance",
+      "question": "Selon l'article 420, les groupements ou associations de coassurance ou de coréassurance peuvent-ils réunir des entreprises non agréées ?",
+      "options": {
+        "A": "Non, seules les entreprises étrangères peuvent y participer",
+        "B": "Non, ils ne peuvent réunir que des entreprises d'assurance agréées et éventuellement des entreprises de réassurance",
+        "C": "Oui, à condition d'obtenir un accord spécial",
+        "D": "Oui, sans restriction"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 420 limite la composition des groupements de coassurance ou de coréassurance aux entreprises d'assurance agréées et, le cas échéant, aux entreprises de réassurance, moyennant des engagements de contrôle envers la Commission."
+    },
+    {
+      "id": 22,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 421",
+      "titre_article": "Provisionnement",
+      "question": "Selon l'article 421, lorsqu'un réassureur connaît l'existence d'une perte sans être en possession de tous les comptes d'un traité, cette perte doit-elle être provisionnée ?",
+      "options": {
+        "A": "Oui, mais uniquement l'année suivante",
+        "B": "Oui, elle doit être provisionnée pour son montant prévisible",
+        "C": "Non, elle est ignorée jusqu'à réception de tous les comptes",
+        "D": "Non, seule une mention informelle est requise"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 421 impose que, quel que soit le mode de comptabilisation retenu, une perte connue par le réassureur, même sans possession de tous les comptes du traité, soit provisionnée pour son montant prévisible."
+    },
+    {
+      "id": 23,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 422",
+      "titre_article": "États comptables",
+      "question": "Selon l'article 422, parmi les états suivants, lequel les entreprises doivent-elles établir chaque année concernant la marge de solvabilité ?",
+      "options": {
+        "A": "L'état C21",
+        "B": "L'état C1",
+        "C": "L'état C11",
+        "D": "L'état RA2"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 422 énumère les nombreux états annuels obligatoires, dont l'état C11 relatif à la marge de solvabilité, parmi une liste comprenant également C1, C4, C5, C9, C10, C20, C21, C25, C26, RA1 et RA2."
+    },
+    {
+      "id": 24,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 422-1",
+      "titre_article": "États de surveillance complémentaire",
+      "question": "Selon l'article 422-1, les entreprises tenues d'établir des comptes consolidés ou combinés doivent-elles établir des états spécifiques (G1 à G16) de surveillance complémentaire ?",
+      "options": {
+        "A": "Oui, une série d'états spécifiques (G1 à G16) est prévue",
+        "B": "Non, les états standards de l'article 422 suffisent",
+        "C": "Oui, mais uniquement tous les trois ans",
+        "D": "Non, cette obligation ne concerne que les petites entreprises"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 422-1 impose aux entreprises établissant des comptes consolidés ou combinés d'établir chaque année une série d'états spécifiques (G1 à G16) relatifs à la surveillance complémentaire des groupes d'assurance."
+    },
+    {
+      "id": 25,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 422-2",
+      "titre_article": "Autres états intermédiaires",
+      "question": "Selon l'article 422-2, outre les états annuels, les entreprises doivent-elles produire des états trimestriels et semestriels ?",
+      "options": {
+        "A": "Non, seuls les états annuels sont exigés",
+        "B": "Non, cette obligation a été supprimée en 2014",
+        "C": "Oui, mais uniquement les états semestriels",
+        "D": "Oui, des états trimestriels (T1, T2) et semestriels sont prévus"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 422-2 impose la production d'états trimestriels (T1, T2, arrêtés au dernier jour du trimestre) et d'états semestriels (bilan, comptes, C4 S, RS1, RS2, arrêtés au 30 juin et au 31 décembre)."
+    },
+    {
+      "id": 26,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 423",
+      "titre_article": "Compte rendu annuel, délivrance",
+      "question": "Selon l'article 423, à combien est plafonnée la somme que peut exiger une entreprise pour délivrer un compte rendu annuel à toute personne qui en fait la demande ?",
+      "options": {
+        "A": "10 000 francs CFA",
+        "B": "1 000 francs CFA",
+        "C": "5 000 francs CFA",
+        "D": "500 francs CFA"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 423 impose aux entreprises de délivrer à toute personne qui en fait la demande un compte rendu annuel, moyennant paiement d'une somme qui ne peut excéder 1 000 francs CFA."
+    },
+    {
+      "id": 27,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 424",
+      "titre_article": "Compte rendu annuel, envoi",
+      "question": "Selon l'article 424, en combien d'exemplaires le compte rendu annuel doit-il être adressé au Ministre en charge des assurances ?",
+      "options": {
+        "A": "Trois (3)",
+        "B": "Dix (10)",
+        "C": "Cinq (5)",
+        "D": "Deux (2)"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 424 impose l'envoi du compte rendu annuel en cinq exemplaires au Ministre en charge des assurances, dans les trente jours suivant l'approbation des comptes et au plus tard le 1er juin, les mêmes documents étant adressés à la Commission."
+    },
+    {
+      "id": 28,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 425",
+      "titre_article": "Dossier annuel - Envoi",
+      "question": "Selon l'article 425, en combien d'exemplaires le dossier annuel relatif aux opérations de l'exercice écoulé doit-il être produit ?",
+      "options": {
+        "A": "Deux (2)",
+        "B": "Sept (7)",
+        "C": "Trois (3)",
+        "D": "Cinq (5)"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 425 impose la production en trois exemplaires du dossier annuel, remis dans les trente jours suivant l'assemblée générale et au plus tard le 1er juin, certifié par le président du Conseil d'Administration ou l'autorité équivalente."
+    },
+    {
+      "id": 29,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 425-1",
+      "titre_article": "Dossier de surveillance complémentaire - Envoi",
+      "question": "Selon l'article 425-1, à quelle date au plus tard les entreprises visées doivent-elles fournir leur dossier de surveillance complémentaire à la Commission ?",
+      "options": {
+        "A": "Le 31 mars",
+        "B": "Le 1er juin",
+        "C": "Le 30 septembre",
+        "D": "Le 31 décembre"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 425-1 impose que le dossier de surveillance complémentaire (états G1 à G16, etc.) soit fourni chaque année à la Commission et au Ministre en charge des assurances au plus tard le 1er juin."
+    },
+    {
+      "id": 30,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 425-2",
+      "titre_article": "Autres états intermédiaires - Envoi",
+      "question": "Selon l'article 425-2, sous quel format et dans quel délai les états trimestriels ou semestriels doivent-ils être transmis au Ministre en charge des assurances ?",
+      "options": {
+        "A": "Sous format électronique, dans le mois suivant la fin de chaque trimestre ou semestre",
+        "B": "Sur papier, dans les trois mois suivant la fin de la période",
+        "C": "Par courrier recommandé, sans délai précis",
+        "D": "Oralement, lors d'une réunion annuelle"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 425-2 impose la transmission sous format électronique des états trimestriels et semestriels prévus à l'article 422-2, dans le mois suivant la fin de chaque période, au Ministre et à la Commission."
+    },
+    {
+      "id": 31,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 426",
+      "titre_article": "Renseignements généraux - Sociétés de droit national",
+      "question": "Selon l'article 426, le dossier annuel des entreprises de droit national doit-il inclure la liste des branches pratiquées et la date des agréments ?",
+      "options": {
+        "A": "Oui, cette information fait partie des renseignements généraux exigés",
+        "B": "Non, cette information n'est pas requise",
+        "C": "Non, seule la raison sociale est requise",
+        "D": "Oui, mais uniquement pour les entreprises étrangères"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 426 énumère une longue liste de renseignements généraux exigés des entreprises de droit national, dont la liste des branches pratiquées, l'année de début d'exploitation et la date des agréments."
+    },
+    {
+      "id": 32,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 426-1",
+      "titre_article": "Renseignements généraux : surveillance complémentaire",
+      "question": "Selon l'article 426-1, le dossier annuel des entreprises consolidantes ou combinantes doit-il inclure l'organigramme du groupe avec les pourcentages de détention ?",
+      "options": {
+        "A": "Non, seul le nom des filiales est requis",
+        "B": "Non, cette information n'est pas exigée",
+        "C": "Oui, mais uniquement pour les groupes de plus de 10 entreprises",
+        "D": "Oui, cet organigramme fait partie des renseignements généraux requis"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 426-1 impose que le dossier annuel des entreprises consolidantes ou combinantes inclue notamment l'organigramme du groupe avec les pourcentages de détention, ainsi que la liste des entreprises consolidées et des prêts intragroupes."
+    },
+    {
+      "id": 33,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 427",
+      "titre_article": "Renseignement généraux : entreprises étrangères",
+      "question": "Selon l'article 427, le dossier annuel des entreprises étrangères doit-il inclure un bilan et un compte de pertes et profits pour l'ensemble des opérations de l'entreprise (pas seulement dans le pays concerné) ?",
+      "options": {
+        "A": "Oui, un bilan et compte de pertes et profits pour l'ensemble des opérations doivent être fournis",
+        "B": "Non, seules les opérations locales sont concernées",
+        "C": "Oui, mais uniquement si l'entreprise le souhaite",
+        "D": "Non, cette information est confidentielle"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 427 impose aux entreprises étrangères de fournir un bilan et un compte de pertes et profits pour l'ensemble de leurs opérations, en plus des renseignements spécifiques relatifs aux opérations du siège spécial dans le pays concerné."
+    },
+    {
+      "id": 34,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 428",
+      "titre_article": "Commissaires contrôleurs",
+      "question": "Selon l'article 428, dans quel délai avant la réunion de l'assemblée générale les entreprises doivent-elles tenir les éléments comptables à disposition des commissaires contrôleurs ?",
+      "options": {
+        "A": "Quinze (15) jours au moins",
+        "B": "Deux (2) mois au moins",
+        "C": "Cinq (5) jours au moins",
+        "D": "Un (1) mois au moins"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 428 impose que les éléments comptables et statistiques nécessaires à l'établissement des états C1, C10a et C10b soient tenus à la disposition des commissaires contrôleurs quinze jours au moins avant l'assemblée générale."
+    },
+    {
+      "id": 35,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 429",
+      "titre_article": "Assurances automobiles - Etats provisoires",
+      "question": "Selon l'article 429, à quelle date au plus tard les états provisoires C10a et C10b relatifs à la branche automobile doivent-ils être adressés ?",
+      "options": {
+        "A": "Le 31 mars",
+        "B": "Le 30 juin",
+        "C": "Le 31 janvier",
+        "D": "Le 1er juin"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 429 impose l'envoi, au plus tard le 31 mars de chaque année, des états provisoires C10a et C10b relatifs aux opérations de la branche automobile de l'exercice précédent."
+    },
+    {
+      "id": 36,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 430",
+      "titre_article": "Classes comptables",
+      "question": "Selon l'article 430, combien de classes composent le cadre comptable particulier à l'assurance et à la capitalisation ?",
+      "options": {
+        "A": "Sept classes (1 à 7)",
+        "B": "Dix classes (0 à 9)",
+        "C": "Neuf classes (1 à 8 et 0)",
+        "D": "Cinq classes (1 à 5)"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 430 organise le cadre comptable en neuf classes numérotées de 1 à 8 et 0, séparant les comptes de bilan (1 à 5), de gestion (6 et 7), de résultats (8) et les comptes spéciaux (0)."
+    },
+    {
+      "id": 37,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 431",
+      "titre_article": "Liste des comptes",
+      "question": "Selon l'article 431, à quoi correspond la Classe 1 du cadre comptable, dont fait partie le compte « Capital social » ?",
+      "options": {
+        "A": "Aux comptes de provisions techniques",
+        "B": "Aux comptes de valeurs immobilisées",
+        "C": "Aux comptes de capitaux permanents",
+        "D": "Aux comptes financiers"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 431 détaille la liste des comptes de chaque classe du plan comptable, la Classe 1 regroupant les comptes de capitaux permanents (capital, fonds d'établissement, réserves, report à nouveau, etc.)."
+    },
+    {
+      "id": 38,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 432",
+      "titre_article": "Terminologie explicative et modalités de fonctionnement",
+      "question": "Selon l'article 432, quel est l'objet de cet article par rapport à la liste des comptes énumérée à l'article 431 ?",
+      "options": {
+        "A": "Il concerne uniquement les sanctions pénales",
+        "B": "Il fixe de nouveaux seuils de capital minimal",
+        "C": "Il fournit la terminologie explicative et les modalités de fonctionnement des comptes énumérés à l'article 431",
+        "D": "Il abroge l'article 431"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 432 complète la liste des comptes de l'article 431 en détaillant, classe par classe et compte par compte, la terminologie explicative et les modalités concrètes de fonctionnement de chaque compte du plan comptable."
+    },
+    {
+      "id": 39,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 433",
+      "titre_article": "États modèles",
+      "question": "Selon l'article 433, les états comptables et statistiques énumérés aux articles 422 et 422-1 doivent-ils être établis conformément à des modèles précis annexés au Code ?",
+      "options": {
+        "A": "Non, chaque entreprise choisit librement sa présentation",
+        "B": "Non, seule une présentation narrative est requise",
+        "C": "Oui, mais uniquement pour les états semestriels",
+        "D": "Oui, ils doivent être établis conformément aux modèles ci-joints (bilan, comptes 80, 87, 88, états C1 à C26, etc.)"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 433 impose que les états comptables et statistiques prévus aux articles 422 et 422-1 soient établis conformément aux modèles annexés (bilan compte 89, comptes 80/87/88, états C1 à C26, RA1, RA2, etc.)."
+    },
+    {
+      "id": 40,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434",
+      "titre_article": "Comptes consolidés ou combinés",
+      "question": "Selon l'article 434, les sociétés de groupe d'assurance contrôlant une ou plusieurs entreprises soumises au contrôle de la Commission doivent-elles établir et publier des comptes consolidés ?",
+      "options": {
+        "A": "Oui, mais uniquement sur demande expresse de la Commission",
+        "B": "Non, seuls les comptes individuels suffisent",
+        "C": "Oui, dans les conditions définies à l'article 434-3",
+        "D": "Non, cette obligation n'existe pas"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 434 impose aux entreprises soumises au contrôle et aux sociétés de groupe d'assurance contrôlant ou influençant notablement d'autres entreprises d'établir et publier des comptes consolidés (ou combinés dans certains cas), selon les modalités de l'article 434-3."
+    },
+    {
+      "id": 41,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-1",
+      "titre_article": "Exemption",
+      "question": "Selon l'article 434-1, une entreprise dominante peut-elle être dispensée d'établir des comptes consolidés si elle fait elle-même appel public à l'épargne ?",
+      "options": {
+        "A": "Non, cette situation n'est pas envisagée par le Code",
+        "B": "Non, l'exemption ne peut être invoquée dans ce cas",
+        "C": "Oui, l'exemption s'applique dans tous les cas",
+        "D": "Oui, mais uniquement avec l'accord de la Commission"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 434-1 dispense en principe les entreprises dominantes déjà sous le contrôle d'une autre entreprise consolidante, mais exclut cette exemption si l'entreprise fait appel public à l'épargne ou si des actionnaires représentant au moins 10% du capital exigent des états financiers."
+    },
+    {
+      "id": 42,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-2",
+      "titre_article": "Critères de consolidation",
+      "question": "Selon l'article 434-2, l'obligation de consolidation ou de combinaison des groupes d'assurance dépend-elle d'un seuil minimal de chiffre d'affaires ?",
+      "options": {
+        "A": "Non, tous les groupes d'assurance sont concernés quel que soit leur chiffre d'affaires",
+        "B": "Non, seuls les groupes cotés en bourse sont concernés",
+        "C": "Oui, mais uniquement pour les groupes de plus de 5 milliards de FCFA",
+        "D": "Oui, un seuil minimal est fixé"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 434-2, très concis, dispose que sont consolidés ou combinés les groupes d'assurance au sens du 7°) de l'article 301-1, quel que soit leur chiffre d'affaires."
+    },
+    {
+      "id": 43,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-3",
+      "titre_article": "Droit commun",
+      "question": "Selon l'article 434-3, les comptes consolidés ou combinés des entreprises d'assurance sont-ils établis en référence aux règles de l'Acte uniforme OHADA portant organisation des comptabilités des entreprises ?",
+      "options": {
+        "A": "Non, un référentiel totalement autonome est créé par le Code CIMA",
+        "B": "Oui, sous réserve des dispositions particulières du Livre IV et d'un règlement spécifique",
+        "C": "Non, seules les normes IFRS s'appliquent",
+        "D": "Oui, mais uniquement pour les entreprises cotées"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 434-3 renvoie aux règles fixées par plusieurs articles du titre II de l'Acte uniforme OHADA relatif à l'harmonisation des comptabilités, sous réserve des dispositions spécifiques du chapitre et d'un règlement particulier de consolidation."
+    },
+    {
+      "id": 44,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-4",
+      "titre_article": "Périmètre de combinaison",
+      "question": "Selon l'article 434-4, le périmètre de combinaison dépend-il de la forme juridique ou du caractère lucratif des entreprises concernées ?",
+      "options": {
+        "A": "Oui, seules les sociétés anonymes lucratives sont concernées",
+        "B": "Non, le périmètre englobe toutes les entreprises satisfaisant aux critères d'unicité et de cohésion, quels que soient leur forme juridique ou objet lucratif ou non",
+        "C": "Oui, seules les sociétés cotées en bourse sont concernées",
+        "D": "Non, seul le chiffre d'affaires est déterminant"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 434-4 définit le périmètre de combinaison comme englobant toutes les entreprises des Etats membres satisfaisant aux critères d'unicité et de cohésion de l'ensemble économique, indépendamment de leur activité, forme juridique ou objet lucratif ou non."
+    },
+    {
+      "id": 45,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-5",
+      "titre_article": "Cohésion sans liens de capital",
+      "question": "Selon l'article 434-5, des entreprises ayant entre elles des liens de réassurance importants et durables peuvent-elles constituer un ensemble dont la cohésion ne résulte pas de liens en capital ?",
+      "options": {
+        "A": "Non, la réassurance est exclue de cette notion",
+        "B": "Oui, mais uniquement si les liens durent plus de dix ans",
+        "C": "Oui, c'est l'un des deux cas prévus par cet article",
+        "D": "Non, seuls les liens capitalistiques comptent"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 434-5 identifie deux cas de cohésion sans liens de capital : une direction ou des services communs engendrant un comportement commun, ou des liens de réassurance importants et durables entre les entreprises."
+    },
+    {
+      "id": 46,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-6",
+      "titre_article": "Entreprise combinante",
+      "question": "Selon l'article 434-6, à défaut d'accord préalable entre les entreprises sur la désignation de l'entreprise combinante, quel critère est retenu ?",
+      "options": {
+        "A": "L'entreprise dont le siège social est situé dans le plus grand Etat membre",
+        "B": "L'entreprise la plus ancienne",
+        "C": "L'entreprise ayant le plus grand nombre d'employés",
+        "D": "L'entreprise ayant émis en moyenne le montant de primes le plus élevé au cours des cinq derniers exercices"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 434-6 prévoit qu'à défaut d'accord entre les entreprises sur la désignation de l'entreprise tenue d'établir les comptes combinés, celle-ci est déterminée par le critère du montant de primes le plus élevé émis en moyenne sur les cinq derniers exercices."
+    },
+    {
+      "id": 47,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-7",
+      "titre_article": "Communication de l'accord de combinaison",
+      "question": "Selon l'article 434-7, dans quel délai l'accord de combinaison doit-il être transmis à la Commission après sa signature ?",
+      "options": {
+        "A": "Quinze (15) jours",
+        "B": "Cinq (5) jours",
+        "C": "Un (1) mois",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 434-7 impose la transmission de l'accord de combinaison à la Commission dans les quinze jours de sa signature, et sa communication dans le même délai aux commissaires aux comptes des entreprises incluses dans le périmètre."
+    },
+    {
+      "id": 48,
+      "livre": "Livre IV - Règles Comptables des Organismes d'Assurance",
+      "article": "Article 434-8",
+      "titre_article": "Documents de synthèse consolidés ou combinés",
+      "question": "Selon l'article 434-8, quels documents comprennent les documents de synthèse consolidés ou combinés ?",
+      "options": {
+        "A": "Le bilan (avec tableau des engagements reçus et donnés), le compte de résultat et une annexe",
+        "B": "Uniquement un rapport narratif sans chiffres",
+        "C": "Uniquement le compte de résultat",
+        "D": "Uniquement un état des flux de trésorerie"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 434-8 dispose que les documents de synthèse consolidés ou combinés comprennent le bilan accompagné d'un tableau des engagements reçus et donnés, le compte de résultat et une annexe, établis selon des modèles fixés par règlement particulier."
+    }
+  ]
+}

@@ -1,0 +1,1236 @@
+{
+  "livre": "Livre II - Les Assurances Obligatoires",
+  "nombre_qcm": 82,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 200",
+      "titre_article": "Personnes assujetties - Personnes assurées - Véhicules concernés",
+      "question": "Selon l'article 200, qui est soumis à l'obligation d'assurance automobile, à l'exception notable de l'Etat ?",
+      "options": {
+        "A": "Uniquement les sociétés de transport public",
+        "B": "Uniquement les conducteurs professionnels",
+        "C": "Uniquement les personnes physiques propriétaires d'un véhicule neuf",
+        "D": "Toute personne physique ou morale dont la responsabilité civile peut être engagée en raison de dommages causés par un véhicule terrestre à moteur"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 200 impose l'obligation d'assurance à toute personne physique ou morale, autre que l'Etat, dont la responsabilité civile peut être engagée en raison de dommages causés à des tiers par un véhicule terrestre à moteur, ainsi que ses remorques ou semi-remorques."
+    },
+    {
+      "id": 2,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 201",
+      "titre_article": "Professionnels de la réparation, de la vente et du contrôle de l'automobile",
+      "question": "Selon l'article 201, qui doit s'assurer pour couvrir les dommages causés par les véhicules confiés à leur activité professionnelle ?",
+      "options": {
+        "A": "Uniquement les loueurs de véhicules",
+        "B": "Les professionnels de la réparation, de la vente et du contrôle de l'automobile",
+        "C": "Uniquement les concessionnaires automobiles neufs",
+        "D": "Les compagnies d'assurance elles-mêmes"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 201 impose aux professionnels de la réparation, de la vente et du contrôle de l'automobile de s'assurer pour leur propre responsabilité, celle de leur personnel et celle des personnes ayant la garde ou la conduite des véhicules qui leur sont confiés à titre professionnel."
+    },
+    {
+      "id": 3,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 202",
+      "titre_article": "Remorques",
+      "question": "Selon l'article 202, comment est qualifiée, au sens des articles 15 et 19, l'adjonction d'une petite remorque à un véhicule terrestre à moteur ?",
+      "options": {
+        "A": "Un nouveau risque totalement indépendant nécessitant un contrat séparé",
+        "B": "Une cause automatique de nullité du contrat",
+        "C": "Une simple information sans conséquence juridique",
+        "D": "Une aggravation du risque couvert par le contrat garantissant le véhicule"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 202 précise que, sauf réticence ou fausse déclaration intentionnelle, l'adjonction d'une petite remorque ou semi-remorque à un véhicule terrestre à moteur constitue, au sens des articles 15 et 19, une aggravation du risque couvert par le contrat garantissant ce véhicule."
+    },
+    {
+      "id": 4,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 203",
+      "titre_article": "Chemins de fer et tramways",
+      "question": "Selon l'article 203, les dispositions de l'article 200 (obligation d'assurance automobile) s'appliquent-elles aux dommages causés par les chemins de fer et les tramways ?",
+      "options": {
+        "A": "Non, elles ne sont pas applicables à ces dommages",
+        "B": "Non, sauf convention contraire",
+        "C": "Oui, mais uniquement pour les tramways",
+        "D": "Oui, sans exception"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 203 exclut expressément du champ de l'obligation d'assurance automobile les dommages causés par les chemins de fer et les tramways, dont le régime relève d'autres textes."
+    },
+    {
+      "id": 5,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 204",
+      "titre_article": "Etendue territoriale",
+      "question": "Selon l'article 204, à quel territoire doit s'étendre la garantie de responsabilité civile automobile obligatoire ?",
+      "options": {
+        "A": "A l'ensemble des territoires des Etats membres de la CIMA",
+        "B": "Au territoire de l'Union Européenne",
+        "C": "Uniquement au territoire de l'Etat de souscription",
+        "D": "Uniquement à la ville de résidence de l'assuré"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 204 impose que l'assurance obligatoire comporte une garantie de responsabilité civile s'étendant à l'ensemble des territoires des Etats membres de la CIMA, dans les limites et conditions de la législation applicable au lieu du sinistre."
+    },
+    {
+      "id": 6,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 205",
+      "titre_article": "Événements garantis",
+      "question": "Parmi les événements suivants, lequel est explicitement couvert par l'obligation d'assurance selon l'article 205 ?",
+      "options": {
+        "A": "Les accidents, incendies ou explosions causés par le véhicule, ses accessoires ou les produits qu'il transporte",
+        "B": "Les pannes mécaniques sans accident",
+        "C": "Les vols de marchandises transportées",
+        "D": "Les amendes pour infraction au code de la route"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 205 précise que l'obligation d'assurance s'applique à la réparation des dommages corporels ou matériels résultant des accidents, incendies ou explosions causés par le véhicule, ses accessoires ou les produits qu'il transporte, ainsi que de leur chute."
+    },
+    {
+      "id": 7,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 206",
+      "titre_article": "Exclusions autorisées",
+      "question": "Selon l'article 206, les dommages subis par la personne conduisant le véhicule sont-ils couverts par l'obligation d'assurance ?",
+      "options": {
+        "A": "Non, sauf s'il est également propriétaire du véhicule",
+        "B": "Oui, systématiquement",
+        "C": "Oui, mais uniquement à 50%",
+        "D": "Non, l'obligation d'assurance ne s'applique pas à la réparation des dommages subis par le conducteur lui-même"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 206 exclut du champ de l'obligation d'assurance la réparation des dommages subis par la personne conduisant le véhicule elle-même, ainsi que certains dommages nucléaires ou aux biens transportés ou loués."
+    },
+    {
+      "id": 8,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 207",
+      "titre_article": "Exclusions autorisées - Permis de conduire",
+      "question": "Selon l'article 207, une clause d'exclusion de garantie pour défaut de permis de conduire valide peut-elle être opposée au conducteur en cas de vol du véhicule ?",
+      "options": {
+        "A": "Oui, systématiquement",
+        "B": "Non, cette exclusion est totalement interdite dans tous les cas",
+        "C": "Oui, sauf accord contraire de l'assureur",
+        "D": "Non, cette exclusion ne peut être opposée en cas de vol, de violence ou d'utilisation du véhicule à l'insu de l'assuré"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 207 autorise une clause d'exclusion pour défaut de permis valide, mais précise qu'elle ne peut être opposée en cas de vol, de violence, ou d'utilisation du véhicule à l'insu de l'assuré."
+    },
+    {
+      "id": 9,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 208",
+      "titre_article": "Autres exclusions",
+      "question": "Selon l'article 208, la non-assurance peut-elle être invoquée pour le transport de moins de 500 kg ou 600 litres d'huiles ou d'essences minérales ?",
+      "options": {
+        "A": "Non, cette exclusion ne peut être invoquée en deçà de ce seuil, y compris pour le carburant nécessaire au moteur",
+        "B": "Oui, systématiquement",
+        "C": "Non, sauf en cas de transport de matières explosives",
+        "D": "Oui, mais uniquement pour l'essence"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 208 autorise l'exclusion de garantie pour transport de matières inflammables ou dangereuses, mais précise que la non-assurance ne peut être invoquée pour un transport n'excédant pas 500 kg ou 600 litres, y compris le carburant du moteur."
+    },
+    {
+      "id": 10,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 209",
+      "titre_article": "Franchise",
+      "question": "Selon l'article 209, une clause de franchise peut-elle être stipulée dans un contrat d'assurance automobile ?",
+      "options": {
+        "A": "Non, c'est interdit par le Code CIMA",
+        "B": "Oui, mais uniquement pour les véhicules professionnels",
+        "C": "Non, sauf accord de la Commission Régionale de Contrôle",
+        "D": "Oui, il peut être stipulé que l'assuré conserve à sa charge une partie de l'indemnité due au tiers lésé"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 209 autorise la stipulation d'une franchise contractuelle : il peut être prévu que l'assuré conserve à sa charge une partie de l'indemnité due au tiers lésé."
+    },
+    {
+      "id": 11,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 210",
+      "titre_article": "Exceptions inopposables aux tiers",
+      "question": "Selon l'article 210, la clause de franchise prévue à l'article 209 est-elle en principe opposable aux victimes d'un accident ?",
+      "options": {
+        "A": "Oui, uniquement pour les gros sinistres",
+        "B": "Oui, systématiquement",
+        "C": "Non, dans tous les cas sans exception",
+        "D": "Non, elle est en principe inopposable aux victimes, sauf en cas de dégâts purement matériels sous un certain seuil"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 210 rend inopposable aux victimes la franchise de l'article 209, sauf pour les sinistres purement matériels dont le montant n'excède pas un seuil fixé par arrêté ministériel ; l'assureur paie alors pour le compte du responsable, avec recours possible contre lui."
+    },
+    {
+      "id": 12,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 211",
+      "titre_article": "Déchéance",
+      "question": "Selon l'article 211, une clause de déchéance de garantie en cas de condamnation pour conduite en état d'ivresse est-elle valable pour la garantie obligatoire de responsabilité civile ?",
+      "options": {
+        "A": "Non, sauf accord exprès de l'assuré",
+        "B": "Oui, mais seulement si le taux d'alcoolémie dépasse un certain seuil",
+        "C": "Non, elle est réputée non écrite, sauf pour les garanties non obligatoires",
+        "D": "Oui, systématiquement"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 211 répute non écrite toute clause de déchéance pour conduite en état d'ivresse s'agissant de la garantie obligatoire ; une telle clause reste toutefois opposable pour les garanties non obligatoires du contrat."
+    },
+    {
+      "id": 13,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 212",
+      "titre_article": "Tarif minimal",
+      "question": "Selon l'article 212, les entreprises d'assurance peuvent-elles fixer librement leurs tarifs de responsabilité civile automobile ?",
+      "options": {
+        "A": "Non, les tarifs sont fixés par chaque assureur sans aucune limite",
+        "B": "Oui, mais ces tarifs doivent être au moins égaux au tarif minimal approuvé par la Commission de Contrôle pour chaque Etat membre",
+        "C": "Non, les tarifs sont fixés uniquement par la CIMA",
+        "D": "Oui, sans aucune contrainte réglementaire"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 212 laisse aux entreprises la liberté tarifaire en RC automobile, sous réserve de respecter un tarif minimal approuvé par la Commission de Contrôle pour chaque Etat membre, reposant notamment sur la zone géographique, l'usage du véhicule et le profil du conducteur."
+    },
+    {
+      "id": 14,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 213",
+      "titre_article": "Attestation d'assurance avec certificat détachable",
+      "question": "Selon l'article 213, les documents justificatifs (attestation et certificat) impliquent-ils une obligation de garantie de la part de l'assureur ?",
+      "options": {
+        "A": "Oui, ils constituent une preuve irréfragable de garantie",
+        "B": "Non, ces documents n'impliquent pas une obligation de garantie de la part de l'assureur",
+        "C": "Cela dépend de la décision du juge",
+        "D": "Oui, mais uniquement pour les tiers de bonne foi"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 213 précise que l'attestation et le certificat d'assurance, qui font présumer que l'obligation d'assurance a été satisfaite, n'impliquent pas pour autant une obligation de garantie de la part de l'assureur."
+    },
+    {
+      "id": 15,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 214",
+      "titre_article": "Mentions de l'attestation",
+      "question": "Parmi les mentions suivantes, laquelle doit obligatoirement figurer sur le document justificatif d'assurance selon l'article 214 ?",
+      "options": {
+        "A": "Le montant exact de la prime annuelle payée",
+        "B": "Le numéro de compte bancaire du souscripteur",
+        "C": "Les antécédents de sinistres du conducteur",
+        "D": "Le numéro de la police d'assurance et la période d'assurance correspondant à la prime payée"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 214 énumère les mentions obligatoires du document justificatif, dont le numéro de la police d'assurance et la période d'assurance correspondant à la prime ou portion de prime payée, ainsi que les caractéristiques du véhicule."
+    },
+    {
+      "id": 16,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 215",
+      "titre_article": "Valeur probante de l'attestation",
+      "question": "Selon l'article 215, quelle est la portée juridique du document justificatif d'assurance ?",
+      "options": {
+        "A": "Il constitue une preuve absolue et définitive de l'existence d'une garantie",
+        "B": "Il établit une présomption qu'il a été satisfait à l'obligation d'assurance, pour la période mentionnée",
+        "C": "Il n'a aucune valeur juridique",
+        "D": "Il ne vaut que pour les accidents matériels"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 215 dispose que la présomption de satisfaction à l'obligation d'assurance est établie par le document justificatif, pour la seule période mentionnée sur ce document."
+    },
+    {
+      "id": 17,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 216",
+      "titre_article": "Délivrance des documents justificatifs : attestation provisoire",
+      "question": "Selon l'article 216, quelle est la durée maximale de validité d'une attestation provisoire d'assurance ?",
+      "options": {
+        "A": "Quinze (15) jours",
+        "B": "Trois (3) mois",
+        "C": "Six (6) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 216 prévoit qu'à défaut d'établissement immédiat du document justificatif définitif (délivré en principe sous 15 jours), l'entreprise délivre sans frais une attestation provisoire dont la durée de validité ne peut excéder un mois."
+    },
+    {
+      "id": 18,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 217",
+      "titre_article": "Forme de l'attestation",
+      "question": "Selon l'article 217, qui fixe les dimensions et la couleur de l'attestation d'assurance automobile ?",
+      "options": {
+        "A": "Le Ministre des Transports de chaque Etat",
+        "B": "Le Secrétariat Général de la CIMA uniquement",
+        "C": "Chaque assureur individuellement",
+        "D": "La Commission de Contrôle des Assurances"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 217 confie à la Commission de Contrôle des Assurances la définition des dimensions et de la couleur de l'attestation d'assurance et de l'attestation provisoire."
+    },
+    {
+      "id": 19,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 218",
+      "titre_article": "Véhicules non assujettis à l'obligation d'assurance",
+      "question": "Selon l'article 218, pour les véhicules appartenant à l'Etat non couverts par un contrat d'assurance, quel document est établi ?",
+      "options": {
+        "A": "Un certificat détachable classique",
+        "B": "Aucun document n'est requis",
+        "C": "Une attestation d'assurance provisoire",
+        "D": "Une attestation de propriété par l'autorité administrative compétente"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 218 prévoit que, pour les véhicules appartenant à l'Etat (ou mis à sa disposition) non couverts par un contrat d'assurance et non spécialement immatriculés, une attestation de propriété est établie par l'autorité administrative compétente."
+    },
+    {
+      "id": 20,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 219",
+      "titre_article": "Vol ou perte de documents",
+      "question": "Selon l'article 219, en cas de perte ou de vol de l'attestation d'assurance, que doit faire l'assureur ou l'autorité compétente ?",
+      "options": {
+        "A": "Refuser toute nouvelle délivrance pendant un an",
+        "B": "Facturer des frais de duplicata élevés",
+        "C": "Exiger une déclaration judiciaire préalable",
+        "D": "Délivrer un duplicata sur simple demande de la personne concernée"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 219 impose à l'assureur ou à l'autorité compétente de délivrer un duplicata de l'attestation perdue ou volée, sur simple demande de la personne au profit de qui le document original avait été établi."
+    },
+    {
+      "id": 21,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 220",
+      "titre_article": "Obligation",
+      "question": "Selon l'article 220, qu'est-ce que tout souscripteur d'un contrat d'assurance automobile doit apposer sur le véhicule assuré ?",
+      "options": {
+        "A": "Une plaque d'immatriculation spéciale",
+        "B": "Un certificat d'assurance, partie détachable de l'attestation d'assurance",
+        "C": "Un autocollant publicitaire de l'assureur",
+        "D": "Aucune obligation n'est prévue"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 220 impose à tout souscripteur d'un contrat d'assurance prévu par l'article 200 d'apposer sur son véhicule un certificat d'assurance, qui constitue la partie détachable de l'attestation d'assurance."
+    },
+    {
+      "id": 22,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 221",
+      "titre_article": "Mentions du certificat",
+      "question": "Selon l'article 221, quelle mention particulière figure sur le certificat délivré aux professionnels mentionnés à l'article 201 (garages), par dérogation aux mentions habituelles ?",
+      "options": {
+        "A": "Le mot « garage » en termes apparents",
+        "B": "Le nom du précédent propriétaire",
+        "C": "Le montant de la prime",
+        "D": "La marque du véhicule"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 221 prévoit que, par dérogation, le certificat délivré aux professionnels de l'article 201 ne comporte que certaines indications limitées, ainsi qu'en termes apparents le mot « garage »."
+    },
+    {
+      "id": 23,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 222",
+      "titre_article": "Certificat provisoire",
+      "question": "Selon l'article 222, dans quel délai maximum le certificat d'assurance doit-il être délivré à compter de la souscription du contrat ?",
+      "options": {
+        "A": "Cinq (5) jours",
+        "B": "Quinze (15) jours",
+        "C": "Trente (30) jours",
+        "D": "Deux (2) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 222 impose la délivrance du certificat d'assurance dans un délai maximal de quinze jours à compter de la souscription du contrat, à défaut de quoi un certificat provisoire est délivré sans frais."
+    },
+    {
+      "id": 24,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 223",
+      "titre_article": "Durée",
+      "question": "Selon l'article 223, quand la garantie de l'assureur prend-elle fin ?",
+      "options": {
+        "A": "Dès le premier accident survenu",
+        "B": "Automatiquement au bout d'un an, sans exception",
+        "C": "A la date fixée dans les conditions particulières du contrat",
+        "D": "A la majorité du conducteur habituel"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 223, très concis, dispose que la garantie de l'assureur prend fin à la date fixée dans les conditions particulières du contrat."
+    },
+    {
+      "id": 25,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 224",
+      "titre_article": "Véhicules non assujettis à l'obligation d'assurance",
+      "question": "Selon l'article 224, qui fixe les caractéristiques du certificat d'assurance spécifique pour les véhicules de l'Etat non immatriculés spécialement ?",
+      "options": {
+        "A": "Chaque compagnie d'assurance",
+        "B": "Le Ministre en charge du secteur des assurances",
+        "C": "La Commission Régionale de Contrôle des Assurances",
+        "D": "Le Secrétariat Général de la CIMA"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 224 confie au Ministre en charge du secteur des assurances la fixation des caractéristiques du certificat d'assurance spécifique équipant les véhicules de l'Etat non spécialement immatriculés."
+    },
+    {
+      "id": 26,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 225",
+      "titre_article": "Dispositions générales",
+      "question": "Selon l'article 225, les dispositions du Code relatives à l'indemnisation des victimes s'appliquent-elles aux personnes transportées en vertu d'un contrat de transport ?",
+      "options": {
+        "A": "Oui, mais uniquement pour le transport gratuit",
+        "B": "Non, sauf accord exprès du transporteur",
+        "C": "Oui, elles s'appliquent même aux victimes transportées en vertu d'un contrat",
+        "D": "Non, elles en sont exclues"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 225 dispose que les dispositions du Code s'appliquent, même lorsqu'elles sont transportées en vertu d'un contrat, aux victimes d'un accident causé par un véhicule terrestre à moteur ou ses remorques."
+    },
+    {
+      "id": 27,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 226",
+      "titre_article": "Inopposabilité de la force majeure et du fait du tiers",
+      "question": "Selon l'article 226, la force majeure ou le fait d'un tiers peuvent-ils être opposés aux victimes d'un accident de la circulation, y compris aux conducteurs ?",
+      "options": {
+        "A": "Oui, uniquement pour les dommages matériels",
+        "B": "Non, sauf en cas de catastrophe naturelle",
+        "C": "Non, ces éléments ne peuvent leur être opposés",
+        "D": "Oui, systématiquement"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 226 protège les victimes, y compris les conducteurs, en leur rendant inopposables la force majeure et le fait d'un tiers invoqués par le conducteur ou le gardien du véhicule."
+    },
+    {
+      "id": 28,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 227",
+      "titre_article": "Incidences de la faute du conducteur et impossibilité d'apprécier les fautes commises",
+      "question": "Lorsque les circonstances d'une collision entre plusieurs véhicules ne permettent pas d'établir les responsabilités, quelle part de l'indemnisation chaque conducteur reçoit-il des autres, selon l'article 227 ?",
+      "options": {
+        "A": "La moitié de l'indemnisation du dommage qu'il a subi",
+        "B": "Un quart de l'indemnisation",
+        "C": "L'intégralité de son dommage",
+        "D": "Aucune indemnisation"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 227 prévoit que, lorsque les responsabilités d'une collision entre plusieurs véhicules ne peuvent être établies, chaque conducteur ne reçoit des autres conducteurs que la moitié de l'indemnisation du dommage corporel ou matériel qu'il a subi."
+    },
+    {
+      "id": 29,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 228",
+      "titre_article": "Victimes n'ayant pas la qualité de conducteur",
+      "question": "Selon l'article 228, la faute d'une victime non-conductrice peut-elle lui être opposée pour limiter l'indemnisation de ses dommages corporels ?",
+      "options": {
+        "A": "Oui, mais seulement à hauteur de 50%",
+        "B": "Oui, systématiquement",
+        "C": "Non, sauf si elle a volontairement recherché le dommage subi",
+        "D": "Non, dans tous les cas, y compris pour les dommages aux biens"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 228 protège les victimes non-conductrices : leur propre faute ne peut leur être opposée pour l'indemnisation des dommages corporels, sauf si elles ont volontairement recherché le dommage subi ; en revanche, leur faute peut limiter l'indemnisation des dommages aux biens."
+    },
+    {
+      "id": 30,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 229",
+      "titre_article": "Lésés à la charge effective de la victime",
+      "question": "Selon l'article 229, en cas de blessures graves réduisant totalement la capacité de la victime directe, à combien est plafonnée la réparation du préjudice moral du/des conjoint(s) ?",
+      "options": {
+        "A": "Un (1) SMIG annuel",
+        "B": "Dix (10) SMIG annuels",
+        "C": "Deux (2) SMIG annuels",
+        "D": "Cinq (5) SMIG annuels"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 229 plafonne à deux SMIG annuels, pour l'ensemble des bénéficiaires, la réparation du préjudice moral que peuvent obtenir le ou les conjoints en cas de blessures graves réduisant totalement la capacité de la victime directe."
+    },
+    {
+      "id": 31,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 230",
+      "titre_article": "Communication des procès verbaux",
+      "question": "Selon l'article 230, dans quel délai le procès-verbal relatif à un accident corporel doit-il être transmis aux assureurs impliqués ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Six (6) mois",
+        "C": "Un (1) an",
+        "D": "Trois (3) mois à compter de la date de l'accident"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 230 impose la transmission automatique aux assureurs impliqués, par les officiers ou agents de police judiciaire, d'un exemplaire du procès-verbal relatif à un accident corporel, dans un délai de trois mois à compter de la date de l'accident."
+    },
+    {
+      "id": 32,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 231",
+      "titre_article": "Délai de présentation de l'offre",
+      "question": "Selon l'article 231, dans quel délai maximum l'assureur doit-il présenter une offre d'indemnité à la victime ayant subi une atteinte à sa personne ?",
+      "options": {
+        "A": "Vingt-quatre (24) mois",
+        "B": "Huit (8) mois",
+        "C": "Douze (12) mois à compter de l'accident",
+        "D": "Six (6) mois"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 231 impose à l'assureur de responsabilité civile automobile de présenter une offre d'indemnité dans un délai maximum de douze mois à compter de l'accident ; en cas de décès de la victime, l'offre doit être faite à ses ayants droit dans les huit mois du décès."
+    },
+    {
+      "id": 33,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 232",
+      "titre_article": "Modalités de la communication du procès-verbal",
+      "question": "Selon l'article 232, que doit faire l'assureur lors de sa première correspondance avec la victime, sous peine de nullité relative de la transaction ?",
+      "options": {
+        "A": "L'informer qu'elle peut obtenir sur simple demande une copie du procès-verbal d'enquête et se faire assister d'un conseil à ses frais",
+        "B": "Exiger la production de son casier judiciaire",
+        "C": "Lui proposer immédiatement un montant d'indemnisation",
+        "D": "Lui imposer un médecin expert désigné"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 232 impose à l'assureur, dès sa première correspondance avec la victime, de l'informer de son droit d'obtenir gratuitement la copie du procès-verbal d'enquête et de se faire assister à ses frais du conseil de son choix, sous peine de nullité relative de la transaction."
+    },
+    {
+      "id": 34,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 233",
+      "titre_article": "Offre tardive : pénalité",
+      "question": "Selon l'article 233, quel est le taux de l'intérêt de retard applicable lorsque l'offre d'indemnité n'a pas été faite dans les délais impartis ?",
+      "options": {
+        "A": "10% par mois de retard",
+        "B": "5% par mois de retard",
+        "C": "2% par mois de retard",
+        "D": "1% par mois de retard"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 233 sanctionne l'absence ou le retard de l'offre par un intérêt de retard de plein droit égal à 5% par mois de retard sur le montant de l'indemnité, réductible ou annulable en raison de circonstances non imputables à l'assureur."
+    },
+    {
+      "id": 35,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 234",
+      "titre_article": "Protection des mineurs et des incapables",
+      "question": "Selon l'article 234, à qui l'assureur doit-il soumettre tout projet de transaction concernant un mineur ou un majeur sous tutelle ?",
+      "options": {
+        "A": "Aux parents vivants du mineur/incapable, ou à défaut, au juge des tutelles ou au conseil de famille",
+        "B": "A aucune autorité, la transaction est libre",
+        "C": "Uniquement à l'assureur adverse",
+        "D": "Uniquement au ministère public"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 234 impose à l'assureur de soumettre tout projet de transaction concernant un mineur ou un majeur sous tutelle aux parents vivants de la personne protégée ou, à défaut, au juge des tutelles ou au conseil de famille compétent."
+    },
+    {
+      "id": 36,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 235",
+      "titre_article": "Faculté de dénonciation de la transaction",
+      "question": "Selon l'article 235, dans quel délai la victime peut-elle dénoncer une transaction pour non-respect du Code, par lettre recommandée avec avis de réception ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Quinze (15) jours de sa conclusion",
+        "C": "Un (1) mois",
+        "D": "Huit (8) jours"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 235 accorde à la victime un délai de quinze jours à compter de la conclusion de la transaction pour la dénoncer, par lettre recommandée avec avis de réception, pour des motifs de non-respect du Code."
+    },
+    {
+      "id": 37,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 236",
+      "titre_article": "Délai de paiement et intérêts de retard",
+      "question": "Selon l'article 236, dans quel délai le paiement des sommes convenues par transaction doit-il intervenir après l'expiration du délai de dénonciation de l'article 235 ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Quinze (15) jours",
+        "C": "Trois (3) mois",
+        "D": "Deux (2) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 236 impose le paiement des sommes convenues dans un délai d'un mois après l'expiration du délai de dénonciation de la transaction (article 235), à défaut de quoi un intérêt de retard de 5% par mois s'applique de plein droit."
+    },
+    {
+      "id": 38,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 237",
+      "titre_article": "Exception de garantie : règlement pour compte",
+      "question": "Lorsque l'assureur invoque une exception de garantie légale ou contractuelle (art. 210), est-il dispensé de respecter la procédure d'offre des articles 231 à 236 ?",
+      "options": {
+        "A": "Oui, sauf en cas de décès de la victime",
+        "B": "Non, sauf accord contraire du juge",
+        "C": "Non, il est tenu de satisfaire à ces prescriptions pour le compte de qui il appartiendra",
+        "D": "Oui, il en est totalement dispensé"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 237 précise que même lorsque l'assureur invoque une exception de garantie légale ou contractuelle, il doit satisfaire aux prescriptions des articles 231 à 236 pour le compte de qui il appartiendra, la transaction pouvant ensuite être contestée par ce dernier."
+    },
+    {
+      "id": 39,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 238",
+      "titre_article": "Véhicules de l'État",
+      "question": "Selon l'article 238, comment l'Etat est-il considéré pour l'application des articles 231 à 236 relatifs à la procédure d'offre d'indemnité ?",
+      "options": {
+        "A": "Il est assimilé à un assureur",
+        "B": "Il est exonéré de toute obligation",
+        "C": "Il est assimilé à un tiers payeur",
+        "D": "Il est assimilé à la victime"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 238 assimile l'Etat à un assureur pour l'application des articles 231 à 236, lui imposant ainsi les mêmes obligations de procédure d'offre d'indemnité."
+    },
+    {
+      "id": 40,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 239",
+      "titre_article": "Règlement contentieux : délais et modalités",
+      "question": "Selon l'article 239, le litige entre l'assureur et la victime peut-il être porté devant l'autorité judiciaire avant l'expiration du délai prévu à l'article 231 ?",
+      "options": {
+        "A": "Oui, à tout moment",
+        "B": "Non, il ne peut l'être qu'à l'expiration de ce délai",
+        "C": "Oui, mais uniquement en cas d'urgence",
+        "D": "Non, sauf accord des deux parties"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 239 dispose que le litige entre l'assureur et la victime ne peut être porté devant l'autorité judiciaire qu'à l'expiration du délai prévu à l'article 231, le juge fixant alors l'indemnité selon les modalités des articles 258 et suivants."
+    },
+    {
+      "id": 41,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 240",
+      "titre_article": "Production de documents à la charge de la victime",
+      "question": "Parmi les renseignements suivants, lequel la victime est-elle tenue de fournir à l'assureur selon l'article 240 ?",
+      "options": {
+        "A": "La liste de ses biens immobiliers",
+        "B": "Son numéro de compte bancaire à l'étranger",
+        "C": "Ses opinions politiques",
+        "D": "Le montant de ses revenus professionnels avec justificatifs"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 240 impose à la victime, à la demande de l'assureur, de fournir divers renseignements dont le montant de ses revenus professionnels avec les justificatifs utiles, afin de permettre l'établissement de l'offre d'indemnité."
+    },
+    {
+      "id": 42,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 241",
+      "titre_article": "Production de documents par les ayants droit de la victime",
+      "question": "Selon l'article 241, quel document les ayants droit d'une victime décédée peuvent-ils être tenus de produire à la demande de l'assureur ?",
+      "options": {
+        "A": "Le testament olographe complet",
+        "B": "Le certificat de décès de la victime et le jugement d'hérédité non frappé d'appel",
+        "C": "La déclaration de revenus de la victime décédée",
+        "D": "Le contrat de mariage"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 241 impose aux ayants droit de la victime décédée de produire, à la demande de l'assureur, notamment le certificat de décès de la victime et le jugement d'hérédité non frappé d'appel, ainsi que d'autres pièces d'état civil."
+    },
+    {
+      "id": 43,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 242",
+      "titre_article": "Mentions à apposer sur les correspondances",
+      "question": "Selon l'article 242, que doit rappeler la correspondance adressée par l'assureur à la victime ?",
+      "options": {
+        "A": "Les conséquences d'un défaut de réponse ou d'une réponse incomplète",
+        "B": "Le montant maximum indemnisable",
+        "C": "La liste des experts médicaux disponibles",
+        "D": "Le taux de la prime d'assurance"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 242 impose que la correspondance de l'assureur rappelle à l'intéressé les conséquences d'un défaut de réponse ou d'une réponse incomplète, en plus d'indiquer le nom du gestionnaire du dossier et la gratuité de la copie du procès-verbal."
+    },
+    {
+      "id": 44,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 243",
+      "titre_article": "Contenu de l'offre",
+      "question": "Selon l'article 243, que doit indiquer l'offre d'indemnité outre les mentions exigées par l'article 231 ?",
+      "options": {
+        "A": "Le nom du responsable pénal de l'accident",
+        "B": "L'évaluation de chaque chef de préjudice et les sommes revenant au bénéficiaire",
+        "C": "La liste des autres victimes de l'accident",
+        "D": "Uniquement le montant total global sans détail"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 243 impose que l'offre d'indemnité détaille l'évaluation de chaque chef de préjudice et les sommes revenant au bénéficiaire, ainsi que les éventuelles limitations ou exclusions retenues par l'assureur et leurs motifs."
+    },
+    {
+      "id": 45,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 244",
+      "titre_article": "Avis donné à la victime de l'examen médical",
+      "question": "Selon l'article 244, dans quel délai minimum avant l'examen médical l'assureur doit-il aviser la victime de l'identité du médecin et des modalités de l'examen ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Cinq (5) jours",
+        "C": "Aucun délai n'est requis",
+        "D": "Quinze (15) jours au moins"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 244 impose à l'assureur d'aviser la victime, au moins quinze jours avant l'examen médical, de l'identité et des titres du médecin, de l'objet, de la date et du lieu de l'examen, ainsi que de son droit à se faire assister d'un médecin de son choix."
+    },
+    {
+      "id": 46,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 245",
+      "titre_article": "Communication du rapport médical",
+      "question": "Selon l'article 245, dans quel délai à compter de l'examen médical le médecin doit-il adresser son rapport aux parties ?",
+      "options": {
+        "A": "Dix (10) jours",
+        "B": "Vingt (20) jours",
+        "C": "Trente (30) jours",
+        "D": "Deux (2) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 245 impose au médecin d'adresser un exemplaire de son rapport à l'assureur, à la victime et, le cas échéant, au médecin qui a assisté celle-ci, dans un délai de vingt jours à compter de l'examen médical."
+    },
+    {
+      "id": 47,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 246",
+      "titre_article": "Indication à la victime des recours des tiers payeurs",
+      "question": "Selon l'article 246, si la victime n'a pas communiqué à l'assureur la liste des tiers payeurs, le paiement effectué est-il libératoire pour l'assureur ?",
+      "options": {
+        "A": "Non, sauf accord exprès des tiers payeurs",
+        "B": "Non, l'assureur reste tenu envers les tiers payeurs",
+        "C": "Oui, mais uniquement pour les petits sinistres",
+        "D": "Oui, le paiement effectué est libératoire ; les tiers payeurs doivent alors s'adresser à la victime"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 246 prévoit que si la victime n'a pas communiqué à l'assureur la liste de ses tiers payeurs, le paiement effectué par l'assureur est libératoire, charge alors aux tiers payeurs d'adresser leurs recours à la victime ou ses ayants droit."
+    },
+    {
+      "id": 48,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 247",
+      "titre_article": "Retard dans la déclaration de l'accident à l'assureur",
+      "question": "Selon l'article 247, que se passe-t-il pour le délai de l'article 231 lorsque l'assureur n'a pas été avisé de l'accident dans le mois qui suit ?",
+      "options": {
+        "A": "Le délai continue de courir normalement",
+        "B": "Le délai est réduit de moitié",
+        "C": "Le délai est suspendu à l'expiration du délai d'un mois jusqu'à réception de l'avis par l'assureur",
+        "D": "Le délai est purement et simplement annulé"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 247 prévoit que si l'assureur n'a pas été avisé de l'accident dans le mois suivant sa survenance, le délai de présentation de l'offre est suspendu à l'expiration de ce délai d'un mois jusqu'à la réception de l'avis par l'assureur."
+    },
+    {
+      "id": 49,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 248",
+      "titre_article": "Cas du décès postérieur à l'accident",
+      "question": "Selon l'article 248, lorsque la victime décède plus d'un mois après l'accident, comment le délai de présentation de l'offre aux héritiers est-il ajusté ?",
+      "options": {
+        "A": "Il recommence à courir à zéro",
+        "B": "Il est prorogé du temps écoulé entre la date de l'accident et le jour du décès",
+        "C": "Il est raccourci de moitié",
+        "D": "Il reste inchangé"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 248 prévoit que, lorsque la victime décède plus d'un mois après l'accident, le délai de présentation de l'offre aux héritiers (et au conjoint) est prorogé du temps écoulé entre l'accident et le décès."
+    },
+    {
+      "id": 50,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 249",
+      "titre_article": "Retard dans la communication des documents justificatifs",
+      "question": "Selon l'article 249, après combien de temps sans réponse (ou avec réponse incomplète) de la victime le délai de l'article 231 est-il suspendu ?",
+      "options": {
+        "A": "Six (6) mois",
+        "B": "Six (6) semaines",
+        "C": "Deux (2) semaines",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 249 prévoit que si l'assureur n'a reçu aucune réponse, ou une réponse incomplète, dans les six semaines suivant sa demande de renseignements, le délai de l'article 231 est suspendu à compter de l'expiration de ce délai de six semaines."
+    },
+    {
+      "id": 51,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 250",
+      "titre_article": "Absence de réponse ou réponse incomplète de la victime",
+      "question": "Selon l'article 250, quel délai s'applique, après information de la consolidation de l'état de la victime, avant que le délai de l'article 231 ne soit suspendu faute de réponse ?",
+      "options": {
+        "A": "Six (6) semaines",
+        "B": "Deux (2) mois",
+        "C": "Un (1) an",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 250 applique le même mécanisme que l'article 249 : si l'assureur, ayant été informé de la consolidation de l'état de la victime, ne reçoit aucune réponse ou une réponse incomplète dans les six semaines, le délai de l'article 231 est suspendu."
+    },
+    {
+      "id": 52,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 251",
+      "titre_article": "Nouvelle demande de l'assureur : délai de l'offre en cas de réponse incomplète",
+      "question": "Selon l'article 251, de quel délai dispose l'assureur, à compter de la réception d'une réponse incomplète, pour présenter une nouvelle demande précisant les renseignements manquants ?",
+      "options": {
+        "A": "Quinze (15) jours",
+        "B": "Un (1) mois",
+        "C": "Trois (3) mois",
+        "D": "Deux (2) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 251 accorde à l'assureur un délai d'un mois, à compter de la réception d'une réponse incomplète de la victime, pour présenter une nouvelle demande précisant les renseignements manquants nécessaires à l'établissement de l'offre."
+    },
+    {
+      "id": 53,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 252",
+      "titre_article": "Refus d'examen médical ou contestation du choix du médecin",
+      "question": "Selon l'article 252, en cas de refus de la victime de se soumettre à l'examen médical ou de contestation du choix du médecin, de combien de temps le délai imparti à l'assureur est-il prorogé ?",
+      "options": {
+        "A": "Quinze (15) jours",
+        "B": "Un (1) mois",
+        "C": "Trois (3) mois",
+        "D": "Deux (2) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 252 prévoit qu'en cas de refus d'examen médical ou de contestation du choix du médecin non résolue à l'amiable, la désignation d'un médecin expert d'un commun accord proroge d'un mois le délai imparti à l'assureur pour présenter l'offre d'indemnité."
+    },
+    {
+      "id": 54,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 252 bis",
+      "titre_article": "Divergences sur les conclusions de l'expertise",
+      "question": "Selon l'article 252 bis, en cas de divergence sur les conclusions de l'examen médical, qui les deux experts désignent-ils d'un commun accord ?",
+      "options": {
+        "A": "Un second médecin de l'assureur uniquement",
+        "B": "Un juge arbitre",
+        "C": "La Commission Régionale de Contrôle des Assurances",
+        "D": "Un tiers expert dont l'avis s'impose"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 252 bis prévoit qu'en cas de divergence sur les conclusions de l'examen médical, l'expert de l'assureur et celui de la victime désignent d'un commun accord un tiers expert dont l'avis s'impose, prorogeant également d'un mois le délai de l'offre."
+    },
+    {
+      "id": 55,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 253",
+      "titre_article": "Délais supplémentaires en cas de résidence à l'étranger",
+      "question": "Selon l'article 253, de combien de temps les délais impartis à la victime résidant à l'étranger sont-ils augmentés ?",
+      "options": {
+        "A": "Deux (2) mois",
+        "B": "Quinze (15) jours",
+        "C": "Trois (3) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 253 augmente d'un mois les délais impartis à la victime résidant à l'étranger en vertu des articles 249 et 250, le délai de présentation de l'offre étant prorogé de la même durée."
+    },
+    {
+      "id": 56,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 254",
+      "titre_article": "Prestations ouvrant droit à recours",
+      "question": "Selon l'article 254, les recours des tiers payeurs contre la personne tenue à réparation s'exercent-ils sur les préjudices à caractère personnel de la victime ?",
+      "options": {
+        "A": "Oui, systématiquement",
+        "B": "Non, ils s'exercent poste par poste, à l'exclusion des préjudices à caractère personnel",
+        "C": "Non, ces recours sont totalement interdits par le Code CIMA",
+        "D": "Oui, mais uniquement à hauteur de 50%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 254 énumère les prestations à caractère indemnitaire ouvrant droit à recours des tiers payeurs, en précisant que ces recours s'exercent poste par poste sur les seules indemnités réparant des préjudices qu'ils ont pris en charge, à l'exclusion des préjudices à caractère personnel."
+    },
+    {
+      "id": 57,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 255",
+      "titre_article": "Production des créances des tiers payeurs",
+      "question": "Selon l'article 255, quel est le délai dont dispose un tiers payeur pour produire ses créances à compter de la demande de l'assureur, sous peine de déchéance de ses droits ?",
+      "options": {
+        "A": "Six (6) mois",
+        "B": "Deux (2) mois",
+        "C": "Trois (3) mois",
+        "D": "Un (1) an"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 255 impose au tiers payeur de produire ses créances dans un délai de six mois à compter de la demande de l'assureur, sous peine de déchéance de ses droits à l'encontre de l'assureur et de l'auteur du dommage."
+    },
+    {
+      "id": 58,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 256",
+      "titre_article": "Délai de prescription",
+      "question": "Selon l'article 256, quel est le délai maximum de prescription des actions en responsabilité civile extra-contractuelle en matière d'accidents de la circulation ?",
+      "options": {
+        "A": "Vingt (20) ans",
+        "B": "Dix (10) ans",
+        "C": "Deux (2) ans",
+        "D": "Cinq (5) ans à compter de l'accident"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 256 fixe à cinq ans, à compter de l'accident, le délai maximum de prescription des actions en responsabilité civile extra-contractuelle auxquelles le Code est applicable en matière d'accidents de la circulation."
+    },
+    {
+      "id": 59,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 257",
+      "titre_article": "Préjudices indemnisables",
+      "question": "Selon l'article 257, quels sont les seuls préjudices susceptibles d'être indemnisés dans le cadre de l'indemnisation des victimes d'accidents de la circulation ?",
+      "options": {
+        "A": "Uniquement le préjudice moral",
+        "B": "Uniquement ceux mentionnés aux articles 258 à 266 du Code",
+        "C": "Tous les préjudices sans exception, selon l'appréciation du juge",
+        "D": "Uniquement les frais médicaux"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 257 limite les préjudices indemnisables à ceux limitativement énumérés aux articles 258 à 266 du Code, qui fixent des barèmes et plafonds précis pour chaque type de préjudice."
+    },
+    {
+      "id": 60,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 258",
+      "titre_article": "Frais",
+      "question": "Selon l'article 258, à combien sont plafonnés les frais de toute nature remboursables, par rapport au tarif le plus élevé des hôpitaux publics du pays de l'accident ?",
+      "options": {
+        "A": "Aucun plafond n'est prévu",
+        "B": "Une (1) fois ce tarif",
+        "C": "Deux (2) fois ce tarif",
+        "D": "Trois (3) fois ce tarif"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 258 plafonne le remboursement ou la prise en charge des frais de toute nature à deux fois le tarif le plus élevé des hôpitaux publics du pays de l'accident (une fois ce tarif en cas d'évacuation sanitaire justifiée dans le pays d'accueil)."
+    },
+    {
+      "id": 61,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 259",
+      "titre_article": "Incapacité temporaire",
+      "question": "Selon l'article 259, à combien de fois le SMIG annuel l'indemnité mensuelle pour incapacité temporaire est-elle plafonnée (pour les salariés et non-salariés disposant de revenus) ?",
+      "options": {
+        "A": "Trois (3) fois",
+        "B": "Six (6) fois",
+        "C": "Vingt-quatre (24) fois",
+        "D": "Dix (10) fois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 259 plafonne l'indemnité mensuelle d'incapacité temporaire à six fois le SMIG annuel, pour les personnes salariées ou non-salariées disposant de revenus justifiés."
+    },
+    {
+      "id": 62,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 260",
+      "titre_article": "Incapacité permanente",
+      "question": "Selon l'article 260, à partir de quel taux d'incapacité permanente le préjudice économique lié à l'incapacité permanente est-il indemnisable ?",
+      "options": {
+        "A": "30%",
+        "B": "50%",
+        "C": "100%",
+        "D": "80%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 260 précise que le préjudice économique lié à l'incapacité permanente n'est indemnisé que s'il est lié à un taux d'incapacité permanente d'au moins 50%, l'indemnité étant plafonnée à dix fois le SMIG annuel."
+    },
+    {
+      "id": 63,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 261",
+      "titre_article": "Assistance d'une tierce personne",
+      "question": "Selon l'article 261, à partir de quel taux d'incapacité permanente la victime a-t-elle droit à une indemnité pour assistance d'une tierce personne ?",
+      "options": {
+        "A": "80%",
+        "B": "100%",
+        "C": "50%",
+        "D": "66%"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 261 subordonne le droit à indemnité pour assistance d'une tierce personne à un taux d'incapacité permanente au moins égal à 80%, l'indemnité étant plafonnée à 50% de celle fixée pour l'incapacité permanente."
+    },
+    {
+      "id": 64,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 262",
+      "titre_article": "Souffrance physique et préjudice esthétique",
+      "question": "Selon le barème de l'article 262, à combien de pourcents du SMIG annuel correspond un préjudice esthétique ou une souffrance physique qualifié d'« exceptionnel » ?",
+      "options": {
+        "A": "150%",
+        "B": "100%",
+        "C": "500%",
+        "D": "300%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 262 fixe un barème en pourcentage du SMIG annuel allant de 5% (très léger) à 300% (exceptionnel) pour l'indemnisation de la souffrance physique (pretium doloris) et du préjudice esthétique, évalués séparément par expertise médicale."
+    },
+    {
+      "id": 65,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 263",
+      "titre_article": "Préjudice de pertes de gains professionnels futurs",
+      "question": "Selon l'article 263, à combien de fois le SMIG annuel l'indemnité pour perte de gains professionnels futurs est-elle plafonnée ?",
+      "options": {
+        "A": "Vingt-quatre (24) fois",
+        "B": "Cinquante (50) fois",
+        "C": "Douze (12) fois",
+        "D": "Trente-six (36) fois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 263 limite l'indemnité de perte de gains professionnels futurs à six mois de revenus, plafonnés à trente-six fois le SMIG annuel du pays de l'accident (ou du pays de résidence habituelle s'il est plus élevé)."
+    },
+    {
+      "id": 66,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 263-1",
+      "titre_article": "Préjudice scolaire",
+      "question": "Selon l'article 263-1, à combien de mois de bourse officielle l'indemnité pour préjudice scolaire est-elle limitée ?",
+      "options": {
+        "A": "Vingt-quatre (24) mois",
+        "B": "Trente-six (36) mois",
+        "C": "Douze (12) mois",
+        "D": "Six (6) mois"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 263-1, relatif à la perte de chance d'une carrière pour un élève ou étudiant, limite l'indemnité à douze mois de bourse officielle de la catégorie correspondante."
+    },
+    {
+      "id": 67,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 264",
+      "titre_article": "Frais funéraires",
+      "question": "Selon l'article 264, à combien de fois le SMIG annuel les frais funéraires sont-ils plafonnés ?",
+      "options": {
+        "A": "Deux (2) fois",
+        "B": "Dix (10) fois",
+        "C": "Cinq (5) fois",
+        "D": "Une (1) fois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 264 plafonne le remboursement des frais funéraires, sur présentation des pièces justificatives, à deux fois le SMIG annuel du pays de l'accident (ou du pays où ont lieu les funérailles, s'il est plus élevé)."
+    },
+    {
+      "id": 68,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 265",
+      "titre_article": "Préjudice économique des ayants droit du décédé",
+      "question": "Selon l'article 265, à combien de fois le montant du SMIG annuel l'indemnité globale due aux ayants droit au titre du préjudice économique est-elle plafonnée ?",
+      "options": {
+        "A": "Cent (100) fois",
+        "B": "Quatre-vingt-cinq (85) fois",
+        "C": "Cinquante (50) fois",
+        "D": "Vingt-cinq (25) fois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 265, qui organise le calcul du préjudice économique des ayants droit d'une victime décédée sur la base d'une capitalisation de ses revenus, plafonne l'indemnité globale revenant à l'ensemble des ayants droit à quatre-vingt-cinq fois le SMIG annuel."
+    },
+    {
+      "id": 69,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 266",
+      "titre_article": "Préjudice moral des ayants droit du décédé",
+      "question": "Selon le barème de l'article 266, quel pourcentage du SMIG annuel est attribué au conjoint survivant au titre du préjudice moral ?",
+      "options": {
+        "A": "75%",
+        "B": "100%",
+        "C": "200%",
+        "D": "150%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 266 fixe un barème de préjudice moral en pourcentage du SMIG annuel : 150% pour le(s) conjoint(s), 100% pour les enfants mineurs, 75% pour les enfants majeurs et les ascendants, et 50% pour les frères et sœurs."
+    },
+    {
+      "id": 70,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 267",
+      "titre_article": "Accident de plusieurs véhicules",
+      "question": "Selon l'article 267, en cas d'accident ne mettant en cause qu'un seul véhicule, à qui incombe la procédure d'offre, quelle que soit la qualité de la victime ?",
+      "options": {
+        "A": "Au Fonds de Garantie Automobile systématiquement",
+        "B": "A l'Etat membre concerné",
+        "C": "A l'assureur de responsabilité civile de ce véhicule",
+        "D": "A l'assureur de la victime elle-même"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 267 attribue la procédure d'offre à l'assureur de responsabilité civile du véhicule impliqué, lorsqu'un seul véhicule est en cause, quelle que soit la qualité de la victime (personne transportée ou tiers circulant)."
+    },
+    {
+      "id": 71,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 268",
+      "titre_article": "Choix du meneur de la procédure d'offre",
+      "question": "Selon l'article 268, si le véhicule ayant heurté un tiers circulant n'est pas identifié, quel assureur présente l'offre ?",
+      "options": {
+        "A": "L'assureur du véhicule dont le numéro de plaque d'immatriculation est le plus faible",
+        "B": "Le Fonds de Garantie Automobile uniquement",
+        "C": "Aucun assureur n'est désigné dans ce cas",
+        "D": "L'assureur du véhicule dont le numéro de plaque d'immatriculation est le plus élevé"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 268 prévoit qu'en cas d'accident impliquant plusieurs véhicules, si le véhicule ayant heurté un tiers circulant n'est pas identifié, l'offre est présentée par l'assureur du véhicule dont le numéro de plaque d'immatriculation est le plus faible."
+    },
+    {
+      "id": 72,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 269",
+      "titre_article": "Responsable de la procédure d'offre",
+      "question": "Selon l'article 269, en cas d'accident entre deux véhicules, qui est désigné responsable de la procédure d'offre ?",
+      "options": {
+        "A": "Les deux assureurs conjointement, sans désignation",
+        "B": "L'Etat membre concerné",
+        "C": "L'assureur désigné par le barème de responsabilité annexé au Code",
+        "D": "Le Fonds de Garantie Automobile"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 269 désigne, dans les rapports entre conducteurs, l'assureur responsable de la procédure d'offre selon le barème de responsabilité annexé au Code en cas d'accident entre deux véhicules, ou selon le numéro de plaque le plus faible au-delà de deux véhicules."
+    },
+    {
+      "id": 73,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 270",
+      "titre_article": "Responsabilité du payeur pour compte",
+      "question": "Selon l'article 270, lorsqu'un assureur intervient pour le compte d'autrui, qui supporte les intérêts de retard éventuels ?",
+      "options": {
+        "A": "L'ensemble des assureurs du marché",
+        "B": "La victime",
+        "C": "Le Fonds de Garantie Automobile",
+        "D": "L'assureur qui intervient pour le compte d'autrui"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 270 précise que l'assureur intervenant pour le compte d'autrui reçoit mandat d'agir comme s'il s'agissait de ses propres intérêts, et qu'il supporte lui-même les éventuels intérêts de retard."
+    },
+    {
+      "id": 74,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 271",
+      "titre_article": "Subrogation du payeur pour compte",
+      "question": "Selon l'article 271, l'assureur qui a versé les sommes dues à la victime et aux tiers payeurs est-il subrogé dans leurs droits ?",
+      "options": {
+        "A": "Oui, il est subrogé dans leurs droits à concurrence des paiements effectués",
+        "B": "Oui, mais uniquement après décision judiciaire",
+        "C": "Non, il doit engager une action séparée",
+        "D": "Non, la subrogation est exclue en matière d'assurance obligatoire"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 271 organise la subrogation de l'assureur payeur pour compte : ayant versé les sommes dues à la victime et aux tiers payeurs, il est subrogé dans leurs droits à concurrence des paiements effectués."
+    },
+    {
+      "id": 75,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 272",
+      "titre_article": "Compétence du médecin examinateur",
+      "question": "Selon l'article 272, quelle qualification permet à un médecin ou expert technique désigné par l'assureur de justifier de sa compétence ?",
+      "options": {
+        "A": "Uniquement la qualité d'expert judiciaire inscrit sur une liste",
+        "B": "Aucune qualification particulière n'est requise",
+        "C": "La qualité d'expert judiciaire, la possession de diplômes appropriés, ou cinq années d'activité ininterrompue dans le domaine",
+        "D": "Uniquement un diplôme universitaire de médecine générale"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 272 exige que le médecin ou expert technique désigné justifie soit de sa qualité d'expert judiciaire inscrit sur une liste, soit de diplômes appropriés, soit de cinq années d'activité ininterrompue dans le domaine concerné."
+    },
+    {
+      "id": 76,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 273",
+      "titre_article": "Incontestabilité du règlement pour compte",
+      "question": "Selon l'article 273, les paiements effectués en conformité avec les dispositions du Code peuvent-ils faire l'objet d'une contestation ?",
+      "options": {
+        "A": "Non, sauf en cas de fraude avérée",
+        "B": "Oui, à tout moment",
+        "C": "Oui, dans un délai de six mois",
+        "D": "Non, ils ne peuvent donner lieu à contestation"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 273 pose le principe de l'incontestabilité des paiements effectués conformément aux dispositions du Code dans le cadre du règlement pour compte."
+    },
+    {
+      "id": 77,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 274",
+      "titre_article": "Contribution des assureurs",
+      "question": "Selon l'article 274, qui supporte la part non acquittée par un co-auteur inconnu ou non assuré, en l'absence de Fonds de Garantie Automobile ?",
+      "options": {
+        "A": "Personne, cette part est perdue",
+        "B": "La victime elle-même",
+        "C": "Les autres assureurs, par parts égales",
+        "D": "L'Etat membre concerné, sans recours"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 274 prévoit qu'à défaut de Fonds de Garantie Automobile, la part non acquittée par un co-auteur inconnu ou non assuré est supportée par les autres assureurs par parts égales (le Fonds de Garantie, lorsqu'il existe, en assumant normalement la charge)."
+    },
+    {
+      "id": 78,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 275",
+      "titre_article": "Contribution en cas de responsabilité non déterminée",
+      "question": "Selon l'article 275, lorsque les responsabilités ne peuvent être établies entre plusieurs conducteurs, quelle part des dommages chaque conducteur conserve-t-il à sa charge ?",
+      "options": {
+        "A": "La moitié",
+        "B": "Les trois quarts",
+        "C": "La totalité",
+        "D": "Un quart"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 275 dispose que, lorsque les responsabilités ne peuvent être établies, chaque conducteur conserve à sa charge la moitié de ses dommages, l'autre moitié étant supportée par parts égales par les assureurs des autres co-auteurs de la collision."
+    },
+    {
+      "id": 79,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 276",
+      "titre_article": "Commission Nationale d'Arbitrage",
+      "question": "Selon l'article 276, dans quel délai la Commission Nationale d'Arbitrage doit-elle rendre sa sentence à compter de sa saisine ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Trois (3) mois",
+        "C": "Quinze (15) jours",
+        "D": "Six (6) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 276 impose aux membres de la Commission Nationale d'Arbitrage, composée de trois assureurs étrangers aux sociétés en litige, de rendre leur sentence en qualité d'amiables compositeurs dans le mois de leur saisine."
+    },
+    {
+      "id": 80,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 277",
+      "titre_article": "Intérêts de retard",
+      "question": "Selon l'article 277, à quel taux les sommes réclamées et dues, non remboursées, portent-elles intérêt ?",
+      "options": {
+        "A": "A un taux fixe de 5%",
+        "B": "Au double du taux d'usure",
+        "C": "Au taux de l'escompte",
+        "D": "Au taux légal"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 277 dispose que les sommes réclamées et dues, non remboursées, portent intérêt au taux de l'escompte à compter du mois écoulé suivant la date de la demande."
+    },
+    {
+      "id": 81,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 278",
+      "titre_article": "Assurance des facultés à l'importation",
+      "question": "Selon l'article 278, l'assurance des facultés à l'importation revêt-elle un caractère obligatoire dans tous les Etats membres de la CIMA sans condition ?",
+      "options": {
+        "A": "Non, elle n'est obligatoire que dans la mesure où les législations nationales le prévoient",
+        "B": "Oui, mais uniquement pour les importations de plus d'un million de FCFA",
+        "C": "Oui, systématiquement dans tous les Etats",
+        "D": "Non, cette assurance n'existe pas dans le Code CIMA"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 278 conditionne le caractère obligatoire de l'assurance des facultés à l'importation à la prévision de cette obligation par les législations nationales, seules les dispositions du Code relatives au paiement des primes lui étant systématiquement applicables."
+    },
+    {
+      "id": 82,
+      "livre": "Livre II - Les Assurances Obligatoires",
+      "article": "Article 279",
+      "titre_article": "Dispositions transitoires",
+      "question": "Selon l'article 279, les dispositions des articles 200 à 278 ont-elles un effet rétroactif en ce qui concerne l'article 200 dernier alinéa et les articles 206 à 211 ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les sinistres antérieurs à 2010",
+        "B": "Non, elles n'ont pas d'effet rétroactif pour ces dispositions spécifiques",
+        "C": "La question de la rétroactivité n'est pas abordée par cet article",
+        "D": "Oui, un effet rétroactif total est prévu"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 279, disposition transitoire clôturant le Livre II, prévoit que les articles 200 à 278 entrent en vigueur sans délai et s'appliquent aux accidents non définitivement réglés, mais précise qu'ils n'ont pas d'effet rétroactif s'agissant de l'article 200 dernier alinéa et des articles 206 à 211."
+    }
+  ]
+}

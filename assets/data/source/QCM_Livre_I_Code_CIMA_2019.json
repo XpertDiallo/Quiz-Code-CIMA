@@ -1,0 +1,1611 @@
+{
+  "livre": "Livre I - Le Contrat",
+  "nombre_qcm": 107,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 1",
+      "titre_article": "Domaine d'application",
+      "question": "Selon l'article 1 du Code CIMA, les Titres I, II et III du Livre I s'appliquent-ils aux assurances maritimes et fluviales ?",
+      "options": {
+        "A": "Non, ces titres ne concernent que les assurances terrestres et ne s'appliquent ni aux assurances maritimes, ni fluviales, ni aux réassurances",
+        "B": "Oui, mais seulement aux assurances maritimes",
+        "C": "Non, ils ne s'appliquent qu'aux assurances de personnes",
+        "D": "Oui, ils s'appliquent à toutes les assurances sans distinction"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 1 précise que les Titres I, II et III du Livre I ne concernent que les assurances terrestres et ne sont applicables ni aux assurances maritimes, ni fluviales, ni aux réassurances conclues entre assureurs et réassureurs. Les opérations d'assurance crédit ne sont pas non plus régies par ces titres."
+    },
+    {
+      "id": 2,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 1-1",
+      "titre_article": "Extension du domaine d'application",
+      "question": "Par dérogation à l'article 1, quelles dispositions du Titre I sont rendues applicables aux assurances maritimes, fluviales et aux opérations d'assurance-crédit selon l'article 1-1 ?",
+      "options": {
+        "A": "Les dispositions relatives au paiement des primes, notamment les articles 8, 13 et 14",
+        "B": "Les dispositions relatives à la prescription",
+        "C": "Les dispositions relatives à la résiliation",
+        "D": "Aucune disposition n'est étendue"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 1-1, ajouté par décision du Conseil des Ministres du 5 avril 2012, étend par dérogation à l'article 1 les dispositions relatives au paiement des primes édictées au Titre I, notamment les articles 8, 13 et 14, aux assurances maritimes, fluviales et aux opérations d'assurance-crédit."
+    },
+    {
+      "id": 3,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 2",
+      "titre_article": "Dispositions impératives",
+      "question": "Que prévoit l'article 2 du Code CIMA quant aux prescriptions des Titres I, II et III ?",
+      "options": {
+        "A": "Elles peuvent toutes être librement modifiées par convention entre les parties",
+        "B": "Elles sont impératives et ne peuvent être modifiées par convention, sauf certaines dispositions limitativement énumérées",
+        "C": "Elles ne s'appliquent qu'aux assurances collectives",
+        "D": "Elles peuvent être modifiées uniquement par décret national"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 2 pose le caractère d'ordre public des prescriptions des Titres I, II et III : elles ne peuvent être modifiées par convention, à l'exception de celles limitativement énumérées (art. 4 al. 2, 5, 9, 10, 35 à 38, 42, 45, 46, 50, 51, 53, 58 et 72), qui laissent une simple faculté aux parties."
+    },
+    {
+      "id": 4,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 3",
+      "titre_article": "Souscription de contrats non libellés en francs CFA - Interdiction",
+      "question": "Un contrat d'assurance directe souscrit en devises étrangères par un résident d'un Etat membre de la CIMA, sans autorisation du Ministre en charge des assurances, est-il valable selon l'article 3 ?",
+      "options": {
+        "A": "Non, il est nul de plein droit, sauf autorisation du Ministre en charge des assurances de l'Etat membre",
+        "B": "Oui, à condition que la prime soit convertie en FCFA après signature",
+        "C": "Oui, il est valable s'il est enregistré auprès du régulateur",
+        "D": "Non, mais seulement pour les personnes morales"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 3 interdit la souscription de contrats d'assurance directe ou de rente viagère non libellés en francs CFA par les personnes physiques résidant ou les personnes morales établies dans un Etat membre, sauf autorisation du Ministre en charge des assurances. Les contrats souscrits en infraction sont nuls de plein droit."
+    },
+    {
+      "id": 5,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 4",
+      "titre_article": "Réassurance - Coassurance",
+      "question": "En cas de sinistre dans le cadre d'une coassurance, l'article 4 prévoit-il une solidarité entre coassureurs vis-à-vis de l'assuré ?",
+      "options": {
+        "A": "Oui, les coassureurs sont solidairement responsables",
+        "B": "Oui, mais uniquement pour les risques agricoles",
+        "C": "Non, il n'y a pas de solidarité entre les coassureurs dans leurs rapports avec l'assuré",
+        "D": "La solidarité dépend de la décision de l'apériteur"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 4 précise que plusieurs assureurs peuvent s'engager par une police unique (coassurance), mais qu'en cas de sinistre il n'y a pas de solidarité entre les coassureurs dans leurs rapports avec l'assuré ; chacun répond dans la limite de sa part."
+    },
+    {
+      "id": 6,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 5",
+      "titre_article": "Mandat - Assurance pour compte",
+      "question": "Dans une assurance « pour le compte de qui il appartiendra », qui est tenu au paiement de la prime envers l'assureur selon l'article 5 ?",
+      "options": {
+        "A": "Le souscripteur de l'assurance, seul tenu au paiement de la prime",
+        "B": "Solidairement le souscripteur et le bénéficiaire",
+        "C": "Le bénéficiaire final uniquement",
+        "D": "L'assureur lui-même"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 5 dispose que le souscripteur d'une assurance contractée pour le compte de qui il appartiendra est seul tenu au paiement de la prime envers l'assureur ; les exceptions opposables au souscripteur le sont également au bénéficiaire, quel qu'il soit."
+    },
+    {
+      "id": 7,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 6",
+      "titre_article": "Proposition d'assurance - Modification du contrat",
+      "question": "Selon l'article 6, si l'assureur ne répond pas dans les 15 jours à une proposition de prolongation ou de modification d'un contrat (hors assurance vie), la proposition est-elle réputée acceptée ?",
+      "options": {
+        "A": "Oui, la proposition est considérée comme acceptée si l'assureur ne refuse pas dans les 15 jours suivant sa réception",
+        "B": "Non, une réponse expresse écrite est toujours exigée",
+        "C": "Oui, mais uniquement après 30 jours",
+        "D": "Non, le silence ne vaut jamais acceptation"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 6 prévoit que la proposition faite par lettre recommandée avec accusé de réception (ou moyen équivalent) de prolonger, modifier ou remettre en vigueur un contrat est réputée acceptée si l'assureur ne la refuse pas dans les quinze jours de sa réception ; cette règle ne s'applique pas aux assurances sur la vie."
+    },
+    {
+      "id": 8,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 7",
+      "titre_article": "Preuve du contrat - Avenant - Note de couverture",
+      "question": "Selon l'article 7, comment doit être constatée toute addition ou modification apportée au contrat d'assurance primitif ?",
+      "options": {
+        "A": "Par une nouvelle police intégralement réécrite",
+        "B": "Par un simple accord verbal entre les parties",
+        "C": "Par un avenant signé des parties",
+        "D": "Par une déclaration unilatérale de l'assureur"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 7 exige que toute addition ou modification au contrat d'assurance primitif soit constatée par un avenant signé des parties, sans préjudice de la possibilité d'un engagement provisoire par note de couverture avant la délivrance de la police."
+    },
+    {
+      "id": 9,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 8",
+      "titre_article": "Mentions du contrat d'assurance",
+      "question": "Selon l'article 8, à quelle condition les clauses de polices édictant des nullités, déchéances ou exclusions sont-elles valables ?",
+      "options": {
+        "A": "Elles doivent être approuvées séparément par un notaire",
+        "B": "Elles ne sont jamais valables dans un contrat d'assurance",
+        "C": "Elles sont valables dans tous les cas, sans condition de forme",
+        "D": "Elles ne sont valables que si elles sont mentionnées en caractères très apparents"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 8, qui énumère les mentions obligatoires de la police, précise que les clauses de nullité, de déchéance ou d'exclusion ne sont valables que si elles figurent en caractères très apparents, afin de garantir leur bonne visibilité pour l'assuré."
+    },
+    {
+      "id": 10,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 9",
+      "titre_article": "Transmission de la police d'assurance",
+      "question": "Une police d'assurance sur la vie peut-elle être établie « au porteur » selon l'article 9 ?",
+      "options": {
+        "A": "Non, aucune police ne peut être à ordre",
+        "B": "Oui, sans restriction",
+        "C": "Oui, uniquement pour les contrats de capitalisation",
+        "D": "Non : la police d'assurance sur la vie peut être à ordre mais ne peut jamais être au porteur"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 9 dispose que la police d'assurance peut être à personne dénommée, à ordre ou au porteur, mais que la police d'assurance sur la vie, si elle peut être à ordre, ne peut jamais être au porteur."
+    },
+    {
+      "id": 11,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 10",
+      "titre_article": "Opposabilité des exceptions",
+      "question": "L'assureur peut-il opposer au porteur d'une police les exceptions qu'il pouvait opposer au souscripteur originaire, selon l'article 10 ?",
+      "options": {
+        "A": "Seulement dans les assurances maritimes",
+        "B": "Non, jamais",
+        "C": "Oui, il peut lui opposer les mêmes exceptions",
+        "D": "Seulement si le porteur est de mauvaise foi"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 10 permet à l'assureur d'opposer au porteur de la police, ou au tiers qui en invoque le bénéfice, les exceptions qui étaient opposables au souscripteur originaire du contrat."
+    },
+    {
+      "id": 12,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 11",
+      "titre_article": "Exclusions et faute intentionnelle ou dolosive",
+      "question": "Qui doit prouver le caractère intentionnel de la faute de l'assuré pour que l'assureur soit exonéré de garantie, selon l'article 11 ?",
+      "options": {
+        "A": "La charge de la preuve du caractère intentionnel de la faute appartient à l'assureur",
+        "B": "La charge de la preuve est partagée à parts égales",
+        "C": "L'assuré doit prouver sa bonne foi",
+        "D": "C'est au juge de statuer sans preuve"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 11 pose le principe que les pertes causées par la faute de l'assuré sont en principe couvertes, sauf faute intentionnelle ou dolosive ; il précise expressément que la charge de la preuve du caractère intentionnel de la faute appartient à l'assureur."
+    },
+    {
+      "id": 13,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 12",
+      "titre_article": "Obligations de l'assuré",
+      "question": "Quel est le délai minimum, selon l'article 12, dont dispose l'assuré pour aviser l'assureur d'un sinistre, hors cas de vol ou de mortalité de bétail (qui bénéficient d'un délai spécifique de 48 heures) ?",
+      "options": {
+        "A": "Quinze (15) jours",
+        "B": "48 heures",
+        "C": "Cinq (5) jours ouvrés",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 12, 4°) prévoit que le délai laissé à l'assuré pour aviser l'assureur d'un sinistre ne peut être inférieur à cinq jours ouvrés, sauf en cas de vol ou de sinistre de mortalité de bétail où ce délai spécifique est fixé à 48 heures."
+    },
+    {
+      "id": 14,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 13",
+      "titre_article": "Paiement de la prime",
+      "question": "Selon l'article 13, quelle est la conséquence du défaut de paiement de la prime dans le délai convenu ?",
+      "options": {
+        "A": "L'assureur doit obligatoirement relancer l'assuré avant toute résiliation",
+        "B": "Le contrat est résilié de plein droit, la portion de prime courue restant acquise à l'assureur",
+        "C": "Le contrat est suspendu mais jamais résilié",
+        "D": "Le contrat continue automatiquement pendant 30 jours supplémentaires"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 13 dispose qu'à défaut de paiement de la prime dans le délai convenu, le contrat est résilié de plein droit, la portion de prime courue restant acquise à l'assureur, sans préjudice des frais éventuels de poursuite et de recouvrement."
+    },
+    {
+      "id": 15,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 13-1",
+      "titre_article": "Chèques et effets impayés",
+      "question": "En cas de chèque impayé remis en paiement de la prime, quel délai est accordé à l'assuré pour régulariser selon l'article 13-1 ?",
+      "options": {
+        "A": "Aucun délai, la résiliation est immédiate",
+        "B": "Trente (30) jours",
+        "C": "Huit (8) jours ouvrés à compter de la réception de la mise en demeure",
+        "D": "Quinze (15) jours calendaires"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 13-1 prévoit qu'en cas de chèque ou effet impayé, l'assuré est mis en demeure de régulariser dans un délai de huit jours ouvrés à compter de la réception de l'acte, faute de quoi le contrat est résilié de plein droit."
+    },
+    {
+      "id": 16,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 13-2",
+      "titre_article": "Coassurance",
+      "question": "Dans une coassurance à quittance unique, dans quel délai l'apériteur doit-il reverser les parts de prime dues aux autres coassureurs selon l'article 13-2 ?",
+      "options": {
+        "A": "Trente (30) jours",
+        "B": "Quinze (15) jours à compter de la réception du paiement de la prime",
+        "C": "Aucun délai n'est fixé",
+        "D": "Soixante (60) jours"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 13-2 impose à l'apériteur de reverser aux autres coassureurs les parts de prime dues dans un délai de quinze jours à compter de la réception du paiement, sous peine d'intérêts au double du taux d'escompte."
+    },
+    {
+      "id": 17,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 14",
+      "titre_article": "Avis d'échéance",
+      "question": "Pour les contrats à tacite reconduction, dans quel délai avant l'échéance l'assureur doit-il aviser l'assuré du montant dû, selon l'article 14 ?",
+      "options": {
+        "A": "Au moins 15 jours à l'avance",
+        "B": "Au moins 45 jours à l'avance",
+        "C": "Au moins 60 jours à l'avance",
+        "D": "Il n'existe aucune obligation d'avis"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 14 impose à l'assureur d'aviser l'assuré, à sa dernière adresse connue, au moins quarante-cinq jours à l'avance, de la date d'échéance et du montant de prime dû, sous peine de ne pouvoir se prévaloir du non-paiement (cf. art. 21)."
+    },
+    {
+      "id": 18,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 15",
+      "titre_article": "Aggravation et modification du risque",
+      "question": "En cas d'aggravation du risque en cours de contrat, quelles sont les deux options offertes à l'assureur selon l'article 15 ?",
+      "options": {
+        "A": "Résilier immédiatement sans préavis ou doubler la prime",
+        "B": "Dénoncer le contrat en remboursant la fraction de prime non courue, ou proposer un nouveau montant de prime",
+        "C": "Suspendre le contrat pendant six mois",
+        "D": "Saisir automatiquement le tribunal compétent"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 15 offre à l'assureur, en cas d'aggravation du risque telle qu'il n'aurait pas contracté ou l'aurait fait à une prime plus élevée, la faculté de dénoncer le contrat en remboursant la prime non courue, ou de proposer un nouveau montant de prime."
+    },
+    {
+      "id": 19,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 16",
+      "titre_article": "Obligations de l'assureur",
+      "question": "Selon l'article 16, l'assureur peut-il faire supporter aux bénéficiaires les frais liés à l'accomplissement de ses obligations de recherche et d'information ?",
+      "options": {
+        "A": "Oui, mais seulement en cas d'assurance vie",
+        "B": "Oui, si le bénéficiaire est majeur",
+        "C": "Non, c'est interdit sous peine de sanctions",
+        "D": "Oui, systématiquement"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 16 impose à l'assureur de rechercher le bénéficiaire à l'échéance du contrat ou en cas de décès de l'assuré, et interdit expressément, sous peine de sanctions, de lui faire supporter les frais liés à cette recherche et à cette information."
+    },
+    {
+      "id": 20,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 17",
+      "titre_article": "Faillite ou liquidation judiciaire",
+      "question": "En cas de retrait d'agrément d'une entreprise d'assurance, quand les contrats de son portefeuille cessent-ils de plein droit d'avoir effet, selon l'article 17 ?",
+      "options": {
+        "A": "Un an après la décision de retrait",
+        "B": "Le quarantième jour à midi, à compter de la publication de la décision de retrait dans un journal d'annonces légales",
+        "C": "A la date de liquidation totale de la société",
+        "D": "Immédiatement à la date de la décision"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 17 prévoit qu'en cas de faillite d'une entreprise d'assurance, les contrats de son portefeuille cessent de plein droit d'avoir effet le quarantième jour à midi, à compter de la publication de la décision de retrait d'agrément dans un journal d'annonces légales."
+    },
+    {
+      "id": 21,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 18",
+      "titre_article": "Fausse déclaration intentionnelle : sanctions",
+      "question": "Selon l'article 18, la nullité pour fausse déclaration intentionnelle s'accompagne-t-elle du droit pour l'assureur de conserver les primes payées et d'exiger le paiement de toutes les primes échues, y compris en assurance vie ?",
+      "options": {
+        "A": "Cette règle ne concerne que les assurances agricoles",
+        "B": "Oui, cette règle s'applique dans tous les cas sans exception",
+        "C": "Non, l'assureur doit toujours restituer les primes",
+        "D": "Cette règle s'applique en général, mais elle n'est pas applicable aux assurances sur la vie"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 18 prévoit qu'en cas de réticence ou de fausse déclaration intentionnelle, le contrat est nul, les primes payées restent acquises à l'assureur qui a droit au paiement des primes échues à titre de dommages-intérêts ; toutefois, cette dernière règle (second alinéa) n'est pas applicable aux assurances sur la vie."
+    },
+    {
+      "id": 22,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 19",
+      "titre_article": "Fausse déclaration non intentionnelle",
+      "question": "Si une fausse déclaration non intentionnelle de l'assuré n'est découverte qu'après un sinistre, quelle est la conséquence selon l'article 19 ?",
+      "options": {
+        "A": "L'assurance est purement et simplement annulée",
+        "B": "L'assureur doit payer l'intégralité de l'indemnité sans réduction",
+        "C": "Le contrat est automatiquement transféré à un autre assureur",
+        "D": "L'indemnité est réduite en proportion du taux des primes payées par rapport au taux des primes qui auraient été dues (règle proportionnelle de prime)"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 19 dispose que la fausse déclaration non intentionnelle, découverte après sinistre, n'entraîne pas la nullité mais donne lieu à application de la règle proportionnelle : l'indemnité est réduite en proportion du taux des primes payées par rapport à celui qui aurait dû être payé."
+    },
+    {
+      "id": 23,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 20",
+      "titre_article": "Sanctions en cas de déclaration tardive et clauses de déchéance prohibées",
+      "question": "Selon l'article 20, une clause de déchéance pour déclaration tardive du sinistre peut-elle être opposée à l'assuré si le retard n'a causé aucun préjudice à l'assureur ?",
+      "options": {
+        "A": "Oui, systématiquement",
+        "B": "Non, la déchéance ne peut être opposée que si l'assureur établit que le retard lui a causé un préjudice",
+        "C": "Oui, mais seulement en assurance incendie",
+        "D": "Non, sauf en cas de force majeure uniquement"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 20 déclare nulle la clause de déchéance pour déclaration tardive prévue au 3°) et 4°) de l'article 12, sauf si l'assureur établit que ce retard lui a causé un préjudice ; elle ne peut non plus être opposée en cas fortuit ou de force majeure."
+    },
+    {
+      "id": 24,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 21",
+      "titre_article": "Résiliation",
+      "question": "A combien s'élèvent les dommages-intérêts que l'assureur peut réclamer à l'assuré en cas de non-transmission d'une lettre de résiliation dans le délai prévu, selon l'article 21 ?",
+      "options": {
+        "A": "Aucun dommage-intérêt n'est prévu",
+        "B": "50% de la prime nette de renouvellement",
+        "C": "25% de la prime nette de renouvellement",
+        "D": "10% de la prime nette de renouvellement"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 21 fixe à 25% de la prime nette de renouvellement le montant des dommages-intérêts dus par l'assuré à l'assureur en cas de résiliation de plein droit pour non-paiement, faute de transmission d'une lettre de résiliation dans le délai prévu."
+    },
+    {
+      "id": 25,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 22",
+      "titre_article": "Forme de la résiliation",
+      "question": "Selon l'article 22, par quels moyens l'assuré peut-il exercer sa faculté de résiliation lorsqu'il en a le droit ?",
+      "options": {
+        "A": "Uniquement par courriel",
+        "B": "Uniquement par voie judiciaire",
+        "C": "Uniquement par lettre recommandée",
+        "D": "Par déclaration contre récépissé, acte extrajudiciaire, lettre recommandée, ou tout autre moyen indiqué dans la police"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 22 offre à l'assuré le choix, pour exercer sa faculté de résiliation, entre une déclaration contre récépissé, un acte extrajudiciaire, une lettre recommandée, ou tout autre moyen indiqué dans la police."
+    },
+    {
+      "id": 26,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 23",
+      "titre_article": "Résiliation après sinistre",
+      "question": "Dans quel délai maximum après avoir eu connaissance du sinistre l'assureur doit-il notifier la résiliation du contrat, selon l'article 23 ?",
+      "options": {
+        "A": "Il n'existe pas de délai",
+        "B": "Six mois",
+        "C": "Trois mois, moyennant un préavis d'un mois",
+        "D": "Un mois"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 23 dispose que, lorsque la police prévoit la faculté pour l'assureur de résilier après sinistre, la résiliation ne peut être faite que dans un délai de trois mois après qu'il en a eu connaissance, moyennant un préavis d'un mois."
+    },
+    {
+      "id": 27,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 24",
+      "titre_article": "Durée du contrat",
+      "question": "Selon l'article 24, quelle est la durée maximale que peut avoir la tacite reconduction d'un contrat d'assurance ?",
+      "options": {
+        "A": "Une année",
+        "B": "Deux années",
+        "C": "Il n'existe aucune limite",
+        "D": "Six mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 24 exige que la police mentionne que la durée de la tacite reconduction ne peut en aucun cas être supérieure à une année ; à défaut d'une telle mention, chaque partie peut résilier chaque année moyennant un préavis d'un mois."
+    },
+    {
+      "id": 28,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 25",
+      "titre_article": "Résiliation pour modification ou cessation du risque",
+      "question": "Dans quel délai à compter de l'événement (changement de domicile, retraite, etc.) la résiliation prévue à l'article 25 doit-elle intervenir ?",
+      "options": {
+        "A": "Dans le mois suivant l'événement",
+        "B": "Dans les trois mois suivant la date de l'événement",
+        "C": "Dans les six mois suivant l'événement",
+        "D": "Sans limite de délai"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 25 permet la résiliation du contrat en cas de changement de domicile, de profession, de retraite ou de régime matrimonial, à condition qu'elle intervienne dans les trois mois suivant la date de l'événement, avec effet un mois après notification."
+    },
+    {
+      "id": 29,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 26",
+      "titre_article": "Résiliation : forme",
+      "question": "Comment la partie qui résilie un contrat en application de l'article 25 doit-elle notifier cette résiliation, selon l'article 26 ?",
+      "options": {
+        "A": "Par lettre recommandée avec demande d'avis de réception, précisant la nature et la date de l'événement invoqué",
+        "B": "Par simple appel téléphonique",
+        "C": "Par voie d'huissier uniquement",
+        "D": "Par publication dans un journal"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 26 impose que la résiliation fondée sur l'article 25 soit notifiée par lettre recommandée avec demande d'avis de réception, indiquant la nature et la date de l'événement invoqué et les précisions établissant le lien avec la résiliation."
+    },
+    {
+      "id": 30,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 27",
+      "titre_article": "Résiliation : délai",
+      "question": "Selon l'article 27, quel est le point de départ du délai de résiliation en cas de retraite professionnelle ou de cessation définitive d'activité ?",
+      "options": {
+        "A": "La date anniversaire du contrat",
+        "B": "La date de notification à l'assureur",
+        "C": "Le lendemain de la date à laquelle la situation antérieure prend fin",
+        "D": "La date de la demande de retraite"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 27 précise que le délai de résiliation ouvert en raison des événements de l'article 25 court, en principe, à compter de la naissance de la situation nouvelle, mais qu'en cas de retraite ou de cessation d'activité, le point de départ est le lendemain de la fin de la situation antérieure."
+    },
+    {
+      "id": 31,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 28",
+      "titre_article": "Prescription biennale ou décennale",
+      "question": "Quelle est la durée de la prescription applicable aux contrats d'assurance sur la vie, selon l'article 28 ?",
+      "options": {
+        "A": "Cinq ans",
+        "B": "Dix ans",
+        "C": "Il n'existe pas de prescription pour l'assurance vie",
+        "D": "Deux ans, comme pour tous les autres contrats"
+      },
+      "reponse_correcte": "B",
+      "justification": "Si le principe posé par l'article 28 est une prescription biennale pour toutes les actions dérivant d'un contrat d'assurance, ce délai est porté à dix ans pour les contrats d'assurance sur la vie et pour les assurances contre les accidents lorsque les bénéficiaires sont les ayants droit de l'assuré décédé."
+    },
+    {
+      "id": 32,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 28-1",
+      "titre_article": "Sort des sommes non réclamées",
+      "question": "Selon l'article 28-1, dans quel délai le dépôt des sommes non réclamées à la caisse de dépôt et consignation doit-il intervenir après la prescription prévue à l'article 28 ?",
+      "options": {
+        "A": "Dans le mois suivant la prescription",
+        "B": "Dans le trimestre suivant la prescription",
+        "C": "Dans l'année suivant la prescription",
+        "D": "Il n'y a pas de délai fixé"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 28-1 prévoit que les sommes dues au titre des contrats vie et bons de capitalisation non réclamées à l'issue de la prescription doivent être déposées auprès de la caisse de dépôt et consignation (ou organisme habilité) dans le trimestre suivant la prescription."
+    },
+    {
+      "id": 33,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 28-2",
+      "titre_article": "Informations à communiquer",
+      "question": "Selon l'article 28-2, parmi les informations que l'entreprise d'assurance doit communiquer lors du dépôt des sommes non réclamées, laquelle est explicitement mentionnée ?",
+      "options": {
+        "A": "Le nombre de contrats et bons de capitalisation concernés par le dépôt, ainsi que le total des sommes concernées",
+        "B": "Le montant des impôts payés par l'entreprise",
+        "C": "La liste des actionnaires de l'entreprise d'assurance",
+        "D": "Le montant du chiffre d'affaires global de l'entreprise"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 28-2 dresse la liste détaillée des informations à communiquer à la caisse de dépôt et consignation lors du dépôt, dont, pour l'ensemble des dépôts, le nombre de contrats et bons de capitalisation concernés et le total des sommes déposées."
+    },
+    {
+      "id": 34,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 29",
+      "titre_article": "Interruption de la prescription",
+      "question": "Selon l'article 29, la désignation d'experts à la suite d'un sinistre a-t-elle un effet sur la prescription ?",
+      "options": {
+        "A": "Elle interrompt la prescription",
+        "B": "Elle ne concerne que l'assurance vie",
+        "C": "Elle suspend la prescription pendant 5 ans",
+        "D": "Aucun effet"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 29 dispose que la prescription est interrompue par les causes ordinaires d'interruption ainsi que par la désignation d'experts à la suite d'un sinistre, ou par l'envoi d'une lettre recommandée avec accusé de réception entre les parties."
+    },
+    {
+      "id": 35,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 30",
+      "titre_article": "Compétences",
+      "question": "Dans les assurances contre les accidents de toute nature, devant quel tribunal l'assuré peut-il, en plus du tribunal du domicile, assigner l'assureur selon l'article 30 ?",
+      "options": {
+        "A": "Le tribunal de commerce du pays de l'assureur",
+        "B": "Le tribunal du lieu où s'est produit le fait dommageable",
+        "C": "Le tribunal du siège social de l'assureur uniquement",
+        "D": "Aucun autre tribunal n'est possible"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 30 pose le principe de compétence du tribunal du domicile de l'assuré, sauf en matière d'immeubles ou de meubles ; il ajoute toutefois que pour les assurances contre les accidents, l'assuré peut assigner l'assureur devant le tribunal du lieu où s'est produit le fait dommageable."
+    },
+    {
+      "id": 36,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 31",
+      "titre_article": "Principe indemnitaire",
+      "question": "Selon le principe indemnitaire posé par l'article 31, l'indemnité due par l'assureur peut-elle dépasser la valeur de la chose assurée au moment du sinistre ?",
+      "options": {
+        "A": "Non, elle ne peut pas dépasser cette valeur",
+        "B": "Oui, sans limite",
+        "C": "Oui, jusqu'à 150% de cette valeur",
+        "D": "Oui, en assurance de personnes uniquement"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 31 pose le principe indemnitaire propre à l'assurance de biens : le contrat est un contrat d'indemnité et l'indemnité due par l'assureur ne peut pas dépasser le montant de la valeur de la chose assurée au moment du sinistre."
+    },
+    {
+      "id": 37,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 32",
+      "titre_article": "Dommages causés par les personnes ou biens dont l'assuré est civilement responsable",
+      "question": "Selon l'article 32, l'assureur est-il garant des dommages causés par des personnes dont l'assuré est civilement responsable, quelle que soit la gravité de leur faute ?",
+      "options": {
+        "A": "Oui, mais seulement pour les fautes intentionnelles",
+        "B": "Non, cette garantie est exclue par principe",
+        "C": "Oui, quelles que soient la nature et la gravité des fautes de ces personnes",
+        "D": "Non, seulement en cas de faute légère"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 32 étend la garantie de l'assureur aux pertes et dommages causés par les personnes dont l'assuré est civilement responsable, quelles que soient la nature et la gravité de leurs fautes, ou par les choses qu'il a sous sa garde."
+    },
+    {
+      "id": 38,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 33",
+      "titre_article": "Surassurance",
+      "question": "En cas de surassurance sans dol ni fraude, quelle est la conséquence prévue à l'article 33 ?",
+      "options": {
+        "A": "L'assureur doit rembourser l'intégralité de la prime",
+        "B": "Le contrat reste valable, mais seulement jusqu'à concurrence de la valeur réelle de la chose assurée, sans restitution de prime pour l'excédent",
+        "C": "Le contrat est automatiquement transformé en assurance dommage",
+        "D": "Le contrat est nul dans tous les cas"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 33 distingue selon qu'il y a eu dol ou fraude (nullité possible et dommages-intérêts) ou non : en l'absence de dol ou de fraude, le contrat reste valable mais dans la limite de la valeur réelle de la chose assurée, sans que l'assureur doive restituer la prime relative à l'excédent."
+    },
+    {
+      "id": 39,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 34",
+      "titre_article": "Assurances cumulatives",
+      "question": "En cas d'assurances cumulatives contractées sans fraude, comment se répartit la contribution entre assureurs selon l'article 34 ?",
+      "options": {
+        "A": "Seul le dernier assureur souscrit paie l'intégralité",
+        "B": "Seul le premier assureur souscrit paie l'intégralité",
+        "C": "Par parts égales entre tous les assureurs",
+        "D": "Selon le rapport entre l'indemnité que chacun aurait versée seul et le montant cumulé des indemnités qui auraient été à la charge de chacun s'il avait été seul"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 34 impose à l'assuré d'informer chaque assureur de l'existence d'autres assurances ; lorsque les assurances cumulatives sont contractées sans fraude, la contribution de chaque assureur est déterminée au prorata du rapport entre l'indemnité qu'il aurait versée seul et le montant cumulé des indemnités théoriques de chaque assureur."
+    },
+    {
+      "id": 40,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 35",
+      "titre_article": "Sous-assurance",
+      "question": "En cas de sous-assurance constatée au jour du sinistre, quelle règle s'applique selon l'article 35, sauf convention contraire ?",
+      "options": {
+        "A": "L'assuré est considéré comme son propre assureur pour l'excédent et supporte une part proportionnelle du dommage (règle proportionnelle)",
+        "B": "L'assureur double la prime pour l'année suivante",
+        "C": "L'assureur indemnise intégralement le dommage",
+        "D": "Le contrat est résilié automatiquement"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 35 pose la règle proportionnelle de capitaux en cas de sous-assurance : si la valeur de la chose excède la somme garantie, l'assuré reste son propre assureur pour l'excédent et supporte une part proportionnelle du dommage, sauf convention contraire."
+    },
+    {
+      "id": 41,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 36",
+      "titre_article": "Intérêt d'assurance",
+      "question": "Selon l'article 36, qui peut faire assurer une chose ?",
+      "options": {
+        "A": "Uniquement l'Etat membre concerné",
+        "B": "Toute personne ayant intérêt à la conservation de cette chose",
+        "C": "Uniquement le propriétaire légal de la chose",
+        "D": "Uniquement les personnes morales"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 36 pose le principe de l'intérêt d'assurance : toute personne ayant intérêt à la conservation d'une chose peut la faire assurer, et tout intérêt direct ou indirect à la non-réalisation d'un risque peut faire l'objet d'une assurance."
+    },
+    {
+      "id": 42,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 37",
+      "titre_article": "Vice propre de la chose assurée",
+      "question": "Selon l'article 37, les pertes provenant du vice propre de la chose assurée sont-elles à la charge de l'assureur ?",
+      "options": {
+        "A": "Oui, mais seulement à 50%",
+        "B": "Non, jamais même avec convention contraire",
+        "C": "Oui, toujours",
+        "D": "Non, sauf convention contraire"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 37 exclut par principe de la garantie les déchets, diminutions et pertes provenant du vice propre de la chose assurée, sauf convention contraire prévoyant leur couverture."
+    },
+    {
+      "id": 43,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 38",
+      "titre_article": "Exclusion des risques de guerre",
+      "question": "Selon l'article 38, qui doit prouver que le sinistre résulte de la guerre civile, d'émeutes ou de mouvements populaires lorsque ces risques ne sont pas couverts ?",
+      "options": {
+        "A": "L'assuré",
+        "B": "Aucune preuve n'est nécessaire",
+        "C": "L'assureur",
+        "D": "Un expert judiciaire désigné d'office"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 38 exclut par défaut les risques de guerre étrangère, guerre civile, émeutes ou mouvements populaires ; en cas de litige, c'est à l'assureur de prouver que le sinistre résulte de la guerre civile, d'émeutes ou de mouvements populaires (alors que l'assuré doit prouver que ce n'est pas un fait de guerre étrangère)."
+    },
+    {
+      "id": 44,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 39",
+      "titre_article": "Perte totale de la chose assurée",
+      "question": "En cas de perte totale de la chose assurée résultant d'un événement non prévu par la police, que doit faire l'assureur selon l'article 39 ?",
+      "options": {
+        "A": "Rien, le contrat continue normalement",
+        "B": "Doubler l'indemnité versée",
+        "C": "Résilier tous les autres contrats de l'assuré",
+        "D": "Restituer à l'assuré la portion de prime payée d'avance correspondant au temps non couru"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 39 dispose qu'en cas de perte totale de la chose assurée résultant d'un événement non prévu par la police, l'assurance prend fin de plein droit et l'assureur doit restituer à l'assuré la portion de prime payée d'avance afférente au temps pour lequel le risque n'est plus couru."
+    },
+    {
+      "id": 45,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 40",
+      "titre_article": "Décès de l'assuré et aliénation de la chose assurée",
+      "question": "L'article 40 relatif à la continuation de l'assurance en cas de décès ou d'aliénation de la chose assurée s'applique-t-il à l'aliénation d'un véhicule terrestre à moteur ?",
+      "options": {
+        "A": "Non, aucun texte ne régit ce cas",
+        "B": "Non, ce cas est régi par l'article 41, spécifique aux véhicules",
+        "C": "Oui, mais uniquement pour les véhicules neufs",
+        "D": "Oui, sans exception"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 40 précise expressément que ses dispositions ne sont pas applicables au cas d'aliénation d'un véhicule terrestre à moteur ou de navires et bateaux de plaisance, ce cas étant régi par l'article 41."
+    },
+    {
+      "id": 46,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 41",
+      "titre_article": "Aliénation des véhicules terrestres à moteur",
+      "question": "A partir de quel moment le contrat d'assurance est-il suspendu de plein droit en cas d'aliénation d'un véhicule terrestre à moteur, selon l'article 41 ?",
+      "options": {
+        "A": "Immédiatement au moment de la vente",
+        "B": "A partir du cinquième jour de l'aliénation à vingt-quatre heures",
+        "C": "Après trente jours",
+        "D": "Le contrat n'est jamais suspendu automatiquement"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 41 prévoit qu'en cas d'aliénation d'un véhicule terrestre à moteur (ou de ses remorques), le contrat est suspendu de plein droit à partir du cinquième jour de l'aliénation à vingt-quatre heures, sauf remise en vigueur ou résiliation par les parties."
+    },
+    {
+      "id": 47,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 42",
+      "titre_article": "Subrogation de l'assureur",
+      "question": "Que peut faire l'assureur lorsque la subrogation dans les droits de l'assuré contre les tiers responsables ne peut plus s'opérer par le fait de l'assuré, selon l'article 42 ?",
+      "options": {
+        "A": "Il doit résilier immédiatement le contrat",
+        "B": "Il doit poursuivre le tiers directement sans l'accord de l'assuré",
+        "C": "Il peut être déchargé de tout ou partie de sa garantie envers l'assuré",
+        "D": "Rien, il doit indemniser intégralement l'assuré"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 42 organise la subrogation légale de l'assureur ayant payé l'indemnité dans les droits de l'assuré contre les tiers responsables ; il prévoit que l'assureur peut être déchargé de tout ou partie de sa garantie lorsque cette subrogation ne peut plus s'opérer par le fait de l'assuré."
+    },
+    {
+      "id": 48,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 43",
+      "titre_article": "Droits des créanciers sur l'indemnité d'assurance",
+      "question": "Selon l'article 43, les indemnités d'assurance sont-elles attribuées aux créanciers privilégiés ou hypothécaires sans qu'une délégation expresse soit nécessaire ?",
+      "options": {
+        "A": "Oui, mais seulement sur décision judiciaire préalable",
+        "B": "Non, une délégation expresse est toujours requise",
+        "C": "Oui, elles leur sont attribuées sans besoin de délégation expresse, suivant leur rang",
+        "D": "Non, ces indemnités reviennent uniquement à l'assuré"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 43 dispose que les indemnités dues par suite d'assurance sont attribuées, sans qu'il y ait besoin de délégation expresse, aux créanciers privilégiés ou hypothécaires, suivant leur rang, sous réserve des paiements faits de bonne foi avant opposition."
+    },
+    {
+      "id": 49,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 44",
+      "titre_article": "Disparition de la chose assurée",
+      "question": "Selon l'article 44, l'assurance est-elle valable si, au moment du contrat, la chose assurée a déjà péri ?",
+      "options": {
+        "A": "Non, l'assurance est nulle",
+        "B": "Oui, mais avec une prime réduite",
+        "C": "Oui, elle reste valable",
+        "D": "Cela dépend uniquement de la bonne foi de l'assureur"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 44 dispose que l'assurance est nulle si, au moment du contrat, la chose assurée a déjà péri ou ne peut plus être exposée aux risques ; les primes payées doivent alors être restituées à l'assuré, sous déduction de certains frais."
+    },
+    {
+      "id": 50,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 45",
+      "titre_article": "Dommages garantis",
+      "question": "Selon l'article 45, l'assureur incendie répond-il des dommages causés par la seule action de la chaleur sans qu'il y ait eu incendie ou commencement d'incendie susceptible de dégénérer en incendie véritable ?",
+      "options": {
+        "A": "Oui, systématiquement",
+        "B": "Non, sauf convention contraire",
+        "C": "Non, jamais même avec convention contraire",
+        "D": "Oui, mais seulement à hauteur de 50%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 45 précise que l'assureur incendie répond de tous dommages matériels causés par conflagration, embrasement ou combustion, mais ne répond pas, sauf convention contraire, des dommages dus à la seule chaleur en l'absence d'incendie ou de commencement d'incendie."
+    },
+    {
+      "id": 51,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 46",
+      "titre_article": "Obligations de l'assureur",
+      "question": "Si l'expertise n'est pas terminée dans les trois mois à compter de la remise de l'état des pertes, quel droit est reconnu à l'assuré selon l'article 46 ?",
+      "options": {
+        "A": "Le droit de faire courir les intérêts par sommation",
+        "B": "Aucun droit particulier",
+        "C": "Le droit d'exiger le double de l'indemnité",
+        "D": "Le droit de résilier immédiatement le contrat"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 46 accorde à l'assuré le droit de faire courir les intérêts par sommation si l'expertise n'est pas terminée dans les trois mois suivant la remise de l'état des pertes assorti des justificatifs ; au-delà de six mois, chaque partie peut agir judiciairement."
+    },
+    {
+      "id": 52,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 47",
+      "titre_article": "Secours et mesures de sauvetage",
+      "question": "Selon l'article 47, les dommages occasionnés par les secours et les mesures de sauvetage sont-ils couverts comme des dommages matériels directs ?",
+      "options": {
+        "A": "Cela dépend de la décision de l'expert",
+        "B": "Non, ils sont exclus de la garantie",
+        "C": "Oui, mais uniquement à 50%",
+        "D": "Oui, ils sont assimilés aux dommages matériels et directs"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 47 assimile aux dommages matériels et directs les dommages occasionnés aux objets compris dans l'assurance par les secours et les mesures de sauvetage, qui sont donc couverts au même titre que les dommages d'incendie proprement dits."
+    },
+    {
+      "id": 53,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 48",
+      "titre_article": "Disparition des objets assurés pendant l'incendie",
+      "question": "Selon l'article 48, l'assureur répond-il de la disparition d'objets assurés survenue pendant l'incendie ?",
+      "options": {
+        "A": "Non, jamais",
+        "B": "Non, sauf accord exprès dans la police",
+        "C": "Oui, à moins qu'il ne prouve que cette disparition provient d'un vol",
+        "D": "Oui, uniquement si l'assuré le prouve"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 48 fait peser sur l'assureur la garantie de la perte ou de la disparition des objets assurés survenue pendant l'incendie, à moins qu'il ne prouve lui-même que cette disparition provient d'un vol."
+    },
+    {
+      "id": 54,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 49",
+      "titre_article": "Vice propre de la chose",
+      "question": "Selon l'article 49, l'assureur incendie garantit-il les dommages d'incendie qui sont la suite du vice propre de la chose assurée ?",
+      "options": {
+        "A": "Oui, à moins qu'il ne soit fondé à demander la nullité du contrat en application de l'article 18, premier alinéa",
+        "B": "Non, sauf accord préalable de l'assuré",
+        "C": "Oui, mais uniquement pour les biens meubles",
+        "D": "Non, jamais"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 49 précise que si l'assureur ne répond pas des pertes provenant du vice propre (art. 37), il garantit néanmoins les dommages d'incendie qui en résultent, sauf s'il peut invoquer la nullité du contrat sur le fondement de l'article 18, premier alinéa."
+    },
+    {
+      "id": 55,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 50",
+      "titre_article": "Incendies résultant de cataclysmes",
+      "question": "Selon l'article 50, l'assurance incendie couvre-t-elle par défaut les incendies causés par une éruption volcanique ou un tremblement de terre ?",
+      "options": {
+        "A": "Oui, mais avec une franchise obligatoire",
+        "B": "Non, sauf convention contraire",
+        "C": "Non, cette exclusion ne peut jamais être levée par convention",
+        "D": "Oui, automatiquement"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 50 exclut par défaut de la garantie incendie les incendies directement occasionnés par les éruptions de volcan, les tremblements de terre et autres cataclysmes, sauf convention contraire des parties."
+    },
+    {
+      "id": 56,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 51",
+      "titre_article": "Mise en œuvre de la garantie",
+      "question": "Dans les assurances de responsabilité, quand l'assureur est-il tenu d'intervenir, selon l'article 51 ?",
+      "options": {
+        "A": "Uniquement sur décision du tribunal",
+        "B": "Seulement si une réclamation amiable ou judiciaire est faite à l'assuré par le tiers lésé",
+        "C": "Uniquement si l'assuré le demande expressément",
+        "D": "Dès la survenance du fait dommageable, sans autre condition"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 51 pose le principe caractéristique de l'assurance de responsabilité : l'assureur n'est tenu que si, à la suite du fait dommageable prévu au contrat, une réclamation amiable ou judiciaire est faite à l'assuré par le tiers lésé."
+    },
+    {
+      "id": 57,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 52",
+      "titre_article": "Clauses des polices",
+      "question": "Selon l'article 52, une déchéance motivée par un manquement de l'assuré commis après le sinistre peut-elle être opposée aux tiers lésés ou à leurs ayants droit ?",
+      "options": {
+        "A": "Oui, systématiquement",
+        "B": "Oui, mais seulement si le manquement est intentionnel",
+        "C": "Cela dépend de la nature du risque assuré",
+        "D": "Non, aucune déchéance de ce type ne peut leur être opposée"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 52 protège les tiers lésés en interdisant qu'une déchéance pour manquement de l'assuré à ses obligations, commise postérieurement au sinistre, leur soit opposable ; il interdit également les clauses empêchant l'assuré d'appeler son assureur en garantie."
+    },
+    {
+      "id": 58,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 53",
+      "titre_article": "Reconnaissance de responsabilité et transaction",
+      "question": "Selon l'article 53, l'aveu de la matérialité d'un fait par l'assuré peut-il être assimilé à une reconnaissance de responsabilité ?",
+      "options": {
+        "A": "Non, l'aveu de la matérialité d'un fait ne peut être assimilé à la reconnaissance d'une responsabilité",
+        "B": "Oui, automatiquement",
+        "C": "Cela dépend du montant du sinistre",
+        "D": "Oui, sauf accord contraire de l'assureur"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 53 permet à l'assureur de stipuler l'inopposabilité des reconnaissances de responsabilité ou transactions faites hors de lui, tout en précisant que le simple aveu de la matérialité d'un fait par l'assuré n'équivaut pas à une reconnaissance de responsabilité."
+    },
+    {
+      "id": 59,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 54",
+      "titre_article": "Action directe - Dépens",
+      "question": "Selon l'article 54, à qui incombent les dépens résultant d'une poursuite en responsabilité dirigée contre l'assuré, sauf convention contraire ?",
+      "options": {
+        "A": "A l'assureur",
+        "B": "Au tiers lésé",
+        "C": "Ils sont partagés à parts égales entre assuré et assureur",
+        "D": "A l'assuré seul"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 54 met à la charge de l'assureur, sauf convention contraire, les dépens résultant de toute poursuite en responsabilité dirigée contre l'assuré, en complément du principe d'action directe protégeant le tiers lésé."
+    },
+    {
+      "id": 60,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 55",
+      "titre_article": "Risques agricoles, définition",
+      "question": "Parmi les catégories suivantes, laquelle est explicitement visée comme présentant le caractère de « risques agricoles » selon l'article 55 ?",
+      "options": {
+        "A": "Les propriétaires d'immeubles urbains",
+        "B": "Les fonctionnaires de l'Etat en zone rurale",
+        "C": "Les membres du personnel employés par les exploitants agricoles ainsi que leurs biens agricoles",
+        "D": "Les salariés du secteur bancaire uniquement"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 55 définit les risques agricoles comme incluant les personnes exerçant une profession agricole ou connexe et leurs biens, les membres du personnel qu'elles emploient ainsi que leurs biens agricoles, et les membres de leur famille vivant sur l'exploitation."
+    },
+    {
+      "id": 61,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 56",
+      "titre_article": "Capital assuré",
+      "question": "En assurance vie, lorsque le capital est exprimé en unités de compte constituées de titres non négociables, comment le règlement doit-il être effectué selon l'article 56 ?",
+      "options": {
+        "A": "Moitié en titres, moitié en espèces",
+        "B": "Uniquement par remise des titres",
+        "C": "Uniquement en espèces",
+        "D": "Au choix exclusif du contractant entre titres et espèces"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 56 offre en principe le choix entre règlement en espèces et remise de titres, mais précise que lorsque les unités de compte sont constituées de titres ou parts non négociables, le règlement ne peut être effectué qu'en espèces."
+    },
+    {
+      "id": 62,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 57",
+      "titre_article": "Absence de subrogation",
+      "question": "Selon l'article 57, l'assureur de personnes peut-il, en principe, être subrogé dans les droits du contractant contre les tiers responsables après paiement de la somme assurée ?",
+      "options": {
+        "A": "Oui, mais uniquement en assurance décès",
+        "B": "Non, sauf exception prévue par le contrat pour une avance sur indemnité liée à l'accident",
+        "C": "Non, cette possibilité n'existe dans aucun cas",
+        "D": "Oui, systématiquement comme en assurance de dommages"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 57 pose le principe de l'absence de subrogation en assurance de personnes : l'assureur ne peut être subrogé aux droits du contractant contre des tiers après paiement, sauf recours subrogatoire limité, prévu par le contrat, en cas d'avance sur indemnité versée à la victime."
+    },
+    {
+      "id": 63,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 58",
+      "titre_article": "Assurance sur la vie",
+      "question": "Selon l'article 58, la vie d'une personne peut-elle être assurée par un tiers ?",
+      "options": {
+        "A": "Oui, mais uniquement par un membre de la famille",
+        "B": "Non, cette pratique est interdite par le Code CIMA",
+        "C": "Non, seule la personne elle-même peut s'assurer",
+        "D": "Oui, elle peut être assurée par elle-même ou par un tiers"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 58 dispose que la vie d'une personne peut être assurée par elle-même ou par un tiers, et que plusieurs personnes peuvent contracter une assurance réciproque sur la tête de chacune d'elles par un seul et même acte."
+    },
+    {
+      "id": 64,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 59",
+      "titre_article": "Consentement de l'assuré",
+      "question": "Selon l'article 59, l'assurance en cas de décès contractée par un tiers sur la tête de l'assuré est-elle valable sans le consentement écrit de ce dernier ?",
+      "options": {
+        "A": "Non, sauf accord verbal suffisant",
+        "B": "Oui, elle reste valable",
+        "C": "Oui, à condition que la prime soit modique",
+        "D": "Non, elle est nulle si l'assuré n'a pas donné son consentement par écrit avec indication du capital ou de la rente garantis"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 59 exige, à peine de nullité, le consentement écrit de l'assuré avec indication du capital ou de la rente garantis pour toute assurance décès souscrite par un tiers sur sa tête, ainsi que pour toute cession, gage ou transfert du bénéfice du contrat."
+    },
+    {
+      "id": 65,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 60",
+      "titre_article": "Assurance sur la tête d'un incapable",
+      "question": "Selon l'article 60, une assurance en cas de décès peut-elle être valablement contractée sur la tête d'un mineur âgé de moins de douze ans ?",
+      "options": {
+        "A": "Oui, avec l'accord des parents uniquement",
+        "B": "Oui, mais seulement pour un capital inférieur à 100 000 FCFA",
+        "C": "Non, une telle assurance est interdite et nulle",
+        "D": "Oui, sans restriction"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 60 interdit et frappe de nullité toute assurance décès contractée sur la tête d'un mineur de moins de douze ans, d'un majeur en tutelle ou d'une personne hospitalisée en établissement psychiatrique, avec restitution des primes et amende pour les contrevenants."
+    },
+    {
+      "id": 66,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 61",
+      "titre_article": "Assurance sur la tête d'un mineur de plus de 12 ans",
+      "question": "Pour assurer en cas de décès un mineur de douze ans révolus, quelles conditions cumulatives sont exigées par l'article 61 ?",
+      "options": {
+        "A": "Uniquement l'autorisation du tuteur",
+        "B": "L'autorisation du titulaire de l'autorité parentale (ou tuteur/curateur) ET le consentement personnel du mineur",
+        "C": "Uniquement le consentement du mineur",
+        "D": "Aucune condition particulière n'est requise"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 61 exige cumulativement l'autorisation de celui des parents investi de l'autorité parentale (ou du tuteur/curateur) et le consentement personnel du mineur parvenu à l'âge de douze ans, à défaut de quoi la nullité peut être prononcée à la demande de tout intéressé."
+    },
+    {
+      "id": 67,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 62",
+      "titre_article": "Mentions de la police",
+      "question": "Outre les mentions de l'article 8, quelles informations spécifiques la police d'assurance sur la vie doit-elle indiquer selon l'article 62 ?",
+      "options": {
+        "A": "Le taux de change applicable",
+        "B": "Uniquement l'adresse de l'assureur",
+        "C": "Les nom, prénoms et date de naissance de la ou des personnes assurées, ainsi que l'événement ou le terme d'exigibilité du capital ou de la rente",
+        "D": "Uniquement le montant de la prime"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 62 complète les mentions générales de l'article 8 en exigeant que la police vie indique les nom, prénoms et date de naissance de la ou des personnes assurées, ainsi que l'événement ou le terme duquel dépend l'exigibilité du capital ou de la rente garantis."
+    },
+    {
+      "id": 68,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 63",
+      "titre_article": "Durée",
+      "question": "Selon l'article 63, comment est fixée la durée d'un contrat de capitalisation ?",
+      "options": {
+        "A": "Elle est fixée à 20 ans minimum",
+        "B": "Elle est fixée par la loi à 10 ans",
+        "C": "Elle est fixée par convention entre les parties",
+        "D": "Elle est illimitée par principe"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 63, très bref, se limite à préciser que la durée d'un contrat de capitalisation est fixée par convention, laissant les parties libres de la déterminer contractuellement."
+    },
+    {
+      "id": 69,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 64",
+      "titre_article": "Mentions du titre de capitalisation ou du contrat d'assurance vie",
+      "question": "Selon l'article 64, le contrat ou titre de capitalisation doit indiquer la valeur de rachat garantie d'année en année pendant au moins combien d'années ?",
+      "options": {
+        "A": "Huit (8) ans",
+        "B": "Cinq (5) ans",
+        "C": "Aucune durée minimale n'est fixée",
+        "D": "Dix (10) ans"
+      },
+      "reponse_correcte": "A",
+      "justification": "Parmi la longue liste de mentions obligatoires du contrat ou titre de capitalisation, l'article 64 impose l'indication de la valeur de rachat garantie du contrat d'année en année pendant au moins huit ans."
+    },
+    {
+      "id": 70,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 64-1",
+      "titre_article": "Communication des frais prélevés sur les contrats en cas de vie ou de capitalisation",
+      "question": "Selon l'article 64-1, les contrats d'assurance en cas de vie ou de capitalisation doivent-ils indiquer les frais prélevés par l'entreprise ?",
+      "options": {
+        "A": "Oui, ils doivent indiquer ces frais, libellés en monnaie du contrat ou calculés en pourcentage",
+        "B": "Non, cette information est facultative",
+        "C": "Oui, mais uniquement pour les contrats collectifs",
+        "D": "Non, seule l'autorité de contrôle en est informée"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 64-1 impose que les contrats vie et de capitalisation indiquent les frais prélevés par l'entreprise, exprimés dans la monnaie du contrat ou en pourcentage des primes, des provisions mathématiques, du rachat ou du capital/rente garantis."
+    },
+    {
+      "id": 71,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 65",
+      "titre_article": "Renonciation, Indication des valeurs de rachat",
+      "question": "De combien de jours dispose une personne physique pour renoncer à une proposition ou police d'assurance sur la vie, à compter du premier versement, selon l'article 65 ?",
+      "options": {
+        "A": "Quatre-vingt-dix (90) jours",
+        "B": "Soixante (60) jours",
+        "C": "Trente (30) jours",
+        "D": "Quinze (15) jours"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 65 accorde à toute personne physique la faculté de renoncer à une proposition ou police d'assurance vie ou à un contrat de capitalisation dans un délai de trente jours à compter du premier versement, avec restitution de la prime déduction faite du coût de police."
+    },
+    {
+      "id": 72,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 65-1",
+      "titre_article": "Encadré du contrat vie",
+      "question": "Selon l'article 65-1, où l'encadré synthétique d'information doit-il être placé dans le contrat d'assurance vie ?",
+      "options": {
+        "A": "Uniquement dans un document séparé remis sur demande",
+        "B": "A la fin du contrat, en annexe",
+        "C": "En tête de la proposition d'assurance ou du projet de contrat, sans dépasser une page",
+        "D": "Il n'y a pas d'emplacement imposé"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 65-1 impose que l'encadré synthétique visé à l'article 65 soit placé en tête de la proposition d'assurance ou du projet de contrat, sa taille ne dépassant pas une page, et qu'il présente de façon limitative les informations essentielles listées par l'article."
+    },
+    {
+      "id": 73,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 66",
+      "titre_article": "Suicide",
+      "question": "Selon l'article 66, l'assurance en cas de décès produit-elle effet si l'assuré se donne volontairement et consciemment la mort au cours de la troisième année du contrat ?",
+      "options": {
+        "A": "Oui, car la nullité ne s'applique qu'au cours des deux premières années du contrat",
+        "B": "Non, elle reste nulle pendant toute la durée du contrat",
+        "C": "Oui, mais seulement à hauteur de 50% du capital",
+        "D": "Non, sauf accord exprès de l'assureur"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 66 prévoit que l'assurance décès est de nul effet uniquement si le suicide volontaire et conscient intervient au cours des deux premières années du contrat ; au-delà de cette période, la garantie décès joue normalement."
+    },
+    {
+      "id": 74,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 67",
+      "titre_article": "Remboursement de la provision mathématique",
+      "question": "Dans les cas de réticence, de suicide durant le délai de l'article 66, ou d'exclusion contractuelle de la cause du décès, que verse l'assureur au contractant ou au bénéficiaire selon l'article 67 ?",
+      "options": {
+        "A": "L'intégralité du capital garanti",
+        "B": "Rien du tout",
+        "C": "Une somme égale à la provision mathématique du contrat",
+        "D": "Le double des primes versées"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 67 prévoit que, dans ces hypothèses où le capital garanti n'est pas dû, l'assureur verse néanmoins au contractant ou, en cas de décès, au bénéficiaire, une somme égale à la provision mathématique du contrat."
+    },
+    {
+      "id": 75,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 68",
+      "titre_article": "Assurance au profit d'un bénéficiaire déterminé",
+      "question": "En l'absence de désignation d'un bénéficiaire ou à défaut d'acceptation, quel droit le contractant conserve-t-il selon l'article 68 ?",
+      "options": {
+        "A": "Le droit de substituer un bénéficiaire à un autre",
+        "B": "Le droit de résilier automatiquement le contrat",
+        "C": "Aucun droit particulier",
+        "D": "Le droit d'exiger un remboursement immédiat"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 68 précise qu'en l'absence de désignation d'un bénéficiaire dans la police, ou à défaut d'acceptation par celui-ci, le contractant conserve le droit de substituer un bénéficiaire à un autre, par avenant ou par voie testamentaire."
+    },
+    {
+      "id": 76,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 69",
+      "titre_article": "Révocation et acceptation du bénéficiaire",
+      "question": "Avant l'acceptation par le bénéficiaire, à qui appartient exclusivement le droit de révoquer la stipulation, selon l'article 69 ?",
+      "options": {
+        "A": "Au stipulant lui-même, de son vivant",
+        "B": "A l'assureur",
+        "C": "Aux héritiers du stipulant",
+        "D": "Aux créanciers du stipulant"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 69 dispose que tant que l'acceptation n'a pas eu lieu, le droit de révoquer la désignation du bénéficiaire n'appartient qu'au stipulant lui-même, de son vivant, et ne peut être exercé ni par ses créanciers ni par ses représentants légaux."
+    },
+    {
+      "id": 77,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 70",
+      "titre_article": "Assurance sans désignation de bénéficiaire",
+      "question": "Lorsque l'assurance en cas de décès a été conclue sans désignation de bénéficiaire, à qui revient le capital ou la rente garantis selon l'article 70 ?",
+      "options": {
+        "A": "A l'assureur, qui le conserve",
+        "B": "Au patrimoine ou à la succession du contractant",
+        "C": "A la caisse de dépôt et consignation automatiquement",
+        "D": "A l'Etat membre concerné"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 70 dispose que lorsque l'assurance décès a été conclue sans désignation de bénéficiaire, le capital ou la rente garantis font partie du patrimoine ou de la succession du contractant."
+    },
+    {
+      "id": 78,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 71",
+      "titre_article": "Droit propre du bénéficiaire",
+      "question": "Selon l'article 71, le capital ou la rente stipulés payables à un bénéficiaire déterminé font-ils partie de la succession de l'assuré ?",
+      "options": {
+        "A": "Oui, sauf clause contraire expresse",
+        "B": "Non, ils ne font pas partie de la succession de l'assuré",
+        "C": "Cela dépend du montant du capital",
+        "D": "Oui, systématiquement"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 71 consacre le droit propre du bénéficiaire déterminé : le capital ou la rente ne font pas partie de la succession de l'assuré, le bénéficiaire étant réputé y avoir seul droit dès le jour du contrat, même si son acceptation est postérieure au décès."
+    },
+    {
+      "id": 79,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 72",
+      "titre_article": "Paiement des primes par un tiers",
+      "question": "Selon l'article 72, qui peut se substituer au contractant pour payer les primes d'un contrat d'assurance vie ?",
+      "options": {
+        "A": "Tout intéressé",
+        "B": "Uniquement un membre de la famille du contractant",
+        "C": "Seul le bénéficiaire désigné",
+        "D": "Personne, seul le contractant peut payer"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 72, disposition très concise, prévoit que tout intéressé peut se substituer au contractant pour payer les primes du contrat."
+    },
+    {
+      "id": 80,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 73",
+      "titre_article": "Action en paiement des primes afférentes aux contrats d'assurance vie ou de capitalisation",
+      "question": "L'assureur a-t-il une action en justice pour exiger le paiement des primes afférentes à un contrat d'assurance vie ou de capitalisation, selon l'article 73 ?",
+      "options": {
+        "A": "Oui, il peut poursuivre l'assuré en justice pour non-paiement",
+        "B": "Non, l'assureur n'a pas d'action pour exiger le paiement de ces primes",
+        "C": "Oui, mais uniquement après mise en demeure judiciaire",
+        "D": "Oui, dans la limite de trois primes impayées"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 73 pose le principe selon lequel l'assureur n'a pas d'action pour exiger le paiement des primes d'assurance vie ou de capitalisation ; à défaut de paiement, la seule sanction, après lettre recommandée et délai de 40 jours, est la résiliation ou la réduction du contrat."
+    },
+    {
+      "id": 81,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 74",
+      "titre_article": "Valeurs de réduction et de rachat - Avances et prestations",
+      "question": "Selon l'article 74, à partir de quel pourcentage de primes versées l'assureur ne peut-il refuser la réduction ou le rachat pour les assurances vie ou de capitalisation ?",
+      "options": {
+        "A": "25%",
+        "B": "10%",
+        "C": "15%",
+        "D": "50%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 74 précise que, pour les assurances vie et de capitalisation, l'assureur ne peut refuser la réduction ou le rachat dès lors que 15% des primes ou cotisations prévues au contrat ont été versés, le droit à rachat ou réduction étant en tout état de cause acquis après paiement d'au moins deux primes annuelles."
+    },
+    {
+      "id": 82,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 74-1",
+      "titre_article": "Avance sur police, durée, mentions",
+      "question": "Selon l'article 74-1, quelle est la durée maximale de remboursement d'une avance sur police ?",
+      "options": {
+        "A": "Il n'existe aucune limite de durée",
+        "B": "Six (6) mois",
+        "C": "Vingt-quatre (24) mois",
+        "D": "Douze (12) mois (la durée doit être inférieure à cette limite)"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 74-1 impose que la durée de remboursement de l'avance sur police soit inférieure à douze mois, et que le taux effectif global de l'avance ne dépasse pas le plafond de l'article 74, sans pouvoir excéder 7%."
+    },
+    {
+      "id": 83,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 75",
+      "titre_article": "Information de l'assuré",
+      "question": "Selon l'article 75, avant quelle date l'assureur doit-il communiquer chaque année au contractant l'avis de situation de son contrat ?",
+      "options": {
+        "A": "Le 31 mars",
+        "B": "Le 31 décembre",
+        "C": "Le 30 septembre",
+        "D": "Le 30 juin"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 75 impose à l'assureur de communiquer au contractant, au plus tard le 30 juin de chaque année, un avis de situation du contrat reprenant notamment les valeurs de rachat, de réduction, les capitaux garantis et les taux applicables, arrêtés au 31 décembre précédent."
+    },
+    {
+      "id": 84,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 76",
+      "titre_article": "Indemnité de rachat",
+      "question": "Selon l'article 76, à combien est plafonnée l'indemnité de rachat par rapport à la provision mathématique du contrat ?",
+      "options": {
+        "A": "15%",
+        "B": "5%",
+        "C": "10%",
+        "D": "2%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 76 plafonne à 5% de la provision mathématique l'indemnité pouvant être déduite de la valeur de rachat ; cette indemnité doit être nulle après une période de dix ans à compter de la date d'effet du contrat."
+    },
+    {
+      "id": 85,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 77",
+      "titre_article": "Assurances dépourvues de réduction ou de rachat",
+      "question": "Selon l'article 77, les assurances temporaires en cas de décès peuvent-elles comporter une valeur de réduction ou de rachat ?",
+      "options": {
+        "A": "Non, elles ne peuvent comporter ni réduction ni rachat",
+        "B": "Oui, systématiquement",
+        "C": "Oui, uniquement un rachat",
+        "D": "Oui, uniquement une réduction"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 77 exclut toute valeur de réduction ou de rachat pour les assurances temporaires en cas de décès et pour les rentes viagères immédiates ou en cours de service, en raison de leur nature purement de prévoyance sans épargne."
+    },
+    {
+      "id": 86,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 78",
+      "titre_article": "Meurtre de l'assuré par le bénéficiaire",
+      "question": "Selon l'article 78, que devient le contrat d'assurance à l'égard du bénéficiaire qui a été condamné pour avoir donné volontairement la mort à l'assuré ?",
+      "options": {
+        "A": "Il continue à produire ses effets normalement",
+        "B": "Il est transféré automatiquement à un autre bénéficiaire désigné par l'assureur",
+        "C": "Il cesse d'avoir effet à l'égard de ce bénéficiaire",
+        "D": "Il est simplement suspendu pendant deux ans"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 78 prévoit que le contrat cesse d'avoir effet à l'égard du bénéficiaire condamné pour avoir donné volontairement la mort à l'assuré ; la provision mathématique est alors versée au contractant ou à ses ayants cause, sauf s'ils sont eux-mêmes condamnés comme auteurs ou complices."
+    },
+    {
+      "id": 87,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 79",
+      "titre_article": "Paiement de bonne foi au bénéficiaire apparent",
+      "question": "Selon l'article 79, le paiement fait de bonne foi à un bénéficiaire apparent est-il libératoire pour l'assureur qui ignorait une désignation ultérieure ?",
+      "options": {
+        "A": "Non, sauf accord exprès du bénéficiaire réel",
+        "B": "Oui, mais seulement à hauteur de 50% du capital",
+        "C": "Non, l'assureur reste tenu envers le véritable bénéficiaire",
+        "D": "Oui, ce paiement est libératoire pour l'assureur de bonne foi"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 79 protège l'assureur de bonne foi : lorsqu'il n'a pas eu connaissance d'une désignation, acceptation ou révocation ultérieure de bénéficiaire, le paiement fait à celui qui y aurait eu droit sans cette évolution est libératoire pour lui."
+    },
+    {
+      "id": 88,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 80",
+      "titre_article": "Erreur sur l'âge de l'assuré",
+      "question": "Selon l'article 80, l'erreur sur l'âge de l'assuré entraîne-t-elle toujours la nullité du contrat d'assurance vie ?",
+      "options": {
+        "A": "Oui, systématiquement",
+        "B": "Oui, mais uniquement si l'assuré a plus de 60 ans",
+        "C": "Non, seulement lorsque l'âge véritable se trouve en dehors des limites fixées par les tarifs de l'assureur",
+        "D": "Non, cette erreur n'a jamais de conséquence"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 80 limite la nullité pour erreur d'âge aux seuls cas où l'âge véritable se situe en dehors des limites d'assurabilité fixées par les tarifs de l'assureur ; dans les autres cas, le capital est simplement ajusté proportionnellement, ou la prime trop-perçue restituée."
+    },
+    {
+      "id": 89,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 81",
+      "titre_article": "Principe",
+      "question": "Selon l'article 81, quels contrats sont exclus de l'obligation de déterminer un montant minimal de participation aux bénéfices ?",
+      "options": {
+        "A": "Les contrats individuels uniquement",
+        "B": "Aucun contrat n'est exclu",
+        "C": "Les contrats collectifs en cas de décès et les contrats à capital variable",
+        "D": "Tous les contrats de capitalisation"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 81 impose aux entreprises d'assurance vie/capitalisation de faire participer les assurés aux bénéfices techniques et financiers, à l'exception des contrats collectifs en cas de décès pour la détermination globale du minimum, et des contrats à capital variable qui échappent totalement à cette section."
+    },
+    {
+      "id": 90,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 82",
+      "titre_article": "Compte de participation aux résultats",
+      "question": "Selon l'article 82, quel pourcentage minimal du compte financier prévu à l'article 84 doit être ajouté en recette du compte de participation aux résultats ?",
+      "options": {
+        "A": "85%",
+        "B": "70%",
+        "C": "50%",
+        "D": "100%"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 82 précise qu'il est ajouté en recette du compte de participation aux résultats au moins 85% du compte financier défini à l'article 84, en plus des autres éléments techniques (grandes branches, collectives, solde de réassurance cédée)."
+    },
+    {
+      "id": 91,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 83",
+      "titre_article": "Participation aux résultats et aux bénéfices",
+      "question": "Comment est calculé le montant minimal annuel de la participation aux bénéfices selon l'article 83 ?",
+      "options": {
+        "A": "Il est déterminé librement par l'assureur sans contrainte",
+        "B": "Il est fixé forfaitairement à 10% des primes encaissées",
+        "C": "Il est égal au solde créditeur du compte de participation aux résultats, diminué du montant des intérêts crédités aux provisions mathématiques",
+        "D": "Il correspond à l'intégralité du résultat net de l'entreprise"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 83 définit le montant minimal annuel de la participation aux résultats comme le solde créditeur du compte de participation aux résultats (art. 82), la participation aux bénéfices proprement dite étant ce montant diminué des intérêts déjà crédités aux provisions mathématiques."
+    },
+    {
+      "id": 92,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 84",
+      "titre_article": "Compte financier",
+      "question": "Selon l'article 84, quels éléments figurent en recettes du compte financier ?",
+      "options": {
+        "A": "Les sinistres payés dans l'exercice",
+        "B": "Uniquement les primes encaissées",
+        "C": "La quote-part des produits financiers de toute nature et des plus-values par estimation de valeurs",
+        "D": "Le montant des commissions versées aux intermédiaires"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 84 détaille la composition du compte financier utilisé pour le calcul de la participation aux bénéfices : il comprend en recettes la quote-part des produits financiers de toute nature et des plus-values par estimation de valeurs, et en dépenses les moins-values et certaines affectations aux fonds propres."
+    },
+    {
+      "id": 93,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 85",
+      "titre_article": "Solde de réassurance cédée",
+      "question": "Selon l'article 85, quel type de réassurance est pris en compte pour le calcul du « solde de réassurance cédée » ?",
+      "options": {
+        "A": "Toute forme de réassurance, sans distinction",
+        "B": "Uniquement la réassurance de risque, où l'engagement des cessionnaires porte sur la différence entre capitaux décès/invalidité et provisions mathématiques",
+        "C": "Uniquement la rétrocession",
+        "D": "Uniquement la réassurance proportionnelle"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 85 précise que seule la réassurance de risque est prise en compte dans le compte de participation aux résultats, celle-ci se définissant comme la réassurance portant exclusivement sur tout ou partie de la différence entre les capitaux en cas de décès ou d'invalidité et les provisions mathématiques."
+    },
+    {
+      "id": 94,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 86",
+      "titre_article": "Affectation de la participation aux bénéfices",
+      "question": "Selon l'article 86, dans quel délai maximum les sommes portées à la provision pour participation aux excédents doivent-elles être affectées à la provision mathématique ou versées aux assurés ?",
+      "options": {
+        "A": "Un (1) exercice",
+        "B": "Trois (3) exercices suivant celui au titre duquel elles ont été portées à la provision",
+        "C": "Dix (10) exercices",
+        "D": "Cinq (5) exercices"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 86 impose que les sommes portées à la provision pour participation aux excédents soient affectées à la provision mathématique ou versées aux assurés dans un délai maximum de trois exercices suivant celui au titre duquel elles y ont été portées."
+    },
+    {
+      "id": 95,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 87",
+      "titre_article": "Sommes pour les tirages",
+      "question": "Selon l'article 87, à quelle fréquence maximale les tirages au sort des contrats ou titres de capitalisation peuvent-ils avoir lieu ?",
+      "options": {
+        "A": "Une fois par an",
+        "B": "Une fois par trimestre",
+        "C": "Une fois par semaine",
+        "D": "Une fois par mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 87 organise les tirages au sort déterminant les contrats remboursables par anticipation : ils doivent se dérouler publiquement en présence d'un huissier et ne peuvent avoir lieu plus d'une fois par mois."
+    },
+    {
+      "id": 96,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 88",
+      "titre_article": "Procès verbal",
+      "question": "Selon l'article 88, qui établit le procès-verbal du tirage comportant la liste des numéros de contrats remboursables ?",
+      "options": {
+        "A": "Le Ministre en charge des assurances",
+        "B": "L'huissier, en présence des personnes ayant assisté au tirage",
+        "C": "Le directeur général de l'entreprise d'assurance",
+        "D": "Le Secrétariat Général de la CIMA"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 88 prévoit qu'à l'issue de chaque tirage, un procès-verbal comportant la liste complète des numéros de contrats remboursables est établi par l'huissier, en présence des personnes ayant assisté au tirage."
+    },
+    {
+      "id": 97,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 89",
+      "titre_article": "Information du bénéficiaire",
+      "question": "Selon l'article 89, avant toute démarche de ses représentants, que doit faire l'entreprise lorsqu'un titre sort à un tirage ?",
+      "options": {
+        "A": "Convoquer le bénéficiaire à son siège social",
+        "B": "Adresser par la poste au bénéficiaire une lettre l'informant que son contrat a pris fin et sera payé sans retenue",
+        "C": "Verser directement les fonds sans en informer le bénéficiaire",
+        "D": "Publier immédiatement le nom du bénéficiaire dans la presse"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 89 impose à l'entreprise, avant toute démarche de ses représentants, d'adresser par la poste au bénéficiaire une lettre l'informant que son contrat a pris fin et que la somme fixée par les conditions générales lui sera payée sans aucune retenue."
+    },
+    {
+      "id": 98,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 90",
+      "titre_article": "Publication, Information du public",
+      "question": "Selon l'article 90, dans quel délai après chaque tirage les entreprises doivent-elles publier la liste des titres sortis ?",
+      "options": {
+        "A": "Deux (2) jours",
+        "B": "Un (1) mois",
+        "C": "Trois (3) mois",
+        "D": "Huit (8) jours"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 90 impose aux entreprises de publier, dans un délai de huit jours après chaque tirage, la liste des titres sortis prévue à l'article 88, et d'en adresser un exemplaire au Ministre en charge des assurances."
+    },
+    {
+      "id": 99,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 91",
+      "titre_article": "Déclaration à l'assureur",
+      "question": "Selon l'article 91, dans quel délai maximum l'entreprise d'assurance destinataire doit-elle accuser réception de la déclaration de perte, destruction ou vol d'un contrat ?",
+      "options": {
+        "A": "Huit (8) jours au plus tard à compter de la remise",
+        "B": "Trente (30) jours",
+        "C": "Deux (2) jours",
+        "D": "Aucun délai n'est fixé"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 91 impose à l'entreprise destinataire d'une déclaration de perte, destruction ou vol d'un contrat à ordre ou au porteur d'en accuser réception, dans la même forme, dans les huit jours au plus tard de la remise de la déclaration."
+    },
+    {
+      "id": 100,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 92",
+      "titre_article": "Présentation du contrat frappé d'opposition",
+      "question": "Selon l'article 92, que fait l'entreprise lorsqu'un contrat frappé d'opposition lui est présenté ?",
+      "options": {
+        "A": "Elle s'en saisit et en demeure séquestre jusqu'à décision de justice sur la propriété du titre ou levée de l'opposition",
+        "B": "Elle le transmet directement au Ministre en charge des assurances",
+        "C": "Elle le détruit systématiquement",
+        "D": "Elle le restitue immédiatement au porteur sans vérification"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 92 organise le séquestre du contrat frappé d'opposition : l'entreprise s'en saisit et le conserve jusqu'à ce qu'il soit statué par décision de justice sur la propriété du titre, ou que l'opposition soit levée."
+    },
+    {
+      "id": 101,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 93",
+      "titre_article": "Rachat de rente",
+      "question": "Selon l'article 93, jusqu'à quel montant de quittances d'arrérages une entreprise d'assurance vie peut-elle procéder au rachat d'une rente ?",
+      "options": {
+        "A": "10 000 francs CFA",
+        "B": "500 000 francs CFA",
+        "C": "25 000 francs CFA",
+        "D": "100 000 francs CFA"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 93 autorise les entreprises d'assurance vie à racheter les rentes lorsque les quittances d'arrérages correspondantes ne dépassent pas 25 000 francs CFA, le barème de rachat étant celui des provisions mathématiques."
+    },
+    {
+      "id": 102,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 94",
+      "titre_article": "Assurance sur la vie en temps de guerre",
+      "question": "Selon l'article 94, que doit contenir toute police d'assurance sur la vie concernant le cas de guerre étrangère ?",
+      "options": {
+        "A": "Aucune clause particulière n'est requise",
+        "B": "Une clause selon laquelle la garantie n'aura effet que dans les conditions déterminées par chaque Etat membre après la cessation des hostilités",
+        "C": "Une clause excluant définitivement toute garantie en cas de guerre",
+        "D": "Une clause doublant automatiquement le capital garanti"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 94 impose que toute police d'assurance vie contienne une clause précisant qu'en cas de guerre étrangère, la garantie n'aura effet que dans les conditions déterminées par chaque Etat membre après la cessation des hostilités."
+    },
+    {
+      "id": 103,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 95",
+      "titre_article": "Définition",
+      "question": "Selon l'article 95, qui peut souscrire un contrat d'assurance de groupe ?",
+      "options": {
+        "A": "Uniquement une personne physique sans lien avec les adhérents",
+        "B": "Une personne morale ou un chef d'entreprise, en vue de l'adhésion d'un ensemble de personnes répondant à des conditions définies au contrat",
+        "C": "Uniquement l'Etat membre",
+        "D": "Uniquement une compagnie d'assurance elle-même"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 95 définit le contrat d'assurance de groupe comme celui souscrit par une personne morale ou un chef d'entreprise en vue de l'adhésion d'un ensemble de personnes ayant un lien de même nature avec le souscripteur, pour la couverture de risques liés à la vie humaine, à l'intégrité physique, à la maternité, à l'incapacité, l'invalidité ou au chômage."
+    },
+    {
+      "id": 104,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 96",
+      "titre_article": "Cotisation d'assurance - Transparence",
+      "question": "Selon l'article 96, comment les sommes dues par l'adhérent au titre de l'assurance de groupe doivent-elles être décomptées ?",
+      "options": {
+        "A": "Globalement avec toutes les autres sommes dues au souscripteur",
+        "B": "Uniquement à la demande expresse de l'adhérent",
+        "C": "Distinctement de celles qu'il peut devoir par ailleurs au titre d'un autre contrat",
+        "D": "Elles ne sont pas décomptées séparément"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 96 pose une exigence de transparence : les sommes dues par l'adhérent au souscripteur au titre de l'assurance doivent lui être décomptées distinctement de celles qu'il peut devoir, par ailleurs, au titre d'un autre contrat."
+    },
+    {
+      "id": 105,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 97",
+      "titre_article": "Exclusion d'un adhérent",
+      "question": "Selon l'article 97, au terme de quel délai l'exclusion d'un adhérent peut-elle intervenir après l'envoi de la lettre recommandée de mise en demeure ?",
+      "options": {
+        "A": "Soixante (60) jours",
+        "B": "Quarante (40) jours",
+        "C": "Quatre-vingt-dix (90) jours",
+        "D": "Dix (10) jours"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 97 encadre l'exclusion d'un adhérent pour cessation de paiement de la prime : elle ne peut intervenir qu'au terme d'un délai de quarante jours à compter de l'envoi de la lettre recommandée de mise en demeure par le souscripteur."
+    },
+    {
+      "id": 106,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 98",
+      "titre_article": "Information de l'adhérent",
+      "question": "Selon l'article 98, l'adhérent peut-il, en principe, dénoncer son adhésion en raison de modifications apportées à ses droits et obligations ?",
+      "options": {
+        "A": "Non, jamais",
+        "B": "Oui, mais uniquement dans les 48 heures suivant la notification",
+        "C": "Oui, sauf lorsque le lien qui l'unit au souscripteur rend l'adhésion obligatoire",
+        "D": "Non, sauf accord exprès de l'assureur"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 98 permet à l'adhérent de dénoncer son adhésion en raison des modifications que le souscripteur prévoit d'apporter à ses droits et obligations, sauf lorsque le lien qui l'unit au souscripteur rend l'adhésion au contrat obligatoire."
+    },
+    {
+      "id": 107,
+      "livre": "Livre I - Le Contrat",
+      "article": "Article 99",
+      "titre_article": "Dispositions transitoires",
+      "question": "Selon l'article 99, les dispositions des articles 1 à 98 du Livre I s'appliquent-elles immédiatement aux nouveaux contrats ?",
+      "options": {
+        "A": "Non, un délai de grâce d'un an est prévu",
+        "B": "Non, elles ne s'appliquent qu'aux contrats en cours",
+        "C": "Oui, mais seulement après homologation par chaque Etat membre",
+        "D": "Oui, elles s'appliquent sans délai aux nouveaux contrats"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 99, disposition transitoire clôturant le Livre I, prévoit que les dispositions des articles 1 à 98 s'appliquent sans délai aux nouveaux contrats conclus après leur entrée en vigueur."
+    }
+  ]
+}

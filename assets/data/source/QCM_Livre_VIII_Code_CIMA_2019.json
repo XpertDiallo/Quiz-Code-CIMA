@@ -1,0 +1,741 @@
+{
+  "livre": "Livre VIII - La Réassurance",
+  "nombre_qcm": 49,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 800",
+      "titre_article": "Définition",
+      "question": "Selon l'article 800, comment est définie une « entreprise captive de réassurance » ?",
+      "options": {
+        "A": "Une entreprise détenue par une entreprise financière ou non financière, fournissant des produits de réassurance couvrant exclusivement les risques de l'entreprise ou du groupe auquel elle appartient",
+        "B": "Une entreprise de réassurance appartenant exclusivement à l'Etat",
+        "C": "Une entreprise de réassurance sans aucun lien capitalistique avec d'autres sociétés",
+        "D": "Toute entreprise de réassurance cotée en bourse"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 800 définit l'entreprise captive de réassurance comme une entreprise détenue par une entreprise financière ou non financière (ou un groupe), ayant pour objet de fournir des produits de réassurance couvrant exclusivement les risques de l'entreprise ou du groupe auquel elle appartient."
+    },
+    {
+      "id": 2,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 801",
+      "titre_article": "Contrôle-Principe et étendue",
+      "question": "Selon l'article 801, les bureaux de souscription, de représentation ou de liaison exerçant sur le territoire d'un Etat membre sont-ils soumis au contrôle ?",
+      "options": {
+        "A": "Oui, ils sont explicitement soumis au contrôle",
+        "B": "Non, cette catégorie n'existe pas dans le Code",
+        "C": "Oui, mais uniquement sur demande expresse",
+        "D": "Non, seules les entreprises ayant leur siège social dans un Etat membre le sont"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 801 soumet au contrôle les entreprises de réassurance ayant leur siège dans un Etat membre, ainsi que les succursales de réassurance et les bureaux de souscription, de représentation ou de liaison exerçant sur le territoire d'un Etat membre."
+    },
+    {
+      "id": 3,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 802",
+      "titre_article": "Forme de l'entreprise de réassurance",
+      "question": "Selon l'article 802, une entreprise de réassurance peut-elle se constituer sous forme de société anonyme unipersonnelle ?",
+      "options": {
+        "A": "Oui, uniquement pour les captives",
+        "B": "Non, seule la forme mutuelle est autorisée",
+        "C": "Non, cette forme est exclue",
+        "D": "Oui, sans restriction"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 802 impose que toute entreprise de réassurance (hors sociétés mutuelles et entreprises multilatérales/panafricaines) soit constituée sous forme de société anonyme, en excluant expressément la forme unipersonnelle."
+    },
+    {
+      "id": 4,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 803",
+      "titre_article": "Entreprises de réassurance habilitées à exercer dans les Etats membres de la CIMA",
+      "question": "Selon l'article 803, les entreprises de réassurance multilatérales et panafricaines doivent-elles bénéficier d'une notation par une agence internationale reconnue pour être habilitées à exercer ?",
+      "options": {
+        "A": "Oui, c'est une condition explicitement requise",
+        "B": "Non, cette condition ne s'applique pas à elles",
+        "C": "Non, seule l'ancienneté compte",
+        "D": "Oui, mais uniquement pour les opérations vie"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 803 énumère les catégories d'entreprises habilitées à exercer la réassurance dans l'espace CIMA, dont les entreprises multilatérales et panafricaines, qui doivent bénéficier d'une notation par une agence internationale reconnue."
+    },
+    {
+      "id": 5,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 804",
+      "titre_article": "Agrément",
+      "question": "Selon l'article 804, l'agrément obtenu par une entreprise de réassurance est-il valable dans tout l'espace de la Conférence Interafricaine des Marchés d'Assurances ?",
+      "options": {
+        "A": "Non, il n'est valable que dans l'Etat où il a été délivré",
+        "B": "Oui, mais uniquement pour les opérations vie",
+        "C": "Non, un agrément distinct est requis pour chaque Etat",
+        "D": "Oui, il est valable dans tout l'espace CIMA"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 804 précise que l'agrément délivré par la Commission Régionale de Contrôle des Assurances est valable dans tout l'espace de la Conférence Interafricaine des Marchés d'Assurances, l'agrément étant accordé pour la réassurance vie, non vie, ou les deux."
+    },
+    {
+      "id": 6,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 805",
+      "titre_article": "Critères d'octroi ou du refus de l'agrément",
+      "question": "Selon l'article 805, la répartition du capital et la qualité de l'actionnariat font-elles partie des critères examinés pour l'octroi de l'agrément ?",
+      "options": {
+        "A": "Non, seul le montant du capital compte",
+        "B": "Non, ce critère n'existe pas pour la réassurance",
+        "C": "Oui, elles doivent garantir une bonne et saine gestion",
+        "D": "Oui, mais uniquement pour les entreprises étrangères"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 805 énumère les critères d'octroi de l'agrément, dont la répartition du capital et la qualité de l'actionnariat qui doivent garantir une bonne et saine gestion, en plus des moyens techniques, financiers et humains."
+    },
+    {
+      "id": 7,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 806",
+      "titre_article": "Dossier de demande d'agrément",
+      "question": "Selon l'article 806, en combien d'exemplaires la demande d'agrément présentée par une entreprise d'un Etat membre doit-elle être produite ?",
+      "options": {
+        "A": "Dix (10) exemplaires",
+        "B": "Trois (3) exemplaires",
+        "C": "Cinq (5) exemplaires",
+        "D": "Deux (2) exemplaires"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 806 exige que la demande d'agrément d'une entreprise d'un Etat membre soit produite en cinq exemplaires, accompagnée d'un dossier détaillé (statuts, programme d'activités, gouvernance, commissaires aux comptes, etc.)."
+    },
+    {
+      "id": 8,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 806-1",
+      "titre_article": "Entreprise étrangère, succursale, bureau de souscription, de représentation ou de liaison",
+      "question": "Selon l'article 806-1, en combien d'exemplaires la demande d'agrément d'une entreprise dont le siège est hors de l'espace CIMA doit-elle être produite ?",
+      "options": {
+        "A": "Deux (2) exemplaires",
+        "B": "Cinq (5) exemplaires",
+        "C": "Un (1) seul exemplaire",
+        "D": "Dix (10) exemplaires"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 806-1 exige que la demande d'agrément d'une entreprise dont le siège social est situé hors de l'espace CIMA soit produite en double exemplaire, avec un dossier incluant notamment la proposition d'un mandataire général."
+    },
+    {
+      "id": 9,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 807",
+      "titre_article": "Dirigeants et administrateurs : qualification et expérience professionnelle",
+      "question": "Selon l'article 807, sur combien d'années précédant la demande d'agrément les dirigeants et administrateurs doivent-ils indiquer la nature de leurs activités professionnelles ?",
+      "options": {
+        "A": "Cinq (5) ans",
+        "B": "Dix (10) ans",
+        "C": "Vingt (20) ans",
+        "D": "Quinze (15) ans"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 807 impose aux dirigeants et administrateurs de produire un état descriptif de leurs activités professionnelles sur les dix années précédant la demande d'agrément, en précisant notamment les activités exercées dans le secteur financier réglementé."
+    },
+    {
+      "id": 10,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 808",
+      "titre_article": "Agrément des dirigeants et administrateurs - Incompatibilités",
+      "question": "Selon l'article 808, quelle est l'une des voies permettant à un postulant d'être éligible au poste de Directeur Général d'une entreprise de réassurance ?",
+      "options": {
+        "A": "Une simple expérience professionnelle sans diplôme requis",
+        "B": "Un diplôme d'études supérieures en assurance ou actuariat avec 5 ans d'expérience minimale en encadrement supérieur",
+        "C": "Être actionnaire majoritaire de l'entreprise",
+        "D": "Uniquement un diplôme de droit sans expérience"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 808 fixe plusieurs voies d'éligibilité au poste de Directeur Général d'une entreprise de réassurance, dont un diplôme d'études supérieures en assurance ou actuariat assorti d'au moins cinq ans d'expérience en encadrement supérieur, et énumère les incapacités liées aux condamnations pénales."
+    },
+    {
+      "id": 11,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 808-1",
+      "titre_article": "Changement de dirigeant et d'administrateur",
+      "question": "Selon l'article 808-1, dans quel délai une entreprise de réassurance doit-elle notifier à la Commission toute nomination ou renouvellement de mandat d'administrateur ?",
+      "options": {
+        "A": "Cinq (5) jours",
+        "B": "Un (1) mois",
+        "C": "Trois (3) mois",
+        "D": "Quinze (15) jours à compter de leur réalisation"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 808-1 impose la notification à la Commission, dans un délai de quinze jours à compter de leur réalisation, de toute nomination ou renouvellement de mandat d'administrateur, la Commission pouvant s'y opposer dans les trois mois."
+    },
+    {
+      "id": 12,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 808-2",
+      "titre_article": "Agrément de commissaires aux comptes",
+      "question": "Selon l'article 808-2, la nomination d'un commissaire aux comptes d'une entreprise de réassurance doit-elle recevoir l'approbation préalable de la Commission ?",
+      "options": {
+        "A": "Oui, nul ne peut exercer sans que sa désignation ait reçu l'approbation préalable de la Commission",
+        "B": "Oui, mais uniquement pour le premier mandat",
+        "C": "Non, seul le Ministre doit être informé",
+        "D": "Non, cette nomination est libre"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 808-2 impose que toute nomination ou renouvellement de commissaire aux comptes soit soumis à l'approbation préalable de la Commission, qui dispose d'un délai de trois mois pour se prononcer, le silence valant acceptation."
+    },
+    {
+      "id": 13,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 809",
+      "titre_article": "Refus d'agrément",
+      "question": "Selon l'article 809, toute décision de refus d'agrément doit-elle être motivée et notifiée à l'entreprise intéressée ?",
+      "options": {
+        "A": "Non, une décision non motivée suffit",
+        "B": "Oui, mais uniquement sur demande de l'entreprise",
+        "C": "Oui, ces deux exigences sont posées",
+        "D": "Non, seule une notification informelle suffit"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 809, très concis, dispose que toute décision de refus d'agrément est motivée et notifiée à l'entreprise intéressée."
+    },
+    {
+      "id": 14,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 810",
+      "titre_article": "Capital social - Garantie financière",
+      "question": "Selon l'article 810, quel est le capital social minimal exigé pour une entreprise de réassurance dont le siège social est dans un Etat membre ?",
+      "options": {
+        "A": "5 milliards de francs CFA",
+        "B": "10 milliards de francs CFA",
+        "C": "1 milliard de francs CFA",
+        "D": "20 milliards de francs CFA"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 810 fixe à dix milliards de francs CFA le capital social minimal des entreprises de réassurance ayant leur siège dans un Etat membre, avec une garantie financière minimale d'un milliard de francs CFA pour les succursales et bureaux d'entreprises étrangères."
+    },
+    {
+      "id": 15,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 811",
+      "titre_article": "Gouvernance des entreprises de réassurance",
+      "question": "Selon l'article 811, les entreprises de réassurance doivent-elles avoir des politiques et procédures couvrant la détection et la gestion des cumuls de risques ?",
+      "options": {
+        "A": "Non, cette exigence ne concerne que les assureurs directs",
+        "B": "Non, seule la rétrocession est réglementée",
+        "C": "Oui, mais uniquement pour les grandes entreprises",
+        "D": "Oui, c'est explicitement requis"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 811 impose aux entreprises de réassurance des politiques et procédures couvrant notamment la souscription, la détection et la gestion des cumuls de risques, la suffisance des provisions techniques (IBNR) et la politique de rétrocession."
+    },
+    {
+      "id": 16,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 811-1",
+      "titre_article": "Obligations du commissaire aux comptes",
+      "question": "Selon l'article 811-1, dans quel délai le commissaire aux comptes doit-il transmettre à la Commission le rapport destiné au Conseil d'administration statuant sur les comptes ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Trente (30) jours, et au plus tard le 1er juin",
+        "C": "Deux (2) mois",
+        "D": "Quinze (15) jours"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 811-1 impose au commissaire aux comptes de transmettre à la Commission, dans les trente jours suivant le Conseil d'administration statuant sur les comptes et au plus tard le 1er juin, le rapport destiné à ce Conseil."
+    },
+    {
+      "id": 17,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 812",
+      "titre_article": "Principe et conditions régissant l'exercice de l'activité de réassurance",
+      "question": "Selon l'article 812, un Etat membre peut-il appliquer un traitement plus favorable aux entreprises de réassurance ayant leur siège hors de l'espace CIMA qu'à celles ayant leur siège sur son territoire ?",
+      "options": {
+        "A": "Non, ce traitement plus favorable est interdit (sauf pour les entreprises multilatérales/panafricaines)",
+        "B": "Non, dans aucun cas, même pour les entreprises multilatérales",
+        "C": "Oui, avec l'accord de la Commission",
+        "D": "Oui, sans restriction"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 812 interdit à un Etat membre d'appliquer aux entreprises de réassurance hors espace CIMA un traitement plus favorable que celui réservé aux entreprises ayant leur siège sur son territoire, sauf pour les entreprises multilatérales et panafricaines."
+    },
+    {
+      "id": 18,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 813",
+      "titre_article": "Accords avec les pays tiers",
+      "question": "Selon l'article 813, les accords avec les pays tiers visent-ils notamment la reconnaissance mutuelle des règles et pratiques prudentielles de contrôle de la réassurance ?",
+      "options": {
+        "A": "Non, ces accords n'existent pas dans le Code",
+        "B": "Oui, mais uniquement pour les questions de change",
+        "C": "Oui, c'est l'un des objectifs explicites de ces accords",
+        "D": "Non, ils portent uniquement sur des questions fiscales"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 813 organise la négociation d'accords avec des pays tiers visant la reconnaissance mutuelle des règles et pratiques prudentielles de contrôle de la réassurance et l'échange d'informations entre superviseurs."
+    },
+    {
+      "id": 19,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 814",
+      "titre_article": "Engagements réglementés",
+      "question": "Selon l'article 814, parmi les éléments suivants, lequel fait partie des engagements réglementés des entreprises de réassurance ?",
+      "options": {
+        "A": "Le budget publicitaire de l'entreprise",
+        "B": "Le montant des dividendes versés aux actionnaires",
+        "C": "Les provisions techniques suffisantes pour le règlement intégral des engagements envers les entreprises réassurées",
+        "D": "Le salaire du Directeur Général"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 814 énumère les engagements réglementés des entreprises de réassurance : provisions techniques suffisantes, autres créances privilégiées, dépôts de garantie des entreprises réassurées, et provision de prévoyance en faveur du personnel."
+    },
+    {
+      "id": 20,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 814-1",
+      "titre_article": "Constitution des provisions techniques",
+      "question": "Selon l'article 814-1, la provision pour risques en cours correspond-elle à la fraction de primes correspondant à la durée restant à courir après la clôture de l'exercice ?",
+      "options": {
+        "A": "Oui, c'est sa définition",
+        "B": "Non, elle correspond aux sinistres déjà survenus",
+        "C": "Non, elle concerne uniquement les rentes",
+        "D": "Oui, mais uniquement pour la réassurance vie"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 814-1 définit la provision pour risques en cours comme la fraction de primes correspondant à la durée restant à courir pour un contrat après la clôture de l'exercice, parmi les neuf catégories de provisions techniques énumérées pour la réassurance."
+    },
+    {
+      "id": 21,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 815",
+      "titre_article": "Actifs représentatifs des engagements réglementés",
+      "question": "Selon l'article 815, les dépôts chez les cédantes sont-ils admis en couverture des engagements réglementés d'une entreprise de réassurance ?",
+      "options": {
+        "A": "Non, cette pratique est interdite",
+        "B": "Oui, ils sont explicitement admis",
+        "C": "Non, seuls les dépôts bancaires classiques sont admis",
+        "D": "Oui, mais uniquement dans la limite de 10%"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 815 admet les dépôts chez les cédantes en couverture des engagements réglementés, parmi les règles de diversification, sécurité, liquidité et rendement applicables aux actifs des entreprises de réassurance."
+    },
+    {
+      "id": 22,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 816",
+      "titre_article": "Marge de solvabilité - Principe et exigence minimale",
+      "question": "Selon l'article 816, le montant de l'exigence de marge de solvabilité des entreprises de réassurance est-il calculé selon les mêmes bases que pour les sociétés anonymes d'assurance ?",
+      "options": {
+        "A": "Oui, mais avec un taux double",
+        "B": "Non, aucune marge de solvabilité n'est exigée pour la réassurance",
+        "C": "Non, un calcul totalement différent s'applique",
+        "D": "Oui, selon les articles 337-2 et suivants du Code"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 816 impose à toute entreprise de réassurance de justifier d'une marge de solvabilité suffisante, calculée selon les mêmes bases que pour les sociétés anonymes d'assurance, fixées aux articles 337-2 et suivants."
+    },
+    {
+      "id": 23,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 817",
+      "titre_article": "Les éléments constitutifs de la marge de solvabilité",
+      "question": "Selon l'article 817, les éléments constitutifs de la marge de solvabilité des entreprises de réassurance sont-ils les mêmes que ceux prévus pour les sociétés anonymes d'assurance ?",
+      "options": {
+        "A": "Non, seul le capital social est pris en compte",
+        "B": "Oui, ce sont les mêmes éléments (art. 337-1)",
+        "C": "Non, une liste spécifique et distincte est prévue",
+        "D": "Oui, mais avec des plafonds différents"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 817, très concis, dispose que les éléments constitutifs de la marge de solvabilité des entreprises de réassurance sont les mêmes que ceux prévus à l'article 337-1 pour les sociétés anonymes d'assurance."
+    },
+    {
+      "id": 24,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 818",
+      "titre_article": "Plan de redressement",
+      "question": "Selon l'article 818, dans quel délai une entreprise de réassurance doit-elle soumettre un plan de redressement ou de financement à court terme à la Commission ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Deux (2) mois",
+        "C": "Trois (3) mois",
+        "D": "Six (6) mois"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 818 impose à l'entreprise de réassurance ne respectant pas les articles 815 et 816 de soumettre, dans un délai de deux mois, un plan de redressement ou de financement à court terme visant à restaurer, dans un délai de trois mois, une situation conforme."
+    },
+    {
+      "id": 25,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 819",
+      "titre_article": "Contribution des entreprises de réassurance",
+      "question": "Selon l'article 819, à qui les frais de contrôle des entreprises de réassurance sont-ils versés directement ?",
+      "options": {
+        "A": "Au Secrétariat Général de la CIMA",
+        "B": "Au Ministre en charge des assurances",
+        "C": "Au Trésor Public de chaque Etat membre",
+        "D": "À la Direction Nationale des Assurances"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 819 précise que les frais de contrôle des entreprises de réassurance, calculés sur l'assiette des primes acceptées en zone CIMA, sont versés directement au Secrétariat Général de la CIMA."
+    },
+    {
+      "id": 26,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 820",
+      "titre_article": "Liquidation, règles applicables",
+      "question": "Selon l'article 820, la liquidation des entreprises de réassurance est-elle régie par les mêmes règles que celles des entreprises d'assurance classiques (art. 325 à 325-13), sous certaines exclusions ?",
+      "options": {
+        "A": "Oui, sans aucune exclusion",
+        "B": "Non, un régime de liquidation totalement autonome est créé",
+        "C": "Oui, à l'exception des articles 325-10, 325-11 et 325-12",
+        "D": "Non, aucune règle de liquidation ne s'applique à la réassurance"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 820 renvoie aux dispositions des articles 325 à 325-13 du Code pour la liquidation des entreprises de réassurance, à l'exception des articles 325-10, 325-11 et 325-12 propres aux assurances de dommages et vie classiques."
+    },
+    {
+      "id": 27,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 821",
+      "titre_article": "Liquidation, clôture",
+      "question": "Selon l'article 821, quand le tribunal prononce-t-il la clôture de la liquidation d'une entreprise de réassurance ?",
+      "options": {
+        "A": "Uniquement sur demande du liquidateur",
+        "B": "Lorsque tous les créanciers ont été désintéressés, ou en cas d'insuffisance d'actif",
+        "C": "Automatiquement après cinq ans",
+        "D": "Dès la nomination du liquidateur"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 821 prévoit que le tribunal prononce la clôture de la liquidation, sur rapport du juge-contrôleur, lorsque tous les créanciers ont été désintéressés ou lorsque les opérations sont arrêtées pour insuffisance d'actif."
+    },
+    {
+      "id": 28,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 822",
+      "titre_article": "Sanctions",
+      "question": "Parmi les sanctions disciplinaires suivantes prévues à l'article 822, laquelle n'y figure PAS ?",
+      "options": {
+        "A": "L'avertissement",
+        "B": "La suspension ou démission d'office des dirigeants",
+        "C": "Le retrait d'agrément",
+        "D": "La confiscation des biens personnels des actionnaires"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 822 énumère limitativement les sanctions disciplinaires applicables aux entreprises de réassurance : avertissement, blâme, limitation ou interdiction des opérations, suspension ou démission d'office des dirigeants, et retrait d'agrément ; la confiscation des biens personnels des actionnaires n'y figure pas."
+    },
+    {
+      "id": 29,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 823",
+      "titre_article": "Sanctions administratives - Amendes",
+      "question": "Selon l'article 823, quel est le taux (en pourcentage de l'assiette des primes) de l'amende administrative applicable en cas de non-production des états de contrôle ?",
+      "options": {
+        "A": "Entre 5% et 10%",
+        "B": "Entre 0,01% et 0,5%",
+        "C": "Entre 10% et 20%",
+        "D": "Entre 0,1% et 2%"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 823 permet à la Commission d'infliger une amende de 0,1% à 2% de l'assiette des primes ou cotisations, en cas de non-production des états de contrôle ou d'inexécution des injonctions dans les délais requis."
+    },
+    {
+      "id": 30,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 824",
+      "titre_article": "Sanctions administratives - Astreintes",
+      "question": "Selon l'article 824, à combien s'élève l'astreinte journalière applicable au-delà des trente premiers jours de retard de paiement d'une amende ?",
+      "options": {
+        "A": "50 000 francs CFA",
+        "B": "100 000 francs CFA",
+        "C": "200 000 francs CFA",
+        "D": "150 000 francs CFA"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 824 fixe une astreinte progressive en cas de retard de paiement d'une amende : 50 000 francs CFA par jour durant les quinze premiers jours, 100 000 francs CFA durant les quinze jours suivants, puis 150 000 francs CFA au-delà."
+    },
+    {
+      "id": 31,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 825",
+      "titre_article": "Recouvrement",
+      "question": "Selon l'article 825, par qui les amendes et astreintes prévues pour les entreprises de réassurance sont-elles recouvrées ?",
+      "options": {
+        "A": "Par les Directions Nationales des Assurances",
+        "B": "Par le Secrétariat Général de la CIMA directement",
+        "C": "Par le Trésor Public",
+        "D": "Par la Commission Régionale de Contrôle des Assurances"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 825 confie le recouvrement des amendes et astreintes des entreprises de réassurance à la Commission Régionale de Contrôle des Assurances, ces sommes venant en augmentation des contributions aux frais de contrôle."
+    },
+    {
+      "id": 32,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 826",
+      "titre_article": "Infractions à l'article 808",
+      "question": "Selon l'article 826, quelle est la peine encourue en cas d'infraction aux dispositions de l'article 808 (conditions des dirigeants) ?",
+      "options": {
+        "A": "Un emprisonnement de six mois à deux ans et une amende de 300 000 à 3 000 000 de francs CFA, ou l'une de ces deux peines",
+        "B": "La confiscation du véhicule personnel du dirigeant",
+        "C": "Une amende unique de 10 000 francs CFA",
+        "D": "Un simple avertissement administratif"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 826 sanctionne les infractions aux dispositions de l'article 808 (conditions relatives aux dirigeants) d'un emprisonnement de six mois à deux ans et d'une amende de 300 000 à 3 000 000 de francs CFA, ou de l'une de ces deux peines seulement."
+    },
+    {
+      "id": 33,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 827",
+      "titre_article": "Sanctions",
+      "question": "Selon l'article 827, quelle peine encourent les dirigeants qui méconnaissent les obligations résultant notamment des articles 401, 404, 808-1 et 815 ?",
+      "options": {
+        "A": "Aucune sanction pénale, uniquement administrative",
+        "B": "Une amende forfaitaire unique de 1 000 000 FCFA",
+        "C": "Un emprisonnement de huit à quinze jours et une amende de 18 000 à 360 000 francs CFA, ou l'une de ces peines",
+        "D": "La révocation immédiate sans autre formalité"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 827 punit d'un emprisonnement de huit à quinze jours et d'une amende de 18 000 à 360 000 francs CFA (ou de l'une de ces peines) les dirigeants qui méconnaissent certaines obligations, avec une peine aggravée en cas de récidive."
+    },
+    {
+      "id": 34,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 828",
+      "titre_article": "Dirigeant d'entreprise, notion",
+      "question": "Selon l'article 828, un mandataire général d'une entreprise de réassurance étrangère est-il considéré comme un « dirigeant d'entreprise » pour l'application des pénalités ?",
+      "options": {
+        "A": "Oui, mais uniquement s'il est actionnaire",
+        "B": "Non, il en est exclu",
+        "C": "Oui, il est expressément inclus",
+        "D": "Non, seuls les administrateurs locaux sont concernés"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 828 définit largement la notion de dirigeant d'entreprise pour l'application des pénalités et y inclut expressément le mandataire général dans le cas d'une entreprise de réassurance étrangère."
+    },
+    {
+      "id": 35,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 829",
+      "titre_article": "Banqueroute",
+      "question": "Selon l'article 829, un dirigeant qui, après le retrait d'agrément, paie ou fait payer irrégulièrement un créancier, est-il passible des peines de la banqueroute simple ?",
+      "options": {
+        "A": "Oui, il est passible des peines de la banqueroute simple",
+        "B": "Non, cet acte n'est pas sanctionné",
+        "C": "Non, seule une amende civile est prévue",
+        "D": "Oui, mais uniquement des peines de la banqueroute frauduleuse"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 829 punit des peines de la banqueroute simple les dirigeants qui, notamment, paient ou font payer irrégulièrement un créancier après le retrait d'agrément, parmi d'autres actes de mauvaise foi limitativement énumérés."
+    },
+    {
+      "id": 36,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 830",
+      "titre_article": "Liquidateur, interdictions",
+      "question": "Selon l'article 830, un liquidateur peut-il acquérir personnellement, même indirectement, des biens de l'entreprise de réassurance en liquidation ?",
+      "options": {
+        "A": "Oui, avec l'autorisation du juge-contrôleur",
+        "B": "Non, sauf pour les biens de faible valeur",
+        "C": "Oui, sans restriction",
+        "D": "Non, cela lui est interdit, sous peine des sanctions de l'abus de confiance"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 830 interdit au liquidateur et à toute personne ayant participé à l'administration de la liquidation d'acquérir personnellement, directement ou indirectement, des biens de l'entreprise en liquidation, sous peine des sanctions de l'abus de confiance."
+    },
+    {
+      "id": 37,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 831",
+      "titre_article": "Condamnations, publications",
+      "question": "Selon l'article 831, le Trésor Public peut-il exercer son recours contre le débiteur avant la clôture de la liquidation ?",
+      "options": {
+        "A": "Non, ce recours est totalement exclu",
+        "B": "Oui, à tout moment",
+        "C": "Oui, mais uniquement pour les créances fiscales",
+        "D": "Non, il ne peut le faire qu'après la clôture de la liquidation"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 831 impose la publication des condamnations pour banqueroute ou malversation du liquidateur, et précise que le Trésor Public ne peut exercer son recours contre le débiteur qu'après la clôture de la liquidation."
+    },
+    {
+      "id": 38,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 832",
+      "titre_article": "Frais de poursuite, charge",
+      "question": "Selon l'article 832, si la poursuite intentée par un créancier aboutit à une relaxe, qui supporte les frais de la poursuite ?",
+      "options": {
+        "A": "Le Trésor Public",
+        "B": "Le liquidateur",
+        "C": "Le créancier poursuivant",
+        "D": "L'entreprise en liquidation"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 832 met les frais de poursuite à la charge du Trésor Public en cas de condamnation (sauf recours contre le débiteur), et à la charge du créancier poursuivant en cas de relaxe."
+    },
+    {
+      "id": 39,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 833",
+      "titre_article": "Sanctions en cas de liquidation des succursales des entreprises étrangères",
+      "question": "Selon l'article 833, les sanctions prévues aux articles 829 à 832 s'appliquent-elles à la liquidation des succursales d'entreprises de réassurance étrangères ?",
+      "options": {
+        "A": "Oui, elles sont applicables lors de la liquidation du bilan spécial de ces succursales",
+        "B": "Oui, mais uniquement pour les entreprises non-CIMA",
+        "C": "Non, elles ne concernent que les entreprises nationales",
+        "D": "Non, un régime totalement différent s'applique"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 833 étend l'application des sanctions de banqueroute et de liquidation des articles 829 à 832 à la liquidation de l'actif et du passif du bilan spécial des opérations d'une entreprise de réassurance étrangère."
+    },
+    {
+      "id": 40,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 834",
+      "titre_article": "Sanctions des règles relatives à la constitution, et aux souscriptions",
+      "question": "Selon l'article 834, quelle peine encourt une personne qui procède sciemment à des déclarations ou dissimulations frauduleuses dans des documents produits à la Commission ?",
+      "options": {
+        "A": "Une amende unique de 50 000 francs CFA",
+        "B": "La radiation définitive sans autre sanction",
+        "C": "Un simple blâme administratif",
+        "D": "Un emprisonnement de un à cinq ans et une amende de 360 000 à 7 200 000 francs CFA, ou l'une de ces peines"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 834 punit d'un emprisonnement de un à cinq ans et d'une amende de 360 000 à 7 200 000 francs CFA (ou de l'une de ces peines) les déclarations ou dissimulations frauduleuses dans les documents produits à la Commission."
+    },
+    {
+      "id": 41,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 835",
+      "titre_article": "Sanctions des règles de fonctionnement",
+      "question": "Selon l'article 835, un dirigeant qui publie sciemment un bilan inexact pour dissimuler la véritable situation de l'entreprise encourt-il une sanction pénale ?",
+      "options": {
+        "A": "Oui, mais uniquement une amende civile",
+        "B": "Non, seule une sanction administrative est prévue",
+        "C": "Oui, un emprisonnement de un à cinq ans et une amende",
+        "D": "Non, cet acte n'est pas sanctionné"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 835 punit d'un emprisonnement de un à cinq ans et d'une amende de 360 000 à 7 200 000 francs CFA les dirigeants qui publient sciemment un bilan inexact ou font un usage des biens ou pouvoirs de l'entreprise contraire à son intérêt."
+    },
+    {
+      "id": 42,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 836",
+      "titre_article": "Sanction des règles relatives à la liquidation",
+      "question": "Selon l'article 836, l'action visant à faire supporter les dettes de l'entreprise par les dirigeants en cas de faute de gestion se prescrit-elle par un délai déterminé ?",
+      "options": {
+        "A": "Oui, elle se prescrit par trois ans à compter du dépôt au greffe du huitième rapport trimestriel du liquidateur",
+        "B": "Oui, par un délai de dix ans",
+        "C": "Oui, par un délai d'un an",
+        "D": "Non, elle est imprescriptible"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 836 permet au tribunal de faire supporter les dettes de l'entreprise en cas d'insuffisance d'actif par les dirigeants fautifs, cette action se prescrivant par trois ans à compter du dépôt au greffe du huitième rapport trimestriel du liquidateur."
+    },
+    {
+      "id": 43,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 837",
+      "titre_article": "Sanction des règles relatives à la contribution et la non production de documents aux autorités de contrôle",
+      "question": "Selon l'article 837, quelle amende sanctionne une infraction aux dispositions de l'article 819 relatif à la contribution des entreprises de réassurance ?",
+      "options": {
+        "A": "500 000 à 1 000 000 de francs CFA",
+        "B": "1 000 000 à 5 000 000 de francs CFA",
+        "C": "180 000 à 360 000 francs CFA",
+        "D": "50 000 à 100 000 francs CFA"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 837 punit toute infraction aux dispositions de l'article 819 (contribution) d'une amende de 180 000 à 360 000 francs CFA, les mêmes sanctions s'appliquant en cas de non-production de documents aux autorités de contrôle."
+    },
+    {
+      "id": 44,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 838",
+      "titre_article": "Infractions aux règles relatives à la forme des entreprises, à la publicité, à l'agrément, et aux procédures de sauvegarde",
+      "question": "Selon l'article 838, quelle est la fourchette de la peine d'emprisonnement encourue pour une infraction aux règles relatives à la forme ou à l'agrément des entreprises de réassurance ?",
+      "options": {
+        "A": "Huit jours à un mois",
+        "B": "Un mois à cinq ans",
+        "C": "Un an à dix ans",
+        "D": "Six mois à deux ans"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 838 punit les infractions aux articles 802 et 804 (forme et agrément des entreprises) d'un emprisonnement de un mois à cinq ans et d'une amende de 360 000 à 3 600 000 francs CFA, ou de l'une de ces deux peines."
+    },
+    {
+      "id": 45,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 839",
+      "titre_article": "Délit d'entrave - sanctions",
+      "question": "Selon l'article 839, quelle peine sanctionne le fait de faire obstacle à l'exercice des missions de la Commission Régionale de Contrôle des Assurances ?",
+      "options": {
+        "A": "La révocation immédiate sans autre formalité",
+        "B": "Une amende unique et forfaitaire de 100 000 francs CFA",
+        "C": "Un emprisonnement de un à six mois et une amende de 360 000 à 1 000 000 de francs CFA, ou l'une de ces peines",
+        "D": "Aucune sanction pénale, seulement administrative"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 839 sanctionne le délit d'entrave aux missions de la Commission ou de ses commissaires contrôleurs d'un emprisonnement de un à six mois et d'une amende de 360 000 à 1 000 000 de francs CFA, ou de l'une de ces deux peines."
+    },
+    {
+      "id": 46,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 840",
+      "titre_article": "Publication des sanctions",
+      "question": "Selon l'article 840, les décisions prononçant des sanctions contre les entreprises de réassurance sont-elles publiées dans le Bulletin Officiel de la CIMA ?",
+      "options": {
+        "A": "Non, elles restent confidentielles",
+        "B": "Oui, elles y sont publiées",
+        "C": "Oui, mais uniquement sur demande de l'entreprise sanctionnée",
+        "D": "Non, seule une notification privée est faite"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 840 impose la publication des décisions de sanction dans le Bulletin Officiel de la CIMA, ces décisions formant titre exécutoire lorsqu'elles comportent une obligation pécuniaire, avec publication complémentaire possible dans un journal d'annonces légales."
+    },
+    {
+      "id": 47,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 841",
+      "titre_article": "Saisine du Parquet",
+      "question": "Selon l'article 841, la Commission Régionale de Contrôle des Assurances peut-elle informer directement le Procureur de la République d'un crime ou délit dont elle a connaissance ?",
+      "options": {
+        "A": "Oui, mais uniquement après autorisation du Conseil des Ministres",
+        "B": "Oui, elle peut l'en informer sans délai",
+        "C": "Non, seul le tribunal peut saisir le Parquet",
+        "D": "Non, elle doit passer par le Ministre en charge des assurances"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 841 permet à la Commission, lorsqu'elle acquiert la connaissance d'un crime ou d'un délit dans l'exercice de ses fonctions, d'en informer sans délai le Procureur de la République et de lui transmettre les renseignements, procès-verbaux et actes utiles."
+    },
+    {
+      "id": 48,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 842",
+      "titre_article": "Transmission et publication de la décision",
+      "question": "Selon l'article 842, à qui les jugements de condamnation rendus suite à la saisine de la Commission doivent-ils être adressés pour publication ?",
+      "options": {
+        "A": "Directement au Journal Officiel de chaque Etat",
+        "B": "Au Secrétariat Général de la CIMA",
+        "C": "A la Commission bancaire de l'Afrique Centrale",
+        "D": "Au Ministre en charge des assurances de chaque Etat"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 842 impose que tout jugement de condamnation rendu suite à une saisine de la Commission soit adressé au Secrétariat Général de la CIMA, qui en assure la publication."
+    },
+    {
+      "id": 49,
+      "livre": "Livre VIII - La Réassurance",
+      "article": "Article 843",
+      "titre_article": "Dispositions transitoires",
+      "question": "Selon l'article 843, quel délai était accordé aux entreprises de réassurance existantes pour se conformer à l'exigence de capital social minimal (article 810) ?",
+      "options": {
+        "A": "Trois (3) ans",
+        "B": "Dix (10) ans",
+        "C": "Deux (2) ans",
+        "D": "Cinq (5) ans"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 843 accordait aux entreprises de réassurance déjà en activité un délai de cinq ans pour se conformer à l'exigence de capital social de l'article 810, un délai de deux ans pour la forme (art. 802) et pour la garantie financière des succursales, et un délai d'un an pour fournir divers renseignements."
+    }
+  ]
+}

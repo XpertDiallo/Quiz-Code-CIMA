@@ -1,0 +1,1026 @@
+{
+  "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+  "nombre_qcm": 68,
+  "qcm": [
+    {
+      "id": 1,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 500",
+      "titre_article": "Présentation d'une opération d'assurance",
+      "question": "Selon l'article 500, quels actes constituent une « présentation » d'une opération d'assurance ?",
+      "options": {
+        "A": "Uniquement la signature du contrat par l'assuré",
+        "B": "Le fait de solliciter/recueillir une souscription ou d'exposer les conditions de garantie en vue d'une souscription",
+        "C": "Uniquement la publicité générale sans contact direct",
+        "D": "Uniquement le paiement de la prime"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 500 définit largement la présentation d'une opération d'assurance : solliciter ou recueillir une souscription ou une adhésion, ou exposer oralement ou par écrit les conditions de garantie en vue de cette souscription ou adhésion."
+    },
+    {
+      "id": 2,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 501",
+      "titre_article": "Personnes habilitées pour la présentation",
+      "question": "Selon l'article 501, un agent général d'assurance peut-il être nommé à titre provisoire pour une période maximale ?",
+      "options": {
+        "A": "Deux (2) ans, non renouvelable",
+        "B": "Cinq (5) ans",
+        "C": "Un (1) an, renouvelable",
+        "D": "Trois (3) ans, renouvelable une fois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 501 énumère les personnes habilitées à présenter des opérations d'assurance, dont les titulaires d'un mandat d'agent général ou les personnes chargées à titre provisoire de ces fonctions, pour une période de deux ans au plus non renouvelable."
+    },
+    {
+      "id": 3,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 502",
+      "titre_article": "Personnel d'une entreprise d'assurance : présentation",
+      "question": "Selon l'article 502, un membre du personnel salarié peut-il présenter des opérations d'assurance dans un bureau de production dont le responsable ne remplit pas les conditions de capacité professionnelle des courtiers/agents généraux ?",
+      "options": {
+        "A": "Oui, sans restriction",
+        "B": "Non, cette possibilité n'existe pas du tout",
+        "C": "Oui, à condition d'avoir l'accord du Ministre",
+        "D": "Non, le responsable du bureau doit remplir ces conditions de capacité professionnelle"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 502 autorise la présentation par le personnel salarié au siège ou dans un bureau de production, à condition que le responsable de ce bureau remplisse les conditions de capacité professionnelle exigées des courtiers ou agents généraux."
+    },
+    {
+      "id": 4,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 503",
+      "titre_article": "Assurances individuelles - Dérogations",
+      "question": "Selon l'article 503, qui peut présenter une assurance décès/invalidité souscrite en garantie du remboursement d'un prêt ?",
+      "options": {
+        "A": "Uniquement un courtier agréé",
+        "B": "Uniquement un agent général",
+        "C": "Le prêteur ou les personnes concourant à l'octroi du prêt",
+        "D": "Uniquement l'assureur lui-même"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 503 déroge au principe général en autorisant le prêteur ou les personnes concourant à l'octroi d'un prêt à présenter les assurances décès, invalidité ou perte d'emploi souscrites en garantie de ce prêt."
+    },
+    {
+      "id": 5,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 504",
+      "titre_article": "Assurances collectives - Dérogations",
+      "question": "Selon l'article 504, qui peut présenter les adhésions à une assurance de groupe ?",
+      "options": {
+        "A": "Uniquement un huissier de justice",
+        "B": "Uniquement l'assureur directement",
+        "C": "Uniquement un courtier indépendant",
+        "D": "Le souscripteur, ses préposés/mandataires, ou les personnes désignées à cet effet dans le contrat de groupe"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 504 permet aux adhésions à une assurance de groupe (art. 95 du Livre I) d'être présentées par le souscripteur, ses préposés ou mandataires, ainsi que par les personnes désignées expressément à cet effet dans le contrat de groupe."
+    },
+    {
+      "id": 6,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 505",
+      "titre_article": "Responsabilité de l'assureur du fait de ses mandataires",
+      "question": "Selon l'article 505, l'employeur ou le mandant est-il civilement responsable des dommages causés par la faute de ses employés ou mandataires présentant des opérations d'assurance ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les fautes intentionnelles",
+        "B": "Non, chaque intermédiaire est seul responsable",
+        "C": "Non, sauf accord contraire, qui reste toutefois valable",
+        "D": "Oui, ils sont considérés comme des préposés pour l'application de cet article"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 505 rend l'employeur ou le mandant civilement responsable des dommages causés par la faute, l'imprudence ou la négligence de ses employés ou mandataires, ceux-ci étant assimilés à des préposés, nonobstant toute convention contraire."
+    },
+    {
+      "id": 7,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 506",
+      "titre_article": "Conditions d'honorabilité",
+      "question": "Selon l'article 506, une personne ayant fait l'objet d'une mesure de faillite personnelle peut-elle exercer la profession d'agent général ou de courtier d'assurances ?",
+      "options": {
+        "A": "Oui, sans restriction",
+        "B": "Oui, après un délai de deux ans",
+        "C": "Non, sauf réhabilitation judiciaire immédiate",
+        "D": "Non, cette mesure fait partie des incapacités prévues par cet article"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 506 interdit l'exercice de la profession d'agent général ou de courtier aux personnes condamnées pour crime ou délit, frappées de faillite personnelle, ou destituées d'une fonction d'officier ministériel."
+    },
+    {
+      "id": 8,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 507",
+      "titre_article": "Caractère limitatif - Conditions d'honorabilité",
+      "question": "Selon l'article 507, les personnes étrangères aux catégories de l'article 501 peuvent-elles présenter des opérations d'assurance en dehors des cas prévus aux articles 502 à 504 ?",
+      "options": {
+        "A": "Non, elles ne peuvent le faire que dans les cas et conditions fixés par les articles 502 à 504",
+        "B": "Non, cette possibilité n'existe dans aucun cas",
+        "C": "Oui, avec une simple déclaration préalable",
+        "D": "Oui, sans restriction"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 507 limite la présentation d'opérations d'assurance par des personnes étrangères aux catégories de l'article 501 aux seuls cas et conditions fixés par les articles 502 à 504, sous réserve de l'absence des incapacités de l'article 506."
+    },
+    {
+      "id": 9,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 508",
+      "titre_article": "Conditions de capacité",
+      "question": "Selon l'article 508, pendant combien de temps un contrat souscrit en infraction aux règles de présentation peut-il être résilié par le souscripteur ?",
+      "options": {
+        "A": "Deux (2) ans à compter de la souscription",
+        "B": "Un (1) an à compter de la souscription",
+        "C": "Sans limite de délai",
+        "D": "Cinq (5) ans à compter de la souscription"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 508 fixe les conditions de capacité (majorité, nationalité, capacité professionnelle) et permet la résiliation, pendant deux ans à compter de la souscription, des contrats souscrits en infraction à ces règles, moyennant un préavis d'un mois."
+    },
+    {
+      "id": 10,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 509",
+      "titre_article": "Contrôle des conditions de capacité du personnel",
+      "question": "Selon l'article 509, avant de remettre un mandat à un agent général, l'entreprise doit-elle avoir préalablement fait une déclaration au Ministre et vérifié les conditions requises ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les mandats de plus de 5 ans",
+        "B": "Oui, ces deux démarches sont obligatoires avant la remise du mandat",
+        "C": "Non, ces vérifications sont facultatives",
+        "D": "Non, seule une déclaration a posteriori suffit"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 509 impose à l'entreprise, avant de remettre un mandat à un agent général, d'avoir fait la déclaration prescrite à l'article 517 et vérifié que l'intéressé remplit les conditions d'âge, de nationalité et de capacité professionnelle."
+    },
+    {
+      "id": 11,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 510",
+      "titre_article": "Documents justificatifs",
+      "question": "Selon l'article 510, quelle est la durée de validité de la carte professionnelle délivrée par le Ministre en charge du secteur des assurances ?",
+      "options": {
+        "A": "A vie, sans renouvellement",
+        "B": "Un (1) an",
+        "C": "Cinq (5) ans",
+        "D": "Deux (2) ans, renouvelables"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 510 impose la production d'une carte professionnelle délivrée par le Ministre, dont la validité est limitée à deux ans renouvelables, conforme à un modèle défini par la Commission de Contrôle."
+    },
+    {
+      "id": 12,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 511",
+      "titre_article": "Carte professionnelle - Retrait",
+      "question": "Selon l'article 511, une décision de retrait de la carte professionnelle est-elle immédiatement exécutoire ?",
+      "options": {
+        "A": "Oui, elle est immédiatement exécutoire, sous réserve d'un recours possible devant le tribunal compétent",
+        "B": "Oui, sans aucune possibilité de recours",
+        "C": "Non, un délai de six mois est accordé avant exécution",
+        "D": "Non, elle ne prend effet qu'après jugement définitif"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 511 prévoit que la décision de retrait de la carte professionnelle par le Ministre est immédiatement exécutoire, tout en ouvrant un recours devant le tribunal compétent pour tout intéressé."
+    },
+    {
+      "id": 13,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 512",
+      "titre_article": "Documents",
+      "question": "Selon l'article 512, comment la capacité professionnelle prévue à l'article 508 peut-elle être justifiée ?",
+      "options": {
+        "A": "Uniquement par un diplôme universitaire général",
+        "B": "Par le diplôme requis, le livret de stage, ou l'attestation de fonctions",
+        "C": "Uniquement par un examen national unique",
+        "D": "Uniquement par une lettre de recommandation"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 512, très concis, précise que la capacité professionnelle se justifie par la présentation du diplôme requis, du livret de stage ou de l'attestation de fonctions définie à l'article 513."
+    },
+    {
+      "id": 14,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 513",
+      "titre_article": "Livret de stage - Attestation de fonctions",
+      "question": "Selon l'article 513, les signatures apposées sur le livret de stage par les personnes ayant encadré le stage valent-elles certification des indications du livret ?",
+      "options": {
+        "A": "Non, seul le diplôme final fait foi",
+        "B": "Oui, mais uniquement si le stage dure plus d'un an",
+        "C": "Non, une certification notariée séparée est requise",
+        "D": "Oui, ces signatures valent certification"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 513 précise que les signatures apposées sur le livret de stage par les personnes ou entreprises auprès desquelles le stage a été effectué valent certification des indications du livret concernant ce stage."
+    },
+    {
+      "id": 15,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 514",
+      "titre_article": "Courtiers et agents généraux d'assurances",
+      "question": "Selon l'article 514, parmi les voies suivantes, laquelle permet à un futur courtier ou agent général de justifier de sa capacité professionnelle ?",
+      "options": {
+        "A": "La seule appartenance à une association professionnelle",
+        "B": "La possession d'un diplôme figurant sur une liste fixée par la Commission, assortie d'un stage professionnel",
+        "C": "Le seul fait d'avoir un casier judiciaire vierge",
+        "D": "Le seul paiement d'une caution financière"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 514 énumère plusieurs voies de justification de la capacité professionnelle des courtiers et agents généraux, dont la possession d'un diplôme figurant sur une liste fixée par la Commission de Contrôle, assortie d'un stage professionnel."
+    },
+    {
+      "id": 16,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 515",
+      "titre_article": "Mandataires salariés ou non salariés",
+      "question": "Selon l'article 515, quelle durée minimale d'exercice à temps complet est requise (avec stage professionnel) pour les intermédiaires mandataires salariés ou non salariés, à défaut de diplôme ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Deux (2) ans",
+        "C": "Un (1) an",
+        "D": "Six (6) mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 515 permet aux mandataires salariés ou non salariés de justifier de leur capacité par un diplôme et un stage, ou par l'exercice à temps complet pendant six mois au moins de fonctions relatives à la production, assorti également d'un stage."
+    },
+    {
+      "id": 17,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 516",
+      "titre_article": "Stages professionnels",
+      "question": "Selon l'article 516, quelle est la durée minimale des stages professionnels prévus aux articles 514 et 515 ?",
+      "options": {
+        "A": "Deux cent cinquante (250) heures",
+        "B": "Mille (1000) heures",
+        "C": "Cent (100) heures",
+        "D": "Cinq cents (500) heures"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 516 impose que les stages professionnels aient une durée raisonnable et suffisante, ne pouvant être inférieure à cinq cents heures, comportant un enseignement théorique et une formation pratique."
+    },
+    {
+      "id": 18,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 517",
+      "titre_article": "Déclaration au Ministre en charge du secteur des assurances",
+      "question": "Selon l'article 517, la déclaration au Ministre visant à vérifier les conditions d'honorabilité doit-elle être faite avant que la personne ne présente des opérations d'assurance ?",
+      "options": {
+        "A": "Oui, elle doit être faite avant toute présentation d'opérations d'assurance",
+        "B": "Oui, mais uniquement dans un délai de six mois après le début d'activité",
+        "C": "Non, cette déclaration est facultative",
+        "D": "Non, elle peut être faite après le début de l'activité"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 517 impose qu'une déclaration soit faite au Ministre, pour vérifier les conditions d'honorabilité de l'article 506, avant que la personne concernée ne présente des opérations d'assurance telles que définies à l'article 500."
+    },
+    {
+      "id": 19,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 518",
+      "titre_article": "Déclaration au Ministre en charge du secteur des assurances - Déclarant",
+      "question": "Selon l'article 518, qui est tenu de souscrire la déclaration au Ministre concernant un agent général d'assurance ?",
+      "options": {
+        "A": "Le Secrétariat Général de la CIMA",
+        "B": "L'agent général lui-même",
+        "C": "Le client final de l'agent",
+        "D": "L'entreprise qui se propose de le mandater"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 518 impose que l'obligation de déclaration incombe, pour les agents généraux, aux entreprises qui se proposent de les mandater en cette qualité (et non à l'agent lui-même, contrairement aux courtiers)."
+    },
+    {
+      "id": 20,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 519",
+      "titre_article": "Déclaration - Formulaire",
+      "question": "Selon l'article 519, la déclaration au Ministre doit-elle être formulée à partir d'une fiche selon un modèle fixé par la Commission de Contrôle ?",
+      "options": {
+        "A": "Non, une lettre libre suffit",
+        "B": "Oui, un modèle de fiche fixé par la Commission doit être utilisé",
+        "C": "Non, une déclaration orale suffit",
+        "D": "Oui, mais uniquement pour les personnes morales"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 519, très concis, précise que la déclaration est formulée à partir d'une fiche établie selon un modèle fixé par la Commission de Contrôle."
+    },
+    {
+      "id": 21,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 520",
+      "titre_article": "Déclaration modificative",
+      "question": "Selon l'article 520, une cessation de fonctions ou un retrait de mandat doit-il être déclaré au Ministre ?",
+      "options": {
+        "A": "Oui, toute modification, cessation de fonctions ou retrait de mandat doit être déclaré",
+        "B": "Non, seule la déclaration initiale suffit",
+        "C": "Oui, mais uniquement si le mandat dure plus de 5 ans",
+        "D": "Non, cette information reste interne à l'entreprise"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 520 impose que toute modification des indications de la déclaration, toute cessation de fonctions ou tout retrait de mandat soit déclaré au Ministre par la personne ou l'entreprise tenue à la déclaration initiale."
+    },
+    {
+      "id": 22,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 521",
+      "titre_article": "Contrôle du Ministre en charge du secteur des assurances",
+      "question": "Selon l'article 521, le Ministre peut-il procéder au retrait de la carte professionnelle lorsqu'il constate une incapacité chez une personne déclarée ?",
+      "options": {
+        "A": "Non, seul un tribunal peut décider ce retrait",
+        "B": "Oui, mais uniquement après un délai de deux ans",
+        "C": "Non, cette possibilité n'existe pas",
+        "D": "Oui, le Ministre peut procéder à ce retrait"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 521 charge le Ministre de vérifier l'absence d'incapacité chez la personne déclarée, de notifier toute incapacité constatée aux autorités concernées, et lui permet de procéder au retrait de la carte professionnelle."
+    },
+    {
+      "id": 23,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 522",
+      "titre_article": "Intermédiaire - Mention nominative",
+      "question": "Selon l'article 522, le nom de l'intermédiaire par l'entremise duquel un contrat a été souscrit doit-il figurer sur l'exemplaire remis au souscripteur ?",
+      "options": {
+        "A": "Non, cette mention est facultative",
+        "B": "Non, seul le nom de l'assureur doit figurer",
+        "C": "Oui, cette mention est obligatoire",
+        "D": "Oui, mais uniquement pour les contrats vie"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 522, très concis, impose que le nom de l'intermédiaire par l'entremise duquel un contrat a été souscrit figure sur l'exemplaire du contrat remis au souscripteur ou adhérent."
+    },
+    {
+      "id": 24,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 523",
+      "titre_article": "Documents commerciaux - Mentions",
+      "question": "Selon l'article 523, toute correspondance émanant d'un courtier d'assurances doit-elle comporter dans son en-tête la mention « courtier d'assurances » ?",
+      "options": {
+        "A": "Non, cette mention est facultative",
+        "B": "Non, seul le logo suffit",
+        "C": "Oui, cette mention (ou « société de courtage d'assurances ») est obligatoire",
+        "D": "Oui, mais uniquement pour les documents publicitaires, pas la correspondance"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 523 impose que toute correspondance ou publicité émanant d'un courtier ou d'une société de courtage comporte, dans son en-tête, son nom ou sa raison sociale suivi des mots « courtier d'assurances » ou « société de courtage d'assurances »."
+    },
+    {
+      "id": 25,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 524",
+      "titre_article": "Garantie financière",
+      "question": "Selon l'article 524, la garantie financière des agents généraux, courtiers ou sociétés de courtage peut-elle résulter d'un simple engagement personnel du dirigeant ?",
+      "options": {
+        "A": "Non, seule une hypothèque immobilière est acceptée",
+        "B": "Non, elle ne peut résulter que d'un engagement de caution pris par un établissement de crédit habilité ou une entreprise d'assurance agréée",
+        "C": "Oui, c'est la forme normale de garantie",
+        "D": "Oui, mais uniquement pour les petites structures"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 524 impose que tout agent général, courtier ou société de courtage justifie à tout moment d'une garantie financière, résultant exclusivement d'un engagement de caution pris par un établissement de crédit habilité ou une entreprise d'assurance agréée."
+    },
+    {
+      "id": 26,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 525",
+      "titre_article": "Montant",
+      "question": "Selon l'article 525, quel est le montant minimal de la garantie financière exigée des agents généraux, courtiers ou sociétés de courtage ?",
+      "options": {
+        "A": "5 000 000 francs CFA",
+        "B": "50 000 000 francs CFA",
+        "C": "20 000 000 francs CFA",
+        "D": "10 000 000 francs CFA"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 525 fixe le montant minimal de la garantie financière à 10 000 000 de francs CFA, sans pouvoir être inférieur au double du montant moyen mensuel des fonds perçus au cours des douze derniers mois."
+    },
+    {
+      "id": 27,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 526",
+      "titre_article": "Engagement de caution - Durée - Exigences du garant - Attestation",
+      "question": "Selon l'article 526, l'engagement de caution est-il reconduit tacitement chaque année au 1er janvier ?",
+      "options": {
+        "A": "Non, un renouvellement exprès est requis chaque année",
+        "B": "Non, il expire définitivement après un an",
+        "C": "Oui, mais uniquement sur demande du garant",
+        "D": "Oui, il est reconduit tacitement au 1er janvier"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 526 dispose que l'engagement de caution est pris pour chaque année civile et reconduit tacitement au 1er janvier, le montant de la garantie étant révisé à la fin de chaque période annuelle."
+    },
+    {
+      "id": 28,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 527",
+      "titre_article": "Mise en œuvre - Paiement",
+      "question": "Selon l'article 527, dans quel délai le garant doit-il effectuer le paiement à compter de la présentation de la première demande écrite ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Six (6) mois",
+        "C": "Deux (2) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 527 impose au garant d'effectuer le paiement à l'expiration d'un délai de trois mois à compter de la présentation de la première demande écrite, avec répartition au marc le franc en cas de pluralité de demandes."
+    },
+    {
+      "id": 29,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 528",
+      "titre_article": "Cessation",
+      "question": "Selon l'article 528, la garantie financière peut-elle cesser avant l'expiration d'un délai suivant la publication d'un avis dans deux journaux d'annonces légales ?",
+      "options": {
+        "A": "Oui, elle cesse immédiatement à la dénonciation du contrat",
+        "B": "Oui, sans aucune formalité de publicité",
+        "C": "Non, un délai d'un an minimum est requis",
+        "D": "Non, elle ne peut cesser avant l'expiration d'un délai de trois jours francs suivant cette publication"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 528 impose qu'en cas de cessation de la garantie, celle-ci ne puisse cesser avant l'expiration d'un délai de trois jours francs suivant la publication d'un avis dans deux journaux habilités à recevoir des annonces légales."
+    },
+    {
+      "id": 30,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 529",
+      "titre_article": "Mandat - Cessation",
+      "question": "Selon l'article 529, la résiliation unilatérale du contrat d'agent général peut-elle donner lieu à des dommages-intérêts ?",
+      "options": {
+        "A": "Oui, elle peut donner lieu à des dommages-intérêts",
+        "B": "Non, cette résiliation est toujours libre de conséquences",
+        "C": "Oui, mais uniquement si l'agent général est fautif",
+        "D": "Non, sauf clause contraire expresse"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 529 précise que le contrat d'agent général, sans détermination de durée, peut toujours cesser par la volonté d'une des parties, mais que cette résiliation unilatérale peut donner lieu à des dommages-intérêts, sans possibilité d'y renoncer à l'avance."
+    },
+    {
+      "id": 31,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 530",
+      "titre_article": "Autorisation - Liste",
+      "question": "Selon l'article 530, est-il interdit aux entreprises d'assurance de souscrire des contrats par l'intermédiaire de courtiers non autorisés ?",
+      "options": {
+        "A": "Non, seule une amende symbolique est prévue",
+        "B": "Oui, sous peine des sanctions prévues à l'article 312",
+        "C": "Non, cette pratique est tolérée",
+        "D": "Oui, mais uniquement pour les contrats vie"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 530 soumet l'exercice de la profession de courtier à l'agrément du Ministre et interdit aux entreprises d'assurance de souscrire des contrats par l'intermédiaire de courtiers non autorisés, sous peine des sanctions de l'article 312."
+    },
+    {
+      "id": 32,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 531",
+      "titre_article": "Statut",
+      "question": "Selon l'article 531, les courtiers d'assurances sont-ils considérés comme des commerçants ?",
+      "options": {
+        "A": "Non, ils ont un statut civil particulier",
+        "B": "Non, ils sont assimilés à des fonctionnaires",
+        "C": "Oui, mais uniquement s'ils sont personnes morales",
+        "D": "Oui, ils sont des commerçants soumis aux obligations imposées aux commerçants"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 531, très concis, dispose que les courtiers d'assurances sont des commerçants, sans distinction selon la nature civile ou commerciale de leurs actes, et soumis comme tels aux obligations des commerçants."
+    },
+    {
+      "id": 33,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 532",
+      "titre_article": "Incompatibilités",
+      "question": "Selon l'article 532, est-il interdit à un agent général de gérer, directement ou par personne interposée, un cabinet de courtage ?",
+      "options": {
+        "A": "Non, cette pratique est autorisée",
+        "B": "Oui, cette interdiction est expressément posée (et s'applique réciproquement aux courtiers)",
+        "C": "Oui, mais uniquement pour les cabinets de plus de 10 employés",
+        "D": "Non, sauf accord de la Commission"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 532 énumère de nombreuses incompatibilités avec la profession de courtier et interdit expressément aux agents généraux de gérer un cabinet de courtage, cette interdiction s'appliquant réciproquement aux courtiers."
+    },
+    {
+      "id": 34,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 533",
+      "titre_article": "Autorisation - Documents",
+      "question": "Selon l'article 533, parmi les documents suivants, lequel une personne physique doit-elle fournir pour la demande d'autorisation d'exercer comme courtier ?",
+      "options": {
+        "A": "Un relevé bancaire des cinq dernières années",
+        "B": "Un certificat de mariage",
+        "C": "Un extrait de casier judiciaire datant de moins de trois mois",
+        "D": "Une attestation de propriété immobilière"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 533 détaille la liste des documents à produire pour la demande d'autorisation, dont, pour les personnes physiques, un extrait de casier judiciaire datant de moins de trois mois."
+    },
+    {
+      "id": 35,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 534",
+      "titre_article": "Autorisation - Forme",
+      "question": "Selon l'article 534, l'autorisation d'exercer comme courtier fait-elle l'objet d'un arrêté du Ministre publié au Journal Officiel ?",
+      "options": {
+        "A": "Non, l'autorisation est orale",
+        "B": "Oui, mais seulement pour les personnes morales",
+        "C": "Oui, l'autorisation (et son retrait) fait l'objet d'un arrêté publié",
+        "D": "Non, une simple notification écrite suffit"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 534 dispose que l'autorisation ainsi que le retrait d'autorisation font l'objet d'un arrêté du Ministre, publié au Journal Officiel ou dans un journal habilité à recevoir les annonces légales."
+    },
+    {
+      "id": 36,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 534-1",
+      "titre_article": "Rapport contradictoire",
+      "question": "Selon l'article 534-1, en cas de contrôle d'un courtier, un rapport contradictoire est-il établi ?",
+      "options": {
+        "A": "Oui, et les observations sont portées à la connaissance du courtier",
+        "B": "Non, seul un rapport unilatéral est rédigé",
+        "C": "Oui, mais uniquement en cas de sanction prononcée",
+        "D": "Non, le contrôle reste confidentiel"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 534-1 impose qu'en cas de contrôle sur place ou sur pièces d'un courtier, un rapport contradictoire soit établi, les observations du contrôleur étant portées à la connaissance du courtier avant décision du Ministre."
+    },
+    {
+      "id": 37,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 534-2",
+      "titre_article": "Injonctions - Sanctions disciplinaires",
+      "question": "Selon l'article 534-2, dans quel délai un courtier doit-il corriger les manquements constatés suite à une injonction du Ministre ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Quinze (15) jours",
+        "C": "Six (6) mois",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 534-2 impose un délai d'un mois pour corriger les manquements suite à une injonction du Ministre, sous peine de sanctions disciplinaires (avertissement, blâme, suspension, retrait d'agrément) prononcées après procédure contradictoire."
+    },
+    {
+      "id": 38,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 535",
+      "titre_article": "Autorisation - Caducité",
+      "question": "Selon l'article 535, au bout de combien de temps de non-exercice effectif continu de la profession de courtier l'autorisation est-elle réputée caduque ?",
+      "options": {
+        "A": "Deux (2) ans",
+        "B": "Un (1) an",
+        "C": "Six (6) mois",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 535 répute caduque l'autorisation en cas de non-exercice effectif continu de la profession pendant six mois, ainsi qu'en cas de décès, faillite, ou dissolution de la société de courtage."
+    },
+    {
+      "id": 39,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 536",
+      "titre_article": "Autorisation - Décès, Démission",
+      "question": "Selon l'article 536, dans quel délai une société de courtage doit-elle soumettre la candidature d'un nouveau représentant légal en cas de décès ou démission de l'ancien ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Six (6) mois",
+        "C": "Un (1) an",
+        "D": "Un (1) mois"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 536 impose à la société de courtage de soumettre, dans un délai de trois mois à compter du décès ou de la démission, la candidature d'un nouveau représentant légal ou gérant à l'approbation du Ministre."
+    },
+    {
+      "id": 40,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 537",
+      "titre_article": "Assurance de responsabilité professionnelle",
+      "question": "Selon l'article 537, tout courtier ou société de courtage doit-il justifier de l'existence d'un contrat d'assurance de responsabilité civile professionnelle ?",
+      "options": {
+        "A": "Non, seule la garantie financière est requise",
+        "B": "Oui, mais uniquement les 5 premières années d'exercice",
+        "C": "Oui, il doit pouvoir en justifier à tout moment",
+        "D": "Non, cette assurance est facultative"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 537, très concis, impose que tout courtier ou société de courtage soit en mesure de justifier à tout moment de l'existence d'un contrat d'assurance couvrant sa responsabilité civile professionnelle."
+    },
+    {
+      "id": 41,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 538",
+      "titre_article": "Contrat d'assurance responsabilité civile professionnelle",
+      "question": "Selon l'article 538, quel est le montant minimal de garantie que doit prévoir le contrat de responsabilité civile professionnelle des courtiers, par sinistre et par année ?",
+      "options": {
+        "A": "Cinq (5) millions de francs CFA",
+        "B": "Cinquante (50) millions de francs CFA",
+        "C": "Dix (10) millions de francs CFA",
+        "D": "Vingt (20) millions de francs CFA"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 538 impose une garantie minimale de 10 millions de francs CFA par sinistre et par année pour le contrat de responsabilité civile professionnelle, avec une franchise plafonnée à 20% des indemnités et inopposable aux victimes."
+    },
+    {
+      "id": 42,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 539",
+      "titre_article": "Durée - Attestation",
+      "question": "Selon l'article 539, le contrat d'assurance de responsabilité civile professionnelle est-il reconduit tacitement chaque année ?",
+      "options": {
+        "A": "Oui, mais uniquement sur demande de l'assureur",
+        "B": "Non, un renouvellement exprès est requis",
+        "C": "Non, il expire définitivement après trois ans",
+        "D": "Oui, il est reconduit tacitement au 1er janvier de chaque année"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 539 dispose que le contrat de responsabilité civile professionnelle est reconduit tacitement au 1er janvier de chaque année, l'assureur délivrant une attestation renouvelée annuellement."
+    },
+    {
+      "id": 43,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 540",
+      "titre_article": "Mentions obligatoires",
+      "question": "Selon l'article 540, tout document à usage professionnel émanant d'un courtier doit-il comporter la mention de conformité aux articles 524 et 538 du Code ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les documents publicitaires",
+        "B": "Non, cette mention est facultative",
+        "C": "Oui, cette mention est obligatoire",
+        "D": "Non, seule la carte professionnelle doit être présentée sur demande"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 540 impose que tout document à usage professionnel d'un courtier comporte la mention « garantie financière et assurance de responsabilité civile professionnelle conformes aux articles 524 et 538 du Code des assurances »."
+    },
+    {
+      "id": 44,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 541",
+      "titre_article": "Encaissement de primes - Interdiction",
+      "question": "Selon l'article 541, jusqu'à quel montant en espèces par police un intermédiaire peut-il encaisser une prime, par exception à l'interdiction générale ?",
+      "options": {
+        "A": "500 000 francs CFA",
+        "B": "5 000 000 de francs CFA",
+        "C": "2 000 000 de francs CFA",
+        "D": "1 000 000 de francs CFA"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 541 interdit en principe aux intermédiaires d'encaisser des primes ou de recevoir des chèques à leur ordre, sauf pour les paiements en espèces n'excédant pas un million de francs CFA par police, ou les chèques libellés à l'ordre de l'assureur."
+    },
+    {
+      "id": 45,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 542",
+      "titre_article": "Délai",
+      "question": "Selon l'article 542, dans quel délai les primes encaissées par les intermédiaires doivent-elles être reversées à l'assureur ?",
+      "options": {
+        "A": "Trois (3) mois",
+        "B": "Deux (2) mois",
+        "C": "Quinze (15) jours",
+        "D": "Trente (30) jours"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 542 impose le reversement des primes encaissées, accompagnées d'un bordereau justificatif, dans un délai de trente jours, les sommes non reversées produisant intérêt au double du taux d'escompte, dans la limite du taux d'usure."
+    },
+    {
+      "id": 46,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 543",
+      "titre_article": "Note de couverture",
+      "question": "Selon l'article 543, un courtier peut-il délivrer une note de couverture sans un mandat exprès de l'entreprise d'assurance ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les petits contrats",
+        "B": "Non, cela lui est interdit sans un tel mandat",
+        "C": "Non, cette pratique n'existe pas dans le Code",
+        "D": "Oui, dans le cadre normal de son activité"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 543, très concis, interdit aux courtiers et sociétés de courtage de délivrer une note de couverture sans un mandat exprès de l'entreprise d'assurance."
+    },
+    {
+      "id": 47,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 544",
+      "titre_article": "Commissions",
+      "question": "Selon l'article 544, dans quel délai les commissions dues aux intermédiaires doivent-elles être payées après la remise des primes à l'entreprise d'assurance ?",
+      "options": {
+        "A": "Quinze (15) jours",
+        "B": "Trois (3) mois",
+        "C": "Deux (2) mois",
+        "D": "Trente (30) jours"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 544 impose le paiement des commissions dans les trente jours suivant la remise des primes, les commissions non payées produisant intérêt au double du taux d'escompte, le Ministre fixant par ailleurs les taux minima et maxima de rémunération."
+    },
+    {
+      "id": 48,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 545",
+      "titre_article": "Sanctions",
+      "question": "Selon l'article 545, quelle amende encourt une personne qui présente des opérations d'assurance en méconnaissance des règles des articles 501 à 508 ?",
+      "options": {
+        "A": "500 000 à 1 500 000 francs CFA",
+        "B": "100 000 à 300 000 francs CFA",
+        "C": "Aucune amende, seulement un avertissement",
+        "D": "2 000 000 à 5 000 000 francs CFA"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 545 punit d'une amende de 500 000 à 1 500 000 francs CFA la présentation d'opérations d'assurance en méconnaissance des règles des articles 501 à 508, avec des peines plus lourdes (jusqu'à l'emprisonnement) en cas de souscription auprès d'une entreprise non agréée."
+    },
+    {
+      "id": 49,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 545-1",
+      "titre_article": "Sanctions administratives - Amendes",
+      "question": "Selon l'article 545-1, quel est le taux (en pourcentage des commissions perçues) de l'amende administrative applicable à un courtier ne produisant pas ses états annuels ?",
+      "options": {
+        "A": "Entre 10% et 20%",
+        "B": "Entre 5% et 10%",
+        "C": "Entre 0,1% et 2%",
+        "D": "Entre 0,01% et 0,5%"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 545-1 permet au Ministre d'infliger une amende de 0,1% à 2% des commissions perçues au cours du dernier exercice clos, en cas de non-production des états annuels ou de non-respect de certaines obligations de reversement des primes."
+    },
+    {
+      "id": 50,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 545-2",
+      "titre_article": "Sanctions administratives - Astreintes",
+      "question": "Selon l'article 545-2, à combien s'élève l'astreinte journalière applicable au-delà des trente premiers jours de retard de paiement d'une amende ?",
+      "options": {
+        "A": "150 000 francs CFA",
+        "B": "100 000 francs CFA",
+        "C": "200 000 francs CFA",
+        "D": "50 000 francs CFA"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 545-2 fixe une astreinte progressive en cas de retard de paiement d'une amende : 50 000 francs CFA par jour durant les quinze premiers jours, 100 000 francs CFA durant les quinze jours suivants, puis 150 000 francs CFA au-delà."
+    },
+    {
+      "id": 51,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 545-3",
+      "titre_article": "Dispositions transitoires - Recouvrement",
+      "question": "Selon l'article 545-3, par qui les amendes et astreintes prévues pour les courtiers sont-elles recouvrées ?",
+      "options": {
+        "A": "Par la Commission bancaire",
+        "B": "Par le Trésor Public de chaque Etat",
+        "C": "Par le Secrétariat Général de la CIMA",
+        "D": "Par les Directions Nationales des Assurances"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 545-3 confie le recouvrement des amendes et astreintes aux Directions Nationales des Assurances, ces sommes venant en augmentation des contributions aux frais de contrôle de l'article 307."
+    },
+    {
+      "id": 52,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 545-4",
+      "titre_article": "Publication",
+      "question": "Selon l'article 545-4, les décisions du Ministre comportant une obligation pécuniaire à la charge d'un intermédiaire sont-elles publiées au Journal Officiel de la CIMA ?",
+      "options": {
+        "A": "Non, seule une notification privée est faite",
+        "B": "Non, elles restent confidentielles",
+        "C": "Oui, elles forment titre exécutoire et sont publiées",
+        "D": "Oui, mais uniquement sur demande de l'intermédiaire sanctionné"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 545-4 dispose que les décisions du Ministre comportant une obligation pécuniaire forment titre exécutoire et sont publiées au Journal Officiel de la CIMA, ainsi qu'éventuellement dans un journal d'annonces légales local."
+    },
+    {
+      "id": 53,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 546",
+      "titre_article": "Mise en conformité - Autorisation",
+      "question": "Selon l'article 546, dans quel délai après l'entrée en vigueur du Code les courtiers exerçant devaient-ils déposer une demande de régularisation d'autorisation ?",
+      "options": {
+        "A": "Un (1) mois",
+        "B": "Un (1) an",
+        "C": "Six (6) mois",
+        "D": "Trois (3) mois"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 546 imposait aux courtiers et sociétés de courtage déjà en exercice de déposer, dans les trois mois suivant l'entrée en vigueur du Code, une demande de régularisation d'autorisation conforme à l'article 533."
+    },
+    {
+      "id": 54,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 547",
+      "titre_article": "Mise en conformité - Délai",
+      "question": "Selon l'article 547, dans quel délai les personnes exerçant la profession de courtier ou d'agent général à l'entrée en vigueur du Code devaient-elles se mettre en conformité ?",
+      "options": {
+        "A": "Six (6) mois",
+        "B": "Deux (2) ans",
+        "C": "Trois (3) ans",
+        "D": "Un (1) an"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 547 imposait aux personnes exerçant déjà la profession de courtier ou d'agent général de se mettre en conformité avec les dispositions du Code dans un délai d'un an à compter de son entrée en vigueur."
+    },
+    {
+      "id": 55,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 548",
+      "titre_article": "Bordereau d'émission de primes et de commissions",
+      "question": "Selon l'article 548, les intermédiaires doivent-ils tenir un bordereau mensuel d'émission, d'encaissement, d'arriérés de primes et de commissions par compagnie d'assurance ?",
+      "options": {
+        "A": "Oui, mais uniquement tous les six mois",
+        "B": "Oui, ce bordereau mensuel est obligatoire",
+        "C": "Non, un bordereau annuel global suffit",
+        "D": "Non, cette obligation ne concerne que les courtiers, pas les agents généraux"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 548 impose aux intermédiaires de tenir, par compagnie d'assurance, un bordereau mensuel d'émission, d'encaissement, d'arriérés de primes et de commissions, sous numérotage continu et avec des informations détaillées."
+    },
+    {
+      "id": 56,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 549",
+      "titre_article": "Bordereau d'annulation de primes et de commissions",
+      "question": "Selon l'article 549, le bordereau d'annulation de primes et de commissions doit-il être tenu dans les mêmes conditions que le bordereau d'émission (art. 548) ?",
+      "options": {
+        "A": "Oui, dans les mêmes conditions",
+        "B": "Non, des règles totalement différentes s'appliquent",
+        "C": "Non, ce bordereau n'existe pas",
+        "D": "Oui, mais uniquement une fois par an"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 549, très concis, impose que le bordereau d'annulation de primes et de commissions soit tenu dans les mêmes conditions que celles prévues à l'article 548 pour le bordereau d'émission."
+    },
+    {
+      "id": 57,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 550",
+      "titre_article": "Bordereau d'encaissement des primes",
+      "question": "Selon l'article 550, le bordereau mensuel d'encaissement des primes doit-il être accompagné des quittances de reversement des primes encaissées ?",
+      "options": {
+        "A": "Non, ces quittances sont conservées séparément",
+        "B": "Oui, elles doivent être jointes au bordereau",
+        "C": "Non, elles ne sont pas exigées",
+        "D": "Oui, mais uniquement pour les primes de plus d'un million de FCFA"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 550 impose la tenue d'un bordereau mensuel d'encaissement des primes par compagnie, auquel doivent être jointes les quittances de reversement des primes encaissées."
+    },
+    {
+      "id": 58,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 551",
+      "titre_article": "Bordereau de reversement des primes",
+      "question": "Selon l'article 551, les intermédiaires doivent-ils tenir un bordereau mensuel de reversement des primes par compagnie d'assurances ?",
+      "options": {
+        "A": "Oui, ce bordereau mensuel est obligatoire",
+        "B": "Non, ce document n'est pas requis",
+        "C": "Oui, mais uniquement pour les grandes compagnies",
+        "D": "Non, seul un bordereau annuel est requis"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 551 impose la tenue d'un bordereau mensuel de reversement des primes par compagnie d'assurances, comportant notamment le montant de la prime totale reversée."
+    },
+    {
+      "id": 59,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 552",
+      "titre_article": "Bordereau des arriérés de primes",
+      "question": "Selon l'article 552, le bordereau des arriérés de primes doit-il indiquer le montant des arriérés de l'exercice précédent ?",
+      "options": {
+        "A": "Non, seul le montant actuel est requis",
+        "B": "Oui, ainsi que les paiements de l'exercice et les arriérés de l'exercice",
+        "C": "Oui, mais uniquement pour les contrats vie",
+        "D": "Non, cette information est confidentielle"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 552 impose un bordereau mensuel des arriérés de primes indiquant le montant des arriérés de l'exercice précédent, des paiements de l'exercice, et des arriérés de l'exercice en cours."
+    },
+    {
+      "id": 60,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 553",
+      "titre_article": "Bordereau des sinistres payés",
+      "question": "Selon l'article 553, seuls les intermédiaires disposant d'un mandat exprès de gestion des sinistres doivent-ils produire un bordereau de sinistres payés ?",
+      "options": {
+        "A": "Non, tous les intermédiaires y sont tenus systématiquement",
+        "B": "Non, cette obligation incombe uniquement à l'assureur",
+        "C": "Oui, mais uniquement pour les sinistres corporels",
+        "D": "Oui, cette obligation ne concerne que ceux disposant d'un tel mandat"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 553 impose la production d'un bordereau de sinistres payés à la fin de chaque exercice, mais uniquement pour les intermédiaires disposant d'un mandat exprès de gestion des sinistres."
+    },
+    {
+      "id": 61,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 554",
+      "titre_article": "Bordereau des recours encaissés",
+      "question": "Selon l'article 554, les recours encaissés ou sauvetages font-ils l'objet d'un traitement similaire à celui des sinistres payés (art. 553) ?",
+      "options": {
+        "A": "Oui, un traitement parallèle et similaire est prévu",
+        "B": "Non, seul l'assureur en tient compte",
+        "C": "Non, aucune règle spécifique ne s'applique",
+        "D": "Oui, mais uniquement une fois par an"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 554, très concis, dispose que les recours encaissés ou sauvetages donnent lieu à un traitement parallèle et similaire à celui prévu pour le bordereau des sinistres payés à l'article 553."
+    },
+    {
+      "id": 62,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 555",
+      "titre_article": "Renseignements généraux",
+      "question": "Selon l'article 555, le dossier annuel des intermédiaires doit-il inclure le montant de la caution prévue à l'article 525 et le nom de l'établissement l'ayant fournie ?",
+      "options": {
+        "A": "Non, cette information reste confidentielle",
+        "B": "Oui, cette information fait partie des renseignements généraux exigés",
+        "C": "Non, seul le nom du garant est requis, pas le montant",
+        "D": "Oui, mais uniquement pour les sociétés de courtage"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 555 énumère les renseignements généraux du dossier annuel des intermédiaires, dont le montant de la caution de l'article 525, le nom de l'établissement l'ayant fournie, et le montant des fonds perçus au cours des douze derniers mois."
+    },
+    {
+      "id": 63,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 556",
+      "titre_article": "Les états financiers imposés par l'Acte uniforme relatif au droit comptable et système comptable de l'OHADA",
+      "question": "Selon l'article 556, le dossier annuel des intermédiaires doit-il comporter les états financiers imposés par l'Acte uniforme OHADA relatif au droit comptable ?",
+      "options": {
+        "A": "Oui, mais uniquement pour les sociétés de plus de 50 employés",
+        "B": "Oui, ces états financiers (bilan, compte d'exploitation, etc.) sont exigés",
+        "C": "Non, seul un rapport narratif suffit",
+        "D": "Non, un référentiel comptable spécifique aux assurances s'applique exclusivement"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 556 impose que le dossier annuel des intermédiaires comporte les états financiers de l'Acte uniforme OHADA : bilan, compte d'exploitation générale, tableau des ressources et emplois, état annexé et supplément statistique."
+    },
+    {
+      "id": 64,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 557",
+      "titre_article": "L'état de ventilation des émissions, des encaissements et des commissions de l'exercice et des exercices antérieurs",
+      "question": "Selon l'article 557, les émissions, encaissements et commissions des intermédiaires doivent-ils être ventilés par catégorie de risque ?",
+      "options": {
+        "A": "Non, seule la distinction vie/non-vie est requise",
+        "B": "Oui, selon une liste détaillée de catégories",
+        "C": "Non, un montant global suffit",
+        "D": "Oui, mais uniquement pour les grandes compagnies"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 557 impose la tenue d'un état de ventilation des émissions, encaissements et commissions selon une liste détaillée de catégories (accidents corporels, véhicules terrestres, incendie, vie, capitalisation, etc.)."
+    },
+    {
+      "id": 65,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 558",
+      "titre_article": "L'état de ventilation par exercice de souscription et par branche des primes arriérées, encaissements et annulations",
+      "question": "Selon l'article 558, les intermédiaires doivent-ils tenir un état de ventilation par exercice de souscription et par branche des primes arriérées ?",
+      "options": {
+        "A": "Oui, mais uniquement une fois tous les cinq ans",
+        "B": "Oui, cet état est obligatoire",
+        "C": "Non, cette obligation n'existe pas pour les intermédiaires",
+        "D": "Non, seul l'assureur doit le tenir"
+      },
+      "reponse_correcte": "B",
+      "justification": "L'article 558, très concis, impose aux intermédiaires de tenir un état de ventilation par exercice de souscription et par branche des primes arriérées, des encaissements et des annulations."
+    },
+    {
+      "id": 66,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 559",
+      "titre_article": "Compte courant des compagnies d'assurances",
+      "question": "Selon l'article 559, à quelle fréquence le compte courant des opérations avec les compagnies d'assurances doit-il faire l'objet d'une validation contradictoire ?",
+      "options": {
+        "A": "Chaque trimestre",
+        "B": "Annuellement",
+        "C": "Semestriellement",
+        "D": "Mensuellement"
+      },
+      "reponse_correcte": "A",
+      "justification": "L'article 559 impose la tenue d'un compte courant mensuel des opérations avec les compagnies d'assurances, faisant l'objet chaque trimestre d'une validation contradictoire, transmis à l'autorité de tutelle dans les trente jours suivant chaque trimestre."
+    },
+    {
+      "id": 67,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 560",
+      "titre_article": "Délai de transmission du rapport annuel",
+      "question": "Selon l'article 560, à quelle date au plus tard les intermédiaires doivent-ils adresser leur compte rendu annuel au Ministre en charge du secteur des assurances ?",
+      "options": {
+        "A": "Le 1er juin",
+        "B": "Le 31 décembre",
+        "C": "Le 30 septembre",
+        "D": "Le 1er août"
+      },
+      "reponse_correcte": "D",
+      "justification": "L'article 560 impose aux intermédiaires d'adresser leur compte rendu annuel, contenant les états modèles requis, au Ministre en charge du secteur des assurances au plus tard le 1er août de chaque année."
+    },
+    {
+      "id": 68,
+      "livre": "Livre V - Agents Généraux, Courtiers et Autres Intermédiaires",
+      "article": "Article 561",
+      "titre_article": "Entrée en vigueur",
+      "question": "Selon l'article 561, à quelle date l'obligation d'établir des bordereaux et états modèles par les courtiers et agents généraux a-t-elle pris effet ?",
+      "options": {
+        "A": "Le 1er janvier 2008",
+        "B": "Le 1er janvier 2012",
+        "C": "Le 1er janvier 2010",
+        "D": "Le 1er janvier 2015"
+      },
+      "reponse_correcte": "C",
+      "justification": "L'article 561 fixe au 1er janvier 2010 la prise d'effet de l'obligation d'établir des bordereaux et états modèles par les courtiers et agents généraux d'assurances, publiée au Bulletin Officiel de la CIMA."
+    }
+  ]
+}
